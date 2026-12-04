@@ -31,18 +31,18 @@ export class AudioPlayer {
   }
 
   /**
-   * Load and play audio from a URL
+   * Load and play audio from a URL (with optional request headers, e.g. auth)
    */
-  async loadAndPlay(url: string): Promise<void> {
+  async loadAndPlay(source: { uri: string; headers?: Record<string, string> }): Promise<void> {
     try {
       // Unload previous sound if exists
       await this.cleanup();
 
-      console.log('🎵 Loading audio from:', url);
+      console.log('🎵 Loading audio from:', source.uri);
 
       // Create new sound
       const { sound } = await Audio.Sound.createAsync(
-        { uri: url },
+        source,
         { shouldPlay: true }, // Auto-play
         this.handleStatusUpdate.bind(this)
       );

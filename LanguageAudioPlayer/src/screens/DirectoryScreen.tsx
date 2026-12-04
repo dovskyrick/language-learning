@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useContext } from 'react';
 import {
   View,
   Text,
@@ -10,6 +10,8 @@ import {
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { RootStackParamList } from '../../App';
 import { fetchManifest } from '../services/firebase';
+import { currentEmail } from '../services/auth';
+import { SignOutContext } from '../SignOutContext';
 import { Manifest, Language, Level, Lesson } from '../types';
 
 type DirectoryScreenNavigationProp = NativeStackNavigationProp<RootStackParamList, 'Directory'>;
@@ -21,6 +23,7 @@ interface DirectoryScreenProps {
 type ViewMode = 'languages' | 'levels' | 'lessons';
 
 export default function DirectoryScreen({ navigation }: DirectoryScreenProps) {
+  const signOut = useContext(SignOutContext);
   // Data state
   const [manifest, setManifest] = useState<Manifest | null>(null);
   const [loading, setLoading] = useState(true);
@@ -151,6 +154,9 @@ export default function DirectoryScreen({ navigation }: DirectoryScreenProps) {
         <TouchableOpacity style={styles.retryButton} onPress={loadManifest}>
           <Text style={styles.retryButtonText}>Retry</Text>
         </TouchableOpacity>
+        <TouchableOpacity style={styles.signOutButton} onPress={signOut}>
+          <Text style={styles.signOutText}>Sign out</Text>
+        </TouchableOpacity>
       </View>
     );
   }
@@ -185,9 +191,10 @@ export default function DirectoryScreen({ navigation }: DirectoryScreenProps) {
 
       {/* Footer info (for testing) */}
       <View style={styles.footer}>
-        <Text style={styles.footerText}>
-          View: {viewMode} | Items: {getDisplayData().length}
-        </Text>
+        <Text style={styles.footerText}>{currentEmail()}</Text>
+        <TouchableOpacity onPress={signOut} hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}>
+          <Text style={styles.signOutText}>Sign out</Text>
+        </TouchableOpacity>
       </View>
     </View>
   );
@@ -294,11 +301,21 @@ const styles = StyleSheet.create({
     padding: 12,
     borderTopWidth: 1,
     borderTopColor: '#e0e0e0',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
     alignItems: 'center',
   },
   footerText: {
     fontSize: 12,
     color: '#999',
+  },
+  signOutButton: {
+    marginTop: 16,
+    padding: 8,
+  },
+  signOutText: {
+    fontSize: 14,
+    color: '#007AFF',
   },
 });
 

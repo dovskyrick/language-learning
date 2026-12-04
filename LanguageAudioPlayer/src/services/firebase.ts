@@ -1,112 +1,41 @@
-// Secure audio delivery service using Cloud Functions
+/**
+ * Lesson files straight from Firebase Storage, authorised with the signed-in user's token.
+ * Storage rules only let the admin account read them (AudioGeneration/storage.rules).
+ */
+import { FIREBASE } from '../../firebaseConfig';
 import { Manifest } from '../types';
+import { errorText, token } from './auth';
 
-// Cloud Function endpoint - REPLACE THIS with your deployed function URL
-// After deploying, your URL will be: https://us-central1-jim-c9df8.cloudfunctions.net/getAudioUrl
-const CLOUD_FUNCTION_URL = 'https://us-central1-jim-c9df8.cloudfunctions.net/getAudioUrl';
+export interface AudioSource { uri: string; headers: Record<string, string> }
 
-interface SignedUrlResponse {
-  url: string;
-  expiresAt: string;
+const objectUrl = (path: string) =>
+  `https://firebasestorage.googleapis.com/v0/b/${FIREBASE.storageBucket}/o/${encodeURIComponent(path)}?alt=media`;
+
+async function authHeaders(): Promise<Record<string, string>> {
+  return { Authorization: `Firebase ${await token()}` };
 }
 
-/**
- * Request a signed URL from the Cloud Function
- * @param type - Type of file: 'manifest', 'lesson', or 'vocab'
- * @param path - Storage path like "audio-lessons/greek-level1-lesson1.mp3"
- */
-async function getSignedUrl(type: 'manifest' | 'lesson' | 'vocab', path: string): Promise<string> {
-  try {
-    const response = await fetch(CLOUD_FUNCTION_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({ type, path }),
-    });
-
-    if (!response.ok) {
-      const errorData = await response.json();
-      if (response.status === 429) {
-        throw new Error('Too many requests. Please wait a moment and try again.');
-      }
-      throw new Error(errorData.error || `HTTP error! status: ${response.status}`);
-    }
-
-    const data: SignedUrlResponse = await response.json();
-    return data.url;
-  } catch (error) {
-    console.error(`❌ Failed to get signed URL for ${path}:`, error);
-    if (error instanceof Error) {
-      throw error;
-    }
-    throw new Error('Could not get secure URL. Please check your internet connection.');
-  }
-}
-
-/**
- * Fetch and parse the manifest.json from Firebase Storage
- * The manifest describes all available languages, levels, and lessons
- */
+/** Fetch manifest.json: all languages, levels and lessons. */
 export async function fetchManifest(): Promise<Manifest> {
+  let res: Response;
   try {
-    console.log('🔐 Requesting secure manifest URL...');
-    
-    // Get signed URL from Cloud Function
-    const url = await getSignedUrl('manifest', 'manifest.json');
-    
-    // Fetch the file content using the signed URL
-    const response = await fetch(url);
-    
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
-    
-    // Parse JSON
-    const manifest: Manifest = await response.json();
-    
-    console.log('✅ Manifest loaded successfully!');
-    console.log(`Found ${manifest.languages.length} language(s)`);
-    
-    return manifest;
-  } catch (error) {
-    console.error('❌ Failed to fetch manifest:', error);
-    if (error instanceof Error) {
-      throw new Error(error.message);
-    }
-    throw new Error('Could not load lessons. Please check your internet connection and Firebase setup.');
+    res = await fetch(objectUrl('manifest.json'), { headers: await authHeaders() });
+  } catch (e) {
+    if (e instanceof Error && /Sign in|Not signed in/.test(e.message)) throw e;
+    throw new Error('Could not reach the server. Check your internet connection.');
   }
+  if (res.status === 401 || res.status === 403) {
+    throw new Error('No access. Is your account an admin (npm run set-admin) and are the Storage rules published?');
+  }
+  if (res.status === 404) throw new Error('No manifest.json in Storage yet.');
+  if (!res.ok) throw new Error(await errorText(res));
+  return res.json();
 }
 
-/**
- * Get a secure download URL for an audio file from Firebase Storage
- * @param storagePath - Path like "audio-lessons/greek-level1-lesson1.mp3"
- */
-export async function getAudioDownloadUrl(storagePath: string): Promise<string> {
-  try {
-    console.log(`🔐 Requesting secure URL for: ${storagePath}`);
-    
-    // Determine file type based on path
-    let type: 'manifest' | 'lesson' | 'vocab';
-    if (storagePath.startsWith('audio-lessons/')) {
-      type = 'lesson';
-    } else if (storagePath.startsWith('vocab-audio/')) {
-      type = 'vocab';
-    } else {
-      throw new Error('Invalid storage path');
-    }
-    
-    // Get signed URL from Cloud Function
-    const url = await getSignedUrl(type, storagePath);
-    
-    console.log(`✅ Secure URL obtained`);
-    return url;
-  } catch (error) {
-    console.error(`❌ Failed to get download URL for ${storagePath}:`, error);
-    if (error instanceof Error) {
-      throw new Error(error.message);
-    }
-    throw new Error('Could not load audio file.');
+/** Playable source for a lesson or vocab file: URL plus auth header. */
+export async function getAudioSource(storagePath: string): Promise<AudioSource> {
+  if (!storagePath.startsWith('audio-lessons/') && !storagePath.startsWith('vocab-audio/')) {
+    throw new Error('Invalid storage path');
   }
+  return { uri: objectUrl(storagePath), headers: await authHeaders() };
 }
-

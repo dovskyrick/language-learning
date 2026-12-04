@@ -12,7 +12,7 @@ import { RouteProp } from '@react-navigation/native';
 import { AVPlaybackStatusSuccess } from 'expo-av';
 import { RootStackParamList } from '../../App';
 import { AudioPlayer, formatTime, setupAudioMode } from '../services/audio';
-import { getAudioDownloadUrl } from '../services/firebase';
+import { getAudioSource } from '../services/firebase';
 
 type PlayerScreenNavigationProp = NativeStackNavigationProp<RootStackParamList, 'Player'>;
 type PlayerScreenRouteProp = RouteProp<RootStackParamList, 'Player'>;
@@ -90,15 +90,15 @@ export default function PlayerScreen({ navigation, route }: PlayerScreenProps) {
       // Setup audio mode for background playback
       await setupAudioMode();
 
-      // Get download URL from Firebase
-      console.log('🔗 Getting download URL for:', lesson.storagePath);
-      const url = await getAudioDownloadUrl(lesson.storagePath);
+      // Storage URL plus the signed-in user's auth header
+      console.log('🔗 Getting audio source for:', lesson.storagePath);
+      const source = await getAudioSource(lesson.storagePath);
 
       // Setup status update callback
       playerRef.current.setOnStatusUpdate(handleStatusUpdate);
 
       // Load and play audio
-      await playerRef.current.loadAndPlay(url);
+      await playerRef.current.loadAndPlay(source);
       
       setIsPlaying(true);
       setLoading(false);

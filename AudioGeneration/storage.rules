@@ -1,39 +1,44 @@
 rules_version = '2';
 
 // Firebase Storage Security Rules
-// Phase 0: Lock down all public access
-// Files can only be accessed via signed URLs from Cloud Functions
+// Reads need a signed-in account with the admin claim (npm run set-admin -- you@example.com).
+// The lesson player and BackOffice both sign in with email + password.
+// Writes only via the service account (Admin SDK bypasses these rules).
 
 service firebase.storage {
   match /b/{bucket}/o {
+
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
     
-    // Manifest file - no direct public access
+    // Manifest file - lesson player
     match /manifest.json {
-      allow read: if false;  // Only via signed URLs
+      allow read: if isAdmin();
       allow write: if false; // Only via service account (admin SDK)
     }
     
-    // Audio lessons - no direct public access
+    // Audio lessons - lesson player
     match /audio-lessons/{filename} {
-      allow read: if false;  // Only via signed URLs
+      allow read: if isAdmin();
       allow write: if false; // Only via service account (admin SDK)
     }
     
-    // Vocab audio - no direct public access
+    // Vocab audio - lesson player
     match /vocab-audio/{filename} {
-      allow read: if false;  // Only via signed URLs
+      allow read: if isAdmin();
       allow write: if false; // Only via service account (admin SDK)
     }
     
-    // Metadata files - no direct public access
+    // Metadata files
     match /lesson-metadata/{filename} {
-      allow read: if false;  // Only via signed URLs
+      allow read: if isAdmin();
       allow write: if false; // Only via service account (admin SDK)
     }
     
-    // Syllable library - BackOffice admins only (signed-in user with the admin claim)
+    // Syllable library - BackOffice
     match /syllable-audio/{allPaths=**} {
-      allow read: if request.auth != null && request.auth.token.admin == true;
+      allow read: if isAdmin();
       allow write: if false; // Only via service account (npm run syllables:upload)
     }
     
