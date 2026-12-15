@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useContext } from 'react';
+import React, { useState, useEffect, useContext, useCallback } from 'react';
 import {
   View,
   Text,
@@ -6,13 +6,17 @@ import {
   TouchableOpacity,
   StyleSheet,
   ActivityIndicator,
+  BackHandler,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { RootStackParamList } from '../../App';
 import { fetchManifest } from '../services/firebase';
 import { currentEmail } from '../services/auth';
 import { SignOutContext } from '../SignOutContext';
 import { Manifest, Language, Level, Lesson } from '../types';
+import { parseLessonTitle } from '../utils/title';
+import { theme } from '../theme';
 
 type DirectoryScreenNavigationProp = NativeStackNavigationProp<RootStackParamList, 'Directory'>;
 
@@ -24,53 +28,32 @@ type ViewMode = 'languages' | 'levels' | 'lessons';
 
 export default function DirectoryScreen({ navigation }: DirectoryScreenProps) {
   const signOut = useContext(SignOutContext);
-  // Data state
   const [manifest, setManifest] = useState<Manifest | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  // Navigation state
   const [viewMode, setViewMode] = useState<ViewMode>('languages');
   const [selectedLanguage, setSelectedLanguage] = useState<Language | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<Level | null>(null);
 
-  // Fetch manifest on component mount
-  useEffect(() => {
-    loadManifest();
-  }, []);
-
-  const loadManifest = async () => {
+  const loadManifest = useCallback(async () => {
     setLoading(true);
     setError(null);
-
     try {
       const data = await fetchManifest();
       setManifest(data);
     } catch (err) {
-      const errorMessage = err instanceof Error ? err.message : 'Failed to load lessons';
-      setError(errorMessage);
+      setError(err instanceof Error ? err.message : 'Failed to load lessons');
     } finally {
       setLoading(false);
     }
-  };
+  }, []);
 
-  // Navigation handlers
-  const handleLanguagePress = (language: Language) => {
-    setSelectedLanguage(language);
-    setViewMode('levels');
-  };
+  useEffect(() => {
+    loadManifest();
+  }, [loadManifest]);
 
-  const handleLevelPress = (level: Level) => {
-    setSelectedLevel(level);
-    setViewMode('lessons');
-  };
-
-  const handleLessonPress = (lesson: Lesson) => {
-    console.log('🎵 Navigating to player for:', lesson.title);
-    navigation.navigate('Player', { lesson });
-  };
-
-  const handleBackPress = () => {
+  const handleBackPress = useCallback(() => {
     if (viewMode === 'lessons') {
       setViewMode('levels');
       setSelectedLevel(null);
@@ -78,244 +61,311 @@ export default function DirectoryScreen({ navigation }: DirectoryScreenProps) {
       setViewMode('languages');
       setSelectedLanguage(null);
     }
-  };
+  }, [viewMode]);
 
-  // Get title based on current view
-  const getTitle = (): string => {
-    if (viewMode === 'languages') return 'Audio Lessons';
-    if (viewMode === 'levels' && selectedLanguage) return selectedLanguage.name;
-    if (viewMode === 'lessons' && selectedLevel) return selectedLevel.name;
-    return 'Audio Lessons';
-  };
+  useEffect(() => {
+    const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (viewMode === 'languages') return false;
+      handleBackPress();
+      return true;
+    });
+    return () => subscription.remove();
+  }, [viewMode, handleBackPress]);
 
-  // Get data to display based on current view
-  const getDisplayData = (): Array<Language | Level | Lesson> => {
-    if (viewMode === 'languages' && manifest) {
-      return manifest.languages;
-    }
-    if (viewMode === 'levels' && selectedLanguage) {
-      return selectedLanguage.levels;
-    }
-    if (viewMode === 'lessons' && selectedLevel) {
-      return selectedLevel.lessons;
-    }
-    return [];
-  };
-
-  // Handle item press based on current view
   const handleItemPress = (item: Language | Level | Lesson) => {
     if (viewMode === 'languages') {
-      handleLanguagePress(item as Language);
+      setSelectedLanguage(item as Language);
+      setViewMode('levels');
     } else if (viewMode === 'levels') {
-      handleLevelPress(item as Level);
+      setSelectedLevel(item as Level);
+      setViewMode('lessons');
     } else if (viewMode === 'lessons') {
-      handleLessonPress(item as Lesson);
+      navigation.navigate('Player', { lesson: item as Lesson });
     }
   };
 
-  // Get item display name
-  const getItemName = (item: Language | Level | Lesson): string => {
-    if ('name' in item) {
-      return item.name;
+  const header = (() => {
+    if (viewMode === 'languages') {
+      return { eyebrow: 'Library', title: 'Lessons' };
     }
-    if ('title' in item) {
-      return item.title;
+    if (viewMode === 'levels' && selectedLanguage) {
+      return { eyebrow: selectedLanguage.name, title: 'Modules' };
     }
-    return 'Unknown';
-  };
+    if (viewMode === 'lessons' && selectedLevel) {
+      return { eyebrow: selectedLanguage?.name ?? 'Lessons', title: selectedLevel.name };
+    }
+    return { eyebrow: 'Library', title: 'Lessons' };
+  })();
 
-  // Render a single list item
-  const renderItem = ({ item }: { item: Language | Level | Lesson }) => (
-    <TouchableOpacity
-      style={styles.listItem}
-      onPress={() => handleItemPress(item)}
-      activeOpacity={0.7}
-    >
-      <Text style={styles.listItemText}>{getItemName(item)}</Text>
-      <Text style={styles.chevron}>›</Text>
-    </TouchableOpacity>
-  );
+  const displayData = ((): Array<Language | Level | Lesson> => {
+    if (viewMode === 'languages' && manifest) return manifest.languages;
+    if (viewMode === 'levels' && selectedLanguage) return selectedLanguage.levels;
+    if (viewMode === 'lessons' && selectedLevel) return selectedLevel.lessons;
+    return [];
+  })();
 
-  // Loading state
   if (loading) {
     return (
-      <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#007AFF" />
-        <Text style={styles.loadingText}>Loading lessons...</Text>
-      </View>
+      <SafeAreaView style={styles.safeArea} edges={['top', 'bottom']}>
+        <View style={styles.center}>
+          <ActivityIndicator size="small" color={theme.colors.accent} />
+          <Text style={styles.notice}>Loading lessons…</Text>
+        </View>
+      </SafeAreaView>
     );
   }
 
-  // Error state
   if (error) {
     return (
-      <View style={styles.centerContainer}>
-        <Text style={styles.errorText}>❌ {error}</Text>
-        <TouchableOpacity style={styles.retryButton} onPress={loadManifest}>
-          <Text style={styles.retryButtonText}>Retry</Text>
-        </TouchableOpacity>
-        <TouchableOpacity style={styles.signOutButton} onPress={signOut}>
-          <Text style={styles.signOutText}>Sign out</Text>
-        </TouchableOpacity>
-      </View>
+      <SafeAreaView style={styles.safeArea} edges={['top', 'bottom']}>
+        <View style={styles.center}>
+          <Text style={styles.eyebrow}>Couldn’t load</Text>
+          <Text style={styles.errorMessage}>{error}</Text>
+          <TouchableOpacity style={styles.primaryButton} onPress={loadManifest} activeOpacity={0.85}>
+            <Text style={styles.primaryButtonText}>Try again</Text>
+          </TouchableOpacity>
+          <TouchableOpacity style={styles.textButton} onPress={signOut} hitSlop={10}>
+            <Text style={styles.textButtonLabel}>Sign out</Text>
+          </TouchableOpacity>
+        </View>
+      </SafeAreaView>
     );
   }
 
-  // Main directory view
+  const renderItem = ({ item }: { item: Language | Level | Lesson }) => {
+    const isLesson = viewMode === 'lessons';
+    const lesson = isLesson ? (item as Lesson) : null;
+    const parsed = lesson ? parseLessonTitle(lesson.title) : null;
+
+    let primary = 'Unknown';
+    let meta: string | null = null;
+
+    if ('name' in item) {
+      primary = item.name;
+      if ('lessons' in item) {
+        const count = item.lessons.length;
+        meta = `${count} ${count === 1 ? 'lesson' : 'lessons'}`;
+      }
+    } else if ('title' in item) {
+      primary = parsed ? parsed.name : item.title;
+    }
+
+    if (viewMode === 'languages' && 'levels' in item) {
+      const count = item.levels.length;
+      meta = `${count} ${count === 1 ? 'module' : 'modules'}`;
+    }
+
+    return (
+      <TouchableOpacity
+        style={styles.row}
+        onPress={() => handleItemPress(item)}
+        activeOpacity={0.55}
+      >
+        {parsed && <Text style={styles.rowIndex}>{parsed.number.padStart(2, '0')}</Text>}
+        <View style={styles.rowText}>
+          <Text style={styles.rowTitle} numberOfLines={2}>
+            {primary}
+          </Text>
+          {meta ? <Text style={styles.rowMeta}>{meta}</Text> : null}
+        </View>
+        <Text style={styles.chevron}>›</Text>
+      </TouchableOpacity>
+    );
+  };
+
   return (
-    <View style={styles.container}>
-      {/* Header */}
+    <SafeAreaView style={styles.safeArea} edges={['top', 'bottom']}>
       <View style={styles.header}>
-        <Text style={styles.title} pointerEvents="none">{getTitle()}</Text>
-        {viewMode !== 'languages' && (
-          <TouchableOpacity
-            style={styles.backButton}
-            onPress={handleBackPress}
-            activeOpacity={0.7}
-            hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
-          >
-            <Text style={styles.backButtonText}>‹ Back</Text>
-          </TouchableOpacity>
-        )}
+        <View style={styles.headerRow}>
+          {viewMode !== 'languages' && (
+            <TouchableOpacity
+              style={styles.backButton}
+              onPress={handleBackPress}
+              activeOpacity={0.6}
+              hitSlop={8}
+              accessibilityRole="button"
+              accessibilityLabel="Back"
+            >
+              <Text style={styles.backGlyph}>‹</Text>
+            </TouchableOpacity>
+          )}
+          <View style={styles.headerText}>
+            <Text style={styles.eyebrow}>{header.eyebrow}</Text>
+            <Text style={styles.title} numberOfLines={1}>
+              {header.title}
+            </Text>
+          </View>
+        </View>
       </View>
 
-      {/* List */}
       <FlatList
-        data={getDisplayData()}
+        data={displayData}
         renderItem={renderItem}
         keyExtractor={(item) => item.id}
         style={styles.list}
         contentContainerStyle={styles.listContent}
+        showsVerticalScrollIndicator={false}
         ItemSeparatorComponent={() => <View style={styles.separator} />}
+        ListEmptyComponent={<Text style={styles.notice}>Nothing here yet.</Text>}
       />
 
-      {/* Footer info (for testing) */}
       <View style={styles.footer}>
-        <Text style={styles.footerText}>{currentEmail()}</Text>
-        <TouchableOpacity onPress={signOut} hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}>
-          <Text style={styles.signOutText}>Sign out</Text>
+        <Text style={styles.footerEmail} numberOfLines={1}>
+          {currentEmail()}
+        </Text>
+        <TouchableOpacity onPress={signOut} hitSlop={10} activeOpacity={0.6}>
+          <Text style={styles.signOut}>Sign out</Text>
         </TouchableOpacity>
       </View>
-    </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  safeArea: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: theme.colors.background,
   },
-  centerContainer: {
+  center: {
     flex: 1,
-    justifyContent: 'center',
     alignItems: 'center',
-    padding: 20,
-    backgroundColor: '#f5f5f5',
+    justifyContent: 'center',
+    paddingHorizontal: 32,
+  },
+  notice: {
+    ...theme.typography.body,
+    color: theme.colors.muted,
+    marginTop: 12,
+    textAlign: 'center',
   },
   header: {
-    backgroundColor: '#fff',
-    paddingTop: 50,
-    paddingBottom: 15,
-    paddingHorizontal: 16,
-    borderBottomWidth: 1,
-    borderBottomColor: '#e0e0e0',
-    position: 'relative',
+    paddingHorizontal: 24,
+    paddingTop: 16,
+    paddingBottom: 22,
+  },
+  headerRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
   },
   backButton: {
-    position: 'absolute',
-    left: 8,
-    top: 44,
-    minWidth: 44,
-    minHeight: 44,
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: theme.colors.line,
+    backgroundColor: theme.colors.surface,
+    alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 12,
-    zIndex: 10,
+    marginLeft: -4,
   },
-  backButtonText: {
-    fontSize: 18,
-    color: '#007AFF',
-    fontWeight: '600',
+  backGlyph: {
+    fontSize: 30,
+    lineHeight: 32,
+    color: theme.colors.ink,
+    marginTop: -2,
+  },
+  headerText: {
+    flex: 1,
+  },
+  eyebrow: {
+    ...theme.typography.eyebrow,
+    color: theme.colors.accent,
+    marginBottom: 6,
   },
   title: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    textAlign: 'center',
-    color: '#000',
+    ...theme.typography.title,
+    color: theme.colors.ink,
   },
   list: {
     flex: 1,
   },
   listContent: {
-    padding: 16,
+    paddingHorizontal: 24,
+    paddingBottom: 24,
   },
-  listItem: {
-    backgroundColor: '#fff',
-    padding: 18,
-    borderRadius: 10,
+  row: {
     flexDirection: 'row',
-    justifyContent: 'space-between',
     alignItems: 'center',
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.1,
-    shadowRadius: 3,
-    elevation: 2,
+    paddingVertical: 18,
+    gap: 14,
   },
-  listItemText: {
-    fontSize: 17,
-    color: '#000',
+  rowIndex: {
+    width: 28,
+    fontSize: 12,
+    fontWeight: '700',
+    letterSpacing: 1,
+    color: theme.colors.accent,
+  },
+  rowText: {
     flex: 1,
+  },
+  rowTitle: {
+    fontSize: 17,
+    fontWeight: '600',
+    color: theme.colors.ink,
+    lineHeight: 23,
+  },
+  rowMeta: {
+    ...theme.typography.caption,
+    color: theme.colors.muted,
+    marginTop: 2,
   },
   chevron: {
     fontSize: 28,
-    color: '#c0c0c0',
+    lineHeight: 30,
+    color: theme.colors.faint,
     fontWeight: '300',
   },
   separator: {
-    height: 12,
-  },
-  loadingText: {
-    marginTop: 12,
-    fontSize: 16,
-    color: '#666',
-  },
-  errorText: {
-    fontSize: 16,
-    color: '#d32f2f',
-    textAlign: 'center',
-    marginBottom: 20,
-  },
-  retryButton: {
-    backgroundColor: '#007AFF',
-    paddingHorizontal: 24,
-    paddingVertical: 12,
-    borderRadius: 8,
-  },
-  retryButtonText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
+    height: 1,
+    backgroundColor: theme.colors.line,
   },
   footer: {
-    backgroundColor: '#fff',
-    padding: 12,
-    borderTopWidth: 1,
-    borderTopColor: '#e0e0e0',
     flexDirection: 'row',
-    justifyContent: 'space-between',
     alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 16,
+    paddingHorizontal: 24,
+    paddingVertical: 14,
+    borderTopWidth: 1,
+    borderTopColor: theme.colors.line,
   },
-  footerText: {
-    fontSize: 12,
-    color: '#999',
+  footerEmail: {
+    ...theme.typography.caption,
+    color: theme.colors.muted,
+    flex: 1,
   },
-  signOutButton: {
+  signOut: {
+    fontSize: 13,
+    fontWeight: '600',
+    color: theme.colors.accent,
+  },
+  errorMessage: {
+    ...theme.typography.body,
+    color: theme.colors.ink,
+    textAlign: 'center',
+    marginTop: 10,
+    marginBottom: 24,
+  },
+  primaryButton: {
+    backgroundColor: theme.colors.ink,
+    borderRadius: theme.radii.md,
+    paddingHorizontal: 26,
+    paddingVertical: 14,
+  },
+  primaryButtonText: {
+    color: theme.colors.surface,
+    fontSize: 15,
+    fontWeight: '600',
+  },
+  textButton: {
     marginTop: 16,
     padding: 8,
   },
-  signOutText: {
+  textButtonLabel: {
     fontSize: 14,
-    color: '#007AFF',
+    fontWeight: '600',
+    color: theme.colors.accent,
   },
 });
-

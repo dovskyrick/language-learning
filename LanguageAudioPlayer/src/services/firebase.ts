@@ -3,10 +3,9 @@
  * Storage rules only let the admin account read them (AudioGeneration/storage.rules).
  */
 import { FIREBASE } from '../../firebaseConfig';
+import type { AudioSource } from '../audio/types';
 import { Manifest } from '../types';
 import { errorText, token } from './auth';
-
-export interface AudioSource { uri: string; headers: Record<string, string> }
 
 const objectUrl = (path: string) =>
   `https://firebasestorage.googleapis.com/v0/b/${FIREBASE.storageBucket}/o/${encodeURIComponent(path)}?alt=media`;
