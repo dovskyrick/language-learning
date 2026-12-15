@@ -46,8 +46,9 @@ const [language, module] = target.split('/');
 const MODEL = process.env.TTS_MODEL || 'tts-1';
 const VOICE = { narrator: process.env.NARRATOR_VOICE || 'alloy', target: process.env.TARGET_VOICE || 'alloy' };
 const SPEED = { narrator: 1, target: Number(process.env.TARGET_SPEED || 1) };
-const ROBOT: RobotVoice = { voice: 'mb-gr2', speed: 140, pitch: 50 };
-const PREVIEW_VOICE = { narrator: 'en', target: 'el' };
+const ROBOT_VOICE: Record<string, string> = { greek: 'mb-gr2', french: 'mb-fr4' };
+const ROBOT: RobotVoice = { voice: ROBOT_VOICE[language] ?? 'mb-gr2', speed: 140, pitch: 50 };
+const PREVIEW_VOICE = { narrator: 'en', target: language === 'french' ? 'fr' : 'el' };
 const LEAD_IN = 0.5; // seconds of silence at the very start
 
 const curDir = resolve('curriculum', language, module);
