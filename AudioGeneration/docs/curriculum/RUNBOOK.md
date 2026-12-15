@@ -38,4 +38,4 @@ Long lessons: write the JSON in parts if needed, but the final file must be one 
 - Run `approve` or `publish`. Those are for humans.
 - Edit `module.json`, the method files, the code in `src/curriculum/`, or any line with `"locked": true`.
 - Use or recall text from any commercial language course. Write everything fresh.
-- Run `npm run generate` (it spends money on audio).
+- Run `npm run generate` or `npm run lesson:render -- ... --upload` (they spend money on audio).

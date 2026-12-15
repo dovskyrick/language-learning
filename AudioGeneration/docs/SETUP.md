@@ -52,7 +52,8 @@ The Admin SDK bypasses Storage rules for writes. Reads by the player/BackOffice 
 ```bash
 npm run test:curriculum     # unit tests (scheduler, checker, renderer, syllables)
 npm test                    # OpenAI + Firebase connection check (legacy test script)
-npm run lesson:render -- greek/module1 1 --dry-run   # free render plan
+npm run generate -- --help                         # interactive menu help
+npm run lesson:render -- greek/module1 1 --dry-run # free render plan
 ```
 
 ## Troubleshooting

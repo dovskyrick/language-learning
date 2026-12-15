@@ -12,7 +12,9 @@ See `curriculum/README.md` and `curriculum/RUNBOOK.md` for writing lessons.
 
 ## Render and upload
 
-`src/engine/render.ts` (`npm run lesson:render -- <language>/<module> <N|A-B|all> [--dry-run] [--preview] [--upload]`):
+Human entry point: `npm run generate` (`src/generate.ts`) scans `curriculum/` for languages and modules, asks language → module → lessons (`all`, `N`, `A-B`) → upload, then runs the renderer below.
+
+Renderer: `src/engine/render.ts` (`npm run lesson:render -- <language>/<module> <N|A-B|all> [--dry-run] [--preview] [--upload]`):
 
 1. Reads lesson JSON and `items.json`.
 2. Picks a voice per line (`src/engine/voices.ts`):
@@ -37,11 +39,12 @@ OpenAI clips are cached by model/voice/speed/text hash in `output/tts-cache/`. C
 | Path | Role |
 |---|---|
 | `src/curriculum/` | scheduler, brief, checker, script renderer, CLI |
+| `src/generate.ts` | interactive `npm run generate` menu (languages/modules from `curriculum/`) |
 | `src/engine/` | voices, renderer, loudness, manifest upsert |
 | `src/syllables/` | syllabifier, robot eSpeak/MBROLA wrapper, PCM tools, syllable library upload/review |
 | `src/firebase-storage.ts` | Firebase Admin upload service |
 | `src/cost-tracker.ts` | budget + spend log |
-| `src/index.ts`, `src/lesson-*.ts`, `src/vocab-*.ts` | legacy `lessons-content/` + vocabulary pipeline (`npm run generate`, `repair-vocab`); not used by the curriculum renderer |
+| `src/index.ts`, `src/lesson-*.ts`, `src/vocab-*.ts` | legacy `lessons-content/` + vocabulary pipeline (`npm run generate:legacy`, `repair-vocab`); not used by the curriculum renderer |
 
 ## Other commands
 
