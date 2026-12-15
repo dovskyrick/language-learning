@@ -5,7 +5,7 @@ Human-in-the-loop checklist for rendering a whole module and uploading it to the
 ## 1. Setup (once per PC)
 - [ ] `cd ~/Dev/language-learning/AudioGeneration && npm install`
 - [ ] `.env` has `OPENAI_API_KEY`; `firebase-service-account.json` is in this folder (see `docs/SETUP.md`).
-- [ ] `sudo apt install espeak-ng mbrola mbrola-gr2 mbrola-fr4` (Greek uses `gr2`, French uses `fr4`).
+- [ ] `sudo apt install ffmpeg espeak-ng mbrola mbrola-gr2 mbrola-fr4` (Greek uses `gr2`, French uses `fr4`).
 
 ## 2. Budget
 - [ ] Optional: edit `budgetLimit` in `cost-tracker.json`. Rendering stops before going over it.

@@ -1,15 +1,20 @@
-/** Decode and encode audio with the bundled ffmpeg (mono, 24 kHz float PCM). */
+/** Decode and encode audio with bundled ffmpeg, falling back to system ffmpeg (mono, 24 kHz float PCM). */
 import { spawnSync } from 'child_process';
-import ffmpegPath from 'ffmpeg-static';
+import { existsSync } from 'fs';
+import ffmpegStatic from 'ffmpeg-static';
 
 export const SAMPLE_RATE = 24000;
 
+const bundled = ffmpegStatic as unknown as string | null;
+export const FFMPEG_BIN = process.env.FFMPEG_BIN || (bundled && existsSync(bundled) ? bundled : 'ffmpeg');
+
 function ffmpeg(args: string[], input?: Buffer): Buffer {
-  const r = spawnSync(ffmpegPath as unknown as string, ['-hide_banner', '-loglevel', 'error', ...args], {
+  const r = spawnSync(FFMPEG_BIN, ['-hide_banner', '-loglevel', 'error', ...args], {
     input,
     maxBuffer: 1 << 28,
   });
-  if (r.status !== 0) throw new Error(`ffmpeg failed: ${r.stderr?.toString()}`);
+  if (r.error) throw new Error(`ffmpeg failed to start (${FFMPEG_BIN}): ${r.error.message}`);
+  if (r.status !== 0) throw new Error(`ffmpeg failed (${FFMPEG_BIN}): ${r.stderr?.toString().trim() || `exit ${r.status}`}`);
   return r.stdout;
 }
 

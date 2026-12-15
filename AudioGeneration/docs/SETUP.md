@@ -8,11 +8,13 @@ All commands run from `AudioGeneration/`.
 npm install
 ```
 
-System tools for the robot voice (eSpeak NG + MBROLA):
+System tools: ffmpeg plus eSpeak NG/MBROLA for the robot voice:
 
 ```bash
-sudo apt install espeak-ng mbrola mbrola-gr2 mbrola-fr4
+sudo apt install ffmpeg espeak-ng mbrola mbrola-gr2 mbrola-fr4
 ```
+
+The renderer uses `ffmpeg-static` if its binary downloaded, otherwise system `ffmpeg` (override with `FFMPEG_BIN`).
 
 ## 2. `.env`
 
