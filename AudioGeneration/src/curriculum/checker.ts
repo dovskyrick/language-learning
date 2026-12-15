@@ -113,7 +113,9 @@ export function checkLesson(config: ModuleConfig, items: Item[], skeleton: Beat[
     const hasSay = typeof line.say === 'string' && line.say.trim().length > 0;
     const hasTarget = typeof line.target === 'string' && line.target.trim().length > 0;
     if (hasSay === hasTarget) errors.push(`${where}: needs exactly one of "say" or "target"`);
-    if (typeof line.pause !== 'number' || line.pause < 0.5 || line.pause > 12) errors.push(`${where}: pause must be 0.5-12 seconds`);
+    const shortDialogue = beat.type === 'dialogue' && !!config.pausePolicy?.dialoguePauseRange;
+    const minPause = shortDialogue ? (config.pausePolicy?.minPause ?? 0.2) : 0.5;
+    if (typeof line.pause !== 'number' || line.pause < minPause || line.pause > 12) errors.push(`${where}: pause must be ${minPause}-12 seconds`);
     if (hasSay && /[Ͱ-Ͽἀ-῿]/.test(line.say!) && config.language === 'greek') {
       errors.push(`${where}: Greek text inside "say" — put target-language speech in its own "target" line`);
     }
@@ -154,8 +156,8 @@ export function checkLesson(config: ModuleConfig, items: Item[], skeleton: Beat[
           }
         }
       }
-      // The learner needs time to repeat after the native voice.
-      if (line.pause < repeatGap(target)) errors.push(`${where}: pause ${line.pause}s too short to repeat "${target}" (min ${repeatGap(target)}s)`);
+      // The learner needs time to repeat after the native voice. The opening dialogue is listen-only.
+      if (!shortDialogue && line.pause < repeatGap(target)) errors.push(`${where}: pause ${line.pause}s too short to repeat "${target}" (min ${repeatGap(target)}s)`);
     }
 
     // Prompt → answer: the instructor's question needs a pause long enough to answer.

@@ -6,18 +6,20 @@
  *   start a Greek word goes to the next syllable; double letters split.
  */
 
-const VOWELS = new Set('αεηιουωάέήίόύώϊϋΐΰ');
+const VOWELS = new Set('αεηιουωάέήίόύώϊϋΐΰaeiouyàâäéèêëîïôöùûüÿœæ');
 const BASE: Record<string, string> = {
   ά: 'α', έ: 'ε', ή: 'η', ί: 'ι', ό: 'ο', ύ: 'υ', ώ: 'ω', ϊ: 'ι', ϋ: 'υ', ΐ: 'ι', ΰ: 'υ', ς: 'σ',
+  à: 'a', â: 'a', ä: 'a', é: 'e', è: 'e', ê: 'e', ë: 'e', î: 'i', ï: 'i', ô: 'o', ö: 'o', ù: 'u', û: 'u', ü: 'u', ÿ: 'y', œ: 'oe', æ: 'ae',
 };
 const ACCENTED = new Set('άέήίόύώΐΰ');
 const DIAERESIS = new Set('ϊϋΐΰ');
-const DIGRAPHS = new Set(['αι', 'ει', 'οι', 'υι', 'ου', 'αυ', 'ευ', 'ηυ']);
+const DIGRAPHS = new Set(['αι', 'ει', 'οι', 'υι', 'ου', 'αυ', 'ευ', 'ηυ', 'au', 'eau', 'eu', 'ou', 'ai', 'ei', 'oi']);
 
 const ONSETS = new Set(
   ('βγ βδ βλ βρ γδ γκ γλ γν γρ δρ θλ θν θρ κλ κν κρ κτ μν μπ ντ πλ πν πρ πτ ' +
     'σβ σγ σθ σκ σλ σμ σν σπ στ σφ σχ τζ τμ τρ τσ φθ φλ φν φρ χθ χλ χν χρ ' +
-    'γκρ μπρ μπλ ντρ σκλ σκρ σπλ σπρ στρ σφρ σχν σχρ').split(' '),
+    'γκρ μπρ μπλ ντρ σκλ σκρ σπλ σπρ στρ σφρ σχν σχρ ' +
+    'bl br ch cl cr dr fl fr gl gr ph pl pr qu tr vr').split(' '),
 );
 
 const base = (c: string) => BASE[c] ?? c;
@@ -90,5 +92,6 @@ export function syllabify(text: string): string[] {
 
 /** Compare text ignoring case, accents and final sigma. */
 export function plain(s: string): string {
-  return [...s.toLowerCase()].map(base).join('').replace(/[^α-ω]/g, '');
+  const stripped = s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  return [...stripped].map(base).join('').replace(/[^a-zα-ω]/g, '');
 }

@@ -1,0 +1,1744 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Je n'aime pas, beaucoup",
+      "items": [
+        "i114",
+        "i115"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "le chocolat, les légumes",
+      "items": [
+        "i117",
+        "i118"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"I like\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour J'aime",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"I like\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"I like\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"that one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "celui-là",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + I like + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît J'aime un café",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais J'aime",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"I don't like\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"I like\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"I don't like\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "c'est cher",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"I don't like\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Do you remember how to say \"cheap\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "pas cher",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: thank you + I don't like + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Merci Je n'aime pas Oui",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Non J'aime",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"a lot\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"I don't like\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"the market\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "le marché",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"a lot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "How do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "des pommes",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + a lot + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Au revoir beaucoup de l'eau",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now build a new sentence: how much is it? + I like.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Combien ça coûte ? J'aime",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the cheese\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"a lot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "des fraises",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now build a new sentence: one / a (masculine) + the cheese + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "un le fromage et",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Tell me: \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "un thé J'aime",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"the chocolate\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the chocolate\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"this one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "celui-ci",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: for you (polite) + the chocolate + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "pour vous le chocolat un peu",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "zéro",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "encore un J'aime",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"I like\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To say \"the vegetables\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say \"my phone number\" in French.",
+      "pause": 5
+    },
+    {
+      "beat": "b046",
+      "target": "mon numéro de téléphone",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: what is your name? (polite) + the vegetables + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Comment vous appelez-vous ? les légumes Je m'appelle...",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"what is your number? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b049",
+      "target": "Quel est votre numéro ?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"I don't like\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "To say \"the meat\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What is the word for \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "six",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the vegetables.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Enchanté les légumes",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: me + the meat + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "moi la viande vous",
+      "items": [
+        "i020",
+        "i119",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "To say \"the fish\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"the fish\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Tell me: \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "sept",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "What is the word for \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a friend (male) + the meat.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "un ami la viande",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now build a new sentence: here is + the fish + madam.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "voici le poisson madame",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me: \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "How do you say \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "What is the word for \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (polite) + I like.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "D'où venez-vous ? J'aime",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: I come from... + I don't like + I am.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Je viens de... Je n'aime pas Je suis",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Tell me: \"tomorrow\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: French (male) + a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "français beaucoup",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: English (male) + the cheese + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "anglais le fromage j'habite à...",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Do you remember how to say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Paris + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Paris le chocolat",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Tell me: \"so / well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + the vegetables + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londres les légumes deux",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "trois la viande",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + the fish + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "quatre le poisson cinq",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Say \"a newspaper\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "un euro J'aime",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: a stamp + I don't like + that's all.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "un timbre Je n'aime pas C'est tout",
+      "items": [
+        "i039",
+        "i114",
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: a baguette + a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "une baguette beaucoup",
+      "items": [
+        "i041",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: a croissant + the cheese + bread.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "un croissant le fromage du pain",
+      "items": [
+        "i042",
+        "i116",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: I'll take / I'm taking + the chocolate.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Je prends le chocolat",
+      "items": [
+        "i044",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What is the word for \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: one / a (feminine) + the vegetables + a cake.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "une les légumes un gâteau",
+      "items": [
+        "i045",
+        "i118",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: it is + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "c'est la viande",
+      "items": [
+        "i047",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: very good + the fish + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "très bon le poisson Bonsoir",
+      "items": [
+        "i048",
+        "i120",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good night + I like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bonne nuit J'aime",
+      "items": [
+        "i050",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I like\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't like\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"that one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "celui-là",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it's expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "c'est cher",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"cheap\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pas cher",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le marché",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "des pommes",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "des fraises",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "celui-ci",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zéro",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my phone number\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "mon numéro de téléphone",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"what is your number? (polite)\". Say it back.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b095",
+      "target": "Quel est votre numéro ?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "six",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sept",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 15. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

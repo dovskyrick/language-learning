@@ -1,0 +1,1732 @@
+{
+  "lesson": 10,
+  "title": "Review lesson",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Review lesson: a full morning in the city, mixing everything so far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "voilà, d'accord",
+      "items": [
+        "i074",
+        "i075"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "bon, maintenant",
+      "items": [
+        "i077",
+        "i078"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"so / well\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour Alors",
+      "items": [
+        "i001",
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"so / well\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"at the corner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + so / well + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît Alors un café",
+      "items": [
+        "i002",
+        "i073",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais Alors",
+      "items": [
+        "i004",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"there you are / here it is\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "voilà",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"so / well\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"there you are / here it is\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "voilà",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"turn (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"there you are / here it is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "voilà",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: thank you + there you are / here it is + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Merci voilà Oui",
+      "items": [
+        "i005",
+        "i074",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Say \"to the left\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Non Alors",
+      "items": [
+        "i007",
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"okay\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "d'accord",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"there you are / here it is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "voilà",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "d'accord",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"to the right\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"okay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "d'accord",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: goodbye + okay + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Au revoir d'accord de l'eau",
+      "items": [
+        "i008",
+        "i075",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: how much is it? + so / well.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Combien ça coûte ? Alors",
+      "items": [
+        "i010",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat: \"sorry\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"near\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"okay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "d'accord",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"sorry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"sorry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: one / a (masculine) + sorry + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "un pardon et",
+      "items": [
+        "i011",
+        "i076",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Say \"far\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "un thé Alors",
+      "items": [
+        "i013",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat: \"good (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"sorry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the metro\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"good (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: for you (polite) + good (masculine) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "pour vous bon un peu",
+      "items": [
+        "i014",
+        "i077",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "encore un Alors",
+      "items": [
+        "i016",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"now\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "nant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "tenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"so / well\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"good (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say \"straight ahead\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "tout droit",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Now build a new sentence: what is your name? (polite) + now + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b047",
+      "target": "Comment vous appelez-vous ? maintenant Je m'appelle...",
+      "items": [
+        "i017",
+        "i078",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Here is how to say \"today\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "i",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "jourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"there you are / here it is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "voilà",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"today\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Excusez-moi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Enchanté maintenant",
+      "items": [
+        "i019",
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Où est...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"okay\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "d'accord",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Listen, then repeat: \"tomorrow\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is the word for \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "l'hôtel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"tomorrow\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: me + now + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "moi maintenant vous",
+      "items": [
+        "i020",
+        "i078",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"sorry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: a friend (male) + today.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "un ami aujourd'hui",
+      "items": [
+        "i022",
+        "i079"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: here is + tomorrow + madam.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "voici demain madame",
+      "items": [
+        "i023",
+        "i080",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"the bus stop\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "l'arrêt de bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me: \"tomorrow\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now build a new sentence: where are you from? (polite) + so / well.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "D'où venez-vous ? Alors",
+      "items": [
+        "i025",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: I come from... + there you are / here it is + I am.",
+      "pause": 6
+    },
+    {
+      "beat": "b069",
+      "target": "Je viens de... voilà Je suis",
+      "items": [
+        "i026",
+        "i074",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: French (male) + okay.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "français d'accord",
+      "items": [
+        "i028",
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Say \"good (masculine)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Tell me: \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: English (male) + sorry + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "anglais pardon j'habite à...",
+      "items": [
+        "i029",
+        "i076",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: Paris + good (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Paris bon",
+      "items": [
+        "i031",
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: London + now + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londres maintenant deux",
+      "items": [
+        "i032",
+        "i078",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Say \"that's all\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: three + today.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "trois aujourd'hui",
+      "items": [
+        "i034",
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: four + tomorrow + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "quatre demain cinq",
+      "items": [
+        "i035",
+        "i080",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "What is the word for \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: one euro + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "un euro Alors",
+      "items": [
+        "i037",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Say \"two\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: a newspaper + there you are / here it is + a baguette.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "un journal voilà une baguette",
+      "items": [
+        "i038",
+        "i074",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: a croissant + okay.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "un croissant d'accord",
+      "items": [
+        "i042",
+        "i075"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: bread + sorry + I'll take / I'm taking.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "du pain pardon Je prends",
+      "items": [
+        "i043",
+        "i076",
+        "i044"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: one / a (feminine) + good (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "une bon",
+      "items": [
+        "i045",
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Tell me: \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a cake + now + it is.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "un gâteau maintenant c'est",
+      "items": [
+        "i046",
+        "i078",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: very good + today.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "très bon aujourd'hui",
+      "items": [
+        "i048",
+        "i079"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: good evening + tomorrow + good night.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Bonsoir demain Bonne nuit",
+      "items": [
+        "i049",
+        "i080",
+        "i050"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: how are you? (informal) + so / well.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Comment ça va ? Alors",
+      "items": [
+        "i051",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Alors",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"there you are / here it is\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "voilà",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "d'accord",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"sorry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "pardon",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "bon",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "maintenant",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "aujourd'hui",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "demain",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"at the corner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"turn (polite command)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "tout droit",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Excusez-moi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Où est...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "l'hôtel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "l'arrêt de bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 10. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

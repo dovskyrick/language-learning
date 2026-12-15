@@ -1,0 +1,1744 @@
+{
+  "lesson": 16,
+  "title": "At a bistro",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At a bistro: a table for two, the menu, the bill please. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "le menu, l'addition",
+      "items": [
+        "i122",
+        "i123"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "un serveur, Je vais commander",
+      "items": [
+        "i125",
+        "i126"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"a table for two\", you use:",
+      "pause": 1
+    },
+    {
+      "beat": "b003",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + a table for two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour une table pour deux",
+      "items": [
+        "i001",
+        "i121"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"a table for two\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"a table for two\" in French.",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"I like\".",
+      "pause": 3
+    },
+    {
+      "beat": "b007",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + a table for two + a coffee.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît une table pour deux un café",
+      "items": [
+        "i002",
+        "i121",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + a table for two.",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais une table pour deux",
+      "items": [
+        "i004",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"the menu\".",
+      "pause": 1
+    },
+    {
+      "beat": "b010",
+      "target": "le menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"a table for two\" in French.",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"the menu\".",
+      "pause": 4.4
+    },
+    {
+      "beat": "b012",
+      "target": "le menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"I don't like\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "le menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b015",
+      "say": "Do you remember how to say \"a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: thank you + the menu + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Merci le menu Oui",
+      "items": [
+        "i005",
+        "i122",
+        "i006"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + a table for two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b017",
+      "target": "Non une table pour deux",
+      "items": [
+        "i007",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"the bill\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "l'addition",
+      "items": [
+        "i123"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "le menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "l'addition",
+      "items": [
+        "i123"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"the cheese\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"the bill\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "l'addition",
+      "items": [
+        "i123"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b023",
+      "say": "How do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + the bill + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Au revoir l'addition de l'eau",
+      "items": [
+        "i008",
+        "i123",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now build a new sentence: how much is it? + a table for two.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b025",
+      "target": "Combien ça coûte ? une table pour deux",
+      "items": [
+        "i010",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the bill, please\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"the bill\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "l'addition",
+      "items": [
+        "i123"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the bill, please\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b028",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the bill, please\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b031",
+      "say": "Now build a new sentence: one / a (masculine) + the bill, please + and.",
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "target": "un L'addition, s'il vous plaît et",
+      "items": [
+        "i011",
+        "i124",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Tell me: \"the meat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + a table for two.",
+      "pause": 6
+    },
+    {
+      "beat": "b033",
+      "target": "un thé une table pour deux",
+      "items": [
+        "i013",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"a waiter\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "un serveur",
+      "items": [
+        "i125"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the bill, please\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b035",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"a waiter\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "un serveur",
+      "items": [
+        "i125"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"the fish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "un serveur",
+      "items": [
+        "i125"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: for you (polite) + a waiter + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "pour vous un serveur un peu",
+      "items": [
+        "i014",
+        "i125",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "le marché",
+      "items": [
+        "i105"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + a table for two.",
+      "pause": 6
+    },
+    {
+      "beat": "b041",
+      "target": "encore un une table pour deux",
+      "items": [
+        "i016",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"a table for two\".",
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b043",
+      "say": "To say \"I am going to order\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "un serveur",
+      "items": [
+        "i125"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"I am going to order\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b046",
+      "say": "Say \"apples\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "des pommes",
+      "items": [
+        "i106"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"I am going to order\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: what is your name? (polite) + I am going to order + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Comment vous appelez-vous ? Je vais commander Je m'appelle...",
+      "items": [
+        "i017",
+        "i126",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "des fraises",
+      "items": [
+        "i107"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "le menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b051",
+      "say": "To say \"do you have...? (polite)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"I am going to order\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b054",
+      "say": "What is the word for \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + I am going to order.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Enchanté Je vais commander",
+      "items": [
+        "i019",
+        "i126"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: me + do you have...? (polite) + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "target": "moi Vous avez... ? vous",
+      "items": [
+        "i020",
+        "i127",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "l'addition",
+      "items": [
+        "i123"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b059",
+      "say": "To say \"a reservation\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b059",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"a reservation\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b062",
+      "say": "Tell me: \"this one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "celui-ci",
+      "items": [
+        "i109"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b064",
+      "say": "What is the word for \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "le bus",
+      "items": [
+        "i081"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a friend (male) + do you have...? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "un ami Vous avez... ?",
+      "items": [
+        "i022",
+        "i127"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now build a new sentence: here is + a reservation + madam.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "voici une réservation madame",
+      "items": [
+        "i023",
+        "i128",
+        "i024"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me: \"the bill, please\".",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b068",
+      "say": "How do you say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "le centre-ville",
+      "items": [
+        "i082"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b069",
+      "say": "What is the word for \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (polite) + a table for two.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "D'où venez-vous ? une table pour deux",
+      "items": [
+        "i025",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: I come from... + the menu + I am.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Je viens de... le menu Je suis",
+      "items": [
+        "i026",
+        "i122",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Tell me: \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "un billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: French (male) + the bill.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "français l'addition",
+      "items": [
+        "i028",
+        "i123"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: English (male) + the bill, please + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "anglais L'addition, s'il vous plaît j'habite à...",
+      "items": [
+        "i029",
+        "i124",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Do you remember how to say \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "un serveur",
+      "items": [
+        "i125"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Paris + a waiter.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Paris un serveur",
+      "items": [
+        "i031",
+        "i125"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b077",
+      "say": "Tell me: \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "quel arrêt ?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + I am going to order + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londres Je vais commander deux",
+      "items": [
+        "i032",
+        "i126",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + do you have...? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "trois Vous avez... ?",
+      "items": [
+        "i034",
+        "i127"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + a reservation + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "quatre une réservation cinq",
+      "items": [
+        "i035",
+        "i128",
+        "i036"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b081",
+      "say": "Say \"a baguette\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "une baguette",
+      "items": [
+        "i041"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + a table for two.",
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "target": "un euro une table pour deux",
+      "items": [
+        "i037",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"I am going to order\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: a newspaper + the menu + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "un journal le menu un timbre",
+      "items": [
+        "i038",
+        "i122",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "un croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: that's all + the bill.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "C'est tout l'addition",
+      "items": [
+        "i040",
+        "i123"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: bread + the bill, please + I'll take / I'm taking.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b087",
+      "target": "du pain L'addition, s'il vous plaît Je prends",
+      "items": [
+        "i043",
+        "i124",
+        "i044"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: one / a (feminine) + a waiter.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "une un serveur",
+      "items": [
+        "i045",
+        "i125"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b089",
+      "say": "What is the word for \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "du pain",
+      "items": [
+        "i043"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: a cake + I am going to order + it is.",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "un gâteau Je vais commander c'est",
+      "items": [
+        "i046",
+        "i126",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: very good + do you have...? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "très bon Vous avez... ?",
+      "items": [
+        "i048",
+        "i127"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: good evening + a reservation + good night.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Bonsoir une réservation Bonne nuit",
+      "items": [
+        "i049",
+        "i128",
+        "i050"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: how are you? (informal) + a table for two.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b094",
+      "target": "Comment ça va ? une table pour deux",
+      "items": [
+        "i051",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a table for two\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "une table pour deux",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the menu\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "l'addition",
+      "items": [
+        "i123"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bill, please\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "L'addition, s'il vous plaît",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a waiter\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un serveur",
+      "items": [
+        "i125"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I am going to order\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je vais commander",
+      "items": [
+        "i126"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you have...? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vous avez... ?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "une réservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I like\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "J'aime",
+      "items": [
+        "i113"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't like\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je n'aime pas",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "beaucoup",
+      "items": [
+        "i115"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la viande",
+      "items": [
+        "i119"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le poisson",
+      "items": [
+        "i120"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le marché",
+      "items": [
+        "i105"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "des pommes",
+      "items": [
+        "i106"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "des fraises",
+      "items": [
+        "i107"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "celui-ci",
+      "items": [
+        "i109"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le bus",
+      "items": [
+        "i081"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le centre-ville",
+      "items": [
+        "i082"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "quel arrêt ?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a baguette\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "une baguette",
+      "items": [
+        "i041"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "du pain",
+      "items": [
+        "i043"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 16. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

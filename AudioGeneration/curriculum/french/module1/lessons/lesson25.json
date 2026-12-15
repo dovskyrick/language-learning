@@ -1,0 +1,1744 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "petit, rouge",
+      "items": [
+        "i194",
+        "i195"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Je le prends, la taille",
+      "items": [
+        "i197",
+        "i198"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"big (masculine)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour grand",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"big (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"big (masculine)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"at what time?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b007",
+      "target": "à quelle heure ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + big (masculine) + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît grand un café",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais grand",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"small (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "petit",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"big (masculine)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"small (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "petit",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"the port\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "le port",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "petit",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Do you remember how to say \"a return ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "un aller-retour",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: thank you + small (masculine) + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Merci petit Oui",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Non grand",
+      "items": [
+        "i007",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"red\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "petit",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"the beach\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "la plage",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"red\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "How do you say \"the platform / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "le quai",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + red + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Au revoir rouge de l'eau",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now build a new sentence: how much is it? + big (masculine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Combien ça coûte ? grand",
+      "items": [
+        "i010",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"too expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"red\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "le bateau",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now build a new sentence: one / a (masculine) + too expensive + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "un trop cher et",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Tell me: \"the island\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "l'île",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "un thé grand",
+      "items": [
+        "i013",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"I'll take it\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"I'll take it\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"let's go\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "allons-y",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: for you (polite) + I'll take it + a little.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b039",
+      "target": "pour vous Je le prends un peu",
+      "items": [
+        "i014",
+        "i197",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "la pluie",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "encore un grand",
+      "items": [
+        "i016",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"big (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To say \"the size\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say \"the sea\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "la mer",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: what is your name? (polite) + the size + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Comment vous appelez-vous ? la taille Je m'appelle...",
+      "items": [
+        "i017",
+        "i198",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "le vent",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "petit",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "To say \"the fitting room\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What is the word for \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Il pleut",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the size.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Enchanté la taille",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: me + the fitting room + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "moi la cabine vous",
+      "items": [
+        "i020",
+        "i199",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "To say \"a gift\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"a gift\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Tell me: \"the weather is nice\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "il fait beau",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "What is the word for \"shall we go?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "on y va ?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a friend (male) + the fitting room.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "un ami la cabine",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now build a new sentence: here is + a gift + madam.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "voici un cadeau madame",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me: \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "How do you say \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "bonne soirée",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "What is the word for \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (polite) + big (masculine).",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "D'où venez-vous ? grand",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: I come from... + small (masculine) + I am.",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Je viens de... petit Je suis",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Tell me: \"it is... (time)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "il est...",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: French (male) + red.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "français rouge",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: English (male) + too expensive + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "anglais trop cher j'habite à...",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Do you remember how to say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Paris + I'll take it.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Paris Je le prends",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Tell me: \"already\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "déjà",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + the size + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londres la taille deux",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "trois la cabine",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + a gift + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "quatre un cadeau cinq",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Say \"the cheese\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "un euro grand",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: a newspaper + small (masculine) + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "un journal petit un timbre",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: that's all + red.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "C'est tout rouge",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: a baguette + too expensive + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "une baguette trop cher un croissant",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + I'll take it.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "du pain Je le prends",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What is the word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: I'll take / I'm taking + the size + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Je prends la taille une",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a cake + the fitting room.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "un gâteau la cabine",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: it is + a gift + very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "c'est un cadeau très bon",
+      "items": [
+        "i047",
+        "i200",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + big (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bonsoir grand",
+      "items": [
+        "i049",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"big (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "grand",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"small (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "petit",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"red\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la cabine",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a gift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"at what time?\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "à quelle heure ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the port\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le port",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a return ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un aller-retour",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la plage",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the platform / quay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le quai",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le bateau",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "l'île",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"let's go\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "allons-y",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la pluie",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la mer",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le vent",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is raining\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Il pleut",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the weather is nice\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il fait beau",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "on y va ?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bonne soirée",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is... (time)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il est...",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "déjà",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le fromage",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le chocolat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "les légumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 25. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1682 @@
+{
+  "lesson": 7,
+  "title": "Times of day",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Times of day: good morning, good evening, how are you, so-so. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Bonne nuit, Comment ça va ?",
+      "items": [
+        "i050",
+        "i051"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Comme ci comme ça, Et vous ?",
+      "items": [
+        "i053",
+        "i054"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"good evening\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour Bonsoir",
+      "items": [
+        "i001",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"good evening\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"a cake\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "un gâteau",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + good evening + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît Bonsoir un café",
+      "items": [
+        "i002",
+        "i049",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais Bonsoir",
+      "items": [
+        "i004",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"good night\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Bonne nuit",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"good evening\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"good night\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Bonne nuit",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"it is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "c'est",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Bonne nuit",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: thank you + good night + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Merci Bonne nuit Oui",
+      "items": [
+        "i005",
+        "i050",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Say \"very good\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "très bon",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Non Bonsoir",
+      "items": [
+        "i007",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"how are you? (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Comment ça va ?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Bonne nuit",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"how are you? (informal)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "target": "Comment ça va ?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"a baguette\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "une baguette",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"how are you? (informal)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "Comment ça va ?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: goodbye + how are you? (informal) + some water.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b023",
+      "target": "Au revoir Comment ça va ? de l'eau",
+      "items": [
+        "i008",
+        "i051",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: how much is it? + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Combien ça coûte ? Bonsoir",
+      "items": [
+        "i010",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat: \"I'm well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"a croissant\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "un croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"how are you? (informal)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b027",
+      "target": "Comment ça va ?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: one / a (masculine) + I'm well + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "un Ça va bien et",
+      "items": [
+        "i011",
+        "i052",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Say \"bread\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "du pain",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "un thé Bonsoir",
+      "items": [
+        "i013",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat: \"so-so\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"so-so\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b035",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"I'll take / I'm taking\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Je prends",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"so-so\".",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: for you (polite) + so-so + a little.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b038",
+      "target": "pour vous Comme ci comme ça un peu",
+      "items": [
+        "i014",
+        "i053",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "encore un Bonsoir",
+      "items": [
+        "i016",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"and you? (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"good evening\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"so-so\".",
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"and you? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"and you? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "une",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Now build a new sentence: what is your name? (polite) + and you? (polite) + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b046",
+      "target": "Comment vous appelez-vous ? Et vous ? Je m'appelle...",
+      "items": [
+        "i017",
+        "i054",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"a newspaper\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Here is how to say \"thank you very much\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Bonne nuit",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"and you? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"thank you very much\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + and you? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Enchanté Et vous ?",
+      "items": [
+        "i019",
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: me + thank you very much + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "moi Merci beaucoup vous",
+      "items": [
+        "i020",
+        "i055",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"see you soon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"how are you? (informal)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Comment ça va ?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is the word for \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"that's all\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: a friend (male) + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "un ami Merci beaucoup",
+      "items": [
+        "i022",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: here is + see you soon + madam.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "voici À bientôt madame",
+      "items": [
+        "i023",
+        "i056",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Do you remember how to say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"see you soon\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? (polite) + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "D'où venez-vous ? Bonsoir",
+      "items": [
+        "i025",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "How do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: I come from... + good night + I am.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Je viens de... Bonne nuit Je suis",
+      "items": [
+        "i026",
+        "i050",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: French (male) + how are you? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "français Comment ça va ?",
+      "items": [
+        "i028",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: English (male) + I'm well + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "anglais Ça va bien j'habite à...",
+      "items": [
+        "i029",
+        "i052",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Paris + so-so.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Paris Comme ci comme ça",
+      "items": [
+        "i031",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"so-so\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "What is the word for \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "pour vous",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: London + and you? (polite) + four.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Londres Et vous ? quatre",
+      "items": [
+        "i032",
+        "i054",
+        "i035"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: five + thank you very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "cinq Merci beaucoup",
+      "items": [
+        "i036",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: one euro + see you soon + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "un euro À bientôt Bonjour",
+      "items": [
+        "i037",
+        "i056",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "How do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "un peu",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: please + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "s'il vous plaît Bonsoir",
+      "items": [
+        "i002",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you remember how to say \"and you? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: a coffee + good night + I would like.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "un café Bonne nuit Je voudrais",
+      "items": [
+        "i003",
+        "i050",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: thank you + how are you? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Merci Comment ça va ?",
+      "items": [
+        "i005",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "encore un",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: yes + I'm well + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Oui Ça va bien Non",
+      "items": [
+        "i006",
+        "i052",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: goodbye + so-so.",
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "target": "Au revoir Comme ci comme ça",
+      "items": [
+        "i008",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: some water + and you? (polite) + how much is it?.",
+      "pause": 8
+    },
+    {
+      "beat": "b086",
+      "target": "de l'eau Et vous ? Combien ça coûte ?",
+      "items": [
+        "i009",
+        "i054",
+        "i010"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "say": "Tell me: \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "de l'eau",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: one / a (masculine) + thank you very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "un Merci beaucoup",
+      "items": [
+        "i011",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: and + see you soon + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "et À bientôt un thé",
+      "items": [
+        "i012",
+        "i056",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: what is your name? (polite) + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Comment vous appelez-vous ? Bonsoir",
+      "items": [
+        "i017",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: my name is... + good night + nice to meet you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Je m'appelle... Bonne nuit Enchanté",
+      "items": [
+        "i018",
+        "i050",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: me + how are you? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "moi Comment ça va ?",
+      "items": [
+        "i020",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bonsoir",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good night\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bonne nuit",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"how are you? (informal)\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Comment ça va ?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"and you? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a cake\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un gâteau",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it is\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "c'est",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"very good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "très bon",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a baguette\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "une baguette",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "du pain",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take / I'm taking\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je prends",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one / a (feminine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "une",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pour vous",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a little\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un peu",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "encore un",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de l'eau",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 7. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

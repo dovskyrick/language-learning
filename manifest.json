@@ -1,87 +1,162 @@
 {
   "languages": [
     {
-      "id": "english",
-      "name": "English",
-      "levels": [
-        {
-          "id": "level1",
-          "name": "Level 1",
-          "lessons": [
-            {
-              "id": "lesson1",
-              "title": "Lesson 1",
-              "storagePath": "audio-lessons/english-level1-lesson1.mp3"
-            },
-            {
-              "id": "lesson2",
-              "title": "Lesson 2",
-              "storagePath": "audio-lessons/english-level1-lesson2.mp3"
-            }
-          ]
-        },
-        {
-          "id": "level2",
-          "name": "Level 2",
-          "lessons": [
-            {
-              "id": "lesson1",
-              "title": "Lesson 1",
-              "storagePath": "audio-lessons/english-level2-lesson1.mp3"
-            },
-            {
-              "id": "lesson2",
-              "title": "Lesson 2",
-              "storagePath": "audio-lessons/english-level2-lesson2.mp3"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "french",
-      "name": "French",
-      "levels": [
-        {
-          "id": "level1",
-          "name": "Level 1",
-          "lessons": [
-            {
-              "id": "lesson1",
-              "title": "Lesson 1",
-              "storagePath": "audio-lessons/french-level1-lesson1.mp3"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "greek",
       "name": "Greek",
       "levels": [
         {
-          "id": "level1",
-          "name": "Level 1",
+          "id": "module1",
+          "name": "Module 1",
           "lessons": [
             {
-              "id": "lesson1",
-              "title": "Lesson 1",
-              "storagePath": "audio-lessons/greek-level1-lesson1.mp3"
+              "id": "lesson01",
+              "title": "Lesson 1 · At the café",
+              "storagePath": "audio-lessons/greek-module1-lesson01.mp3"
             },
             {
-              "id": "lesson2",
-              "title": "Lesson 2",
-              "storagePath": "audio-lessons/greek-level1-lesson2.mp3"
+              "id": "lesson02",
+              "title": "Lesson 2 · Ordering more",
+              "storagePath": "audio-lessons/greek-module1-lesson02.mp3"
             },
             {
-              "id": "lesson3",
-              "title": "Lesson 3",
-              "storagePath": "audio-lessons/greek-level1-lesson3.mp3"
+              "id": "lesson03",
+              "title": "Lesson 3 · Names",
+              "storagePath": "audio-lessons/greek-module1-lesson03.mp3"
             },
             {
-              "id": "lesson4",
-              "title": "Lesson 4",
-              "storagePath": "audio-lessons/greek-level1-lesson4.mp3"
+              "id": "lesson04",
+              "title": "Lesson 4 · Where are you from?",
+              "storagePath": "audio-lessons/greek-module1-lesson04.mp3"
+            },
+            {
+              "id": "lesson05",
+              "title": "Lesson 5 · Numbers at the kiosk",
+              "storagePath": "audio-lessons/greek-module1-lesson05.mp3"
+            },
+            {
+              "id": "lesson06",
+              "title": "Lesson 6 · At the bakery",
+              "storagePath": "audio-lessons/greek-module1-lesson06.mp3"
+            },
+            {
+              "id": "lesson07",
+              "title": "Lesson 7 · Good evening, how are you?",
+              "storagePath": "audio-lessons/greek-module1-lesson07.mp3"
+            },
+            {
+              "id": "lesson08",
+              "title": "Lesson 8 · Asking the way",
+              "storagePath": "audio-lessons/greek-module1-lesson08.mp3"
+            },
+            {
+              "id": "lesson09",
+              "title": "Lesson 9 · Left, right, straight ahead",
+              "storagePath": "audio-lessons/greek-module1-lesson09.mp3"
+            },
+            {
+              "id": "lesson10",
+              "title": "Lesson 10 · Morning in the city",
+              "storagePath": "audio-lessons/greek-module1-lesson10.mp3"
+            },
+            {
+              "id": "lesson11",
+              "title": "Lesson 11 · The bus and the time",
+              "storagePath": "audio-lessons/greek-module1-lesson11.mp3"
+            },
+            {
+              "id": "lesson12",
+              "title": "Lesson 12 · Later, noon, evening",
+              "storagePath": "audio-lessons/greek-module1-lesson12.mp3"
+            },
+            {
+              "id": "lesson13",
+              "title": "Lesson 13 · Six to ten, and a phone number",
+              "storagePath": "audio-lessons/greek-module1-lesson13.mp3"
+            },
+            {
+              "id": "lesson14",
+              "title": "Lesson 14 · At the market",
+              "storagePath": "audio-lessons/greek-module1-lesson14.mp3"
+            },
+            {
+              "id": "lesson15",
+              "title": "Lesson 15 · I like it, I don't like it",
+              "storagePath": "audio-lessons/greek-module1-lesson15.mp3"
+            },
+            {
+              "id": "lesson16",
+              "title": "Lesson 16 · At the taverna",
+              "storagePath": "audio-lessons/greek-module1-lesson16.mp3"
+            },
+            {
+              "id": "lesson17",
+              "title": "Lesson 17 · Food and drink",
+              "storagePath": "audio-lessons/greek-module1-lesson17.mp3"
+            },
+            {
+              "id": "lesson18",
+              "title": "Lesson 18 · Can you say that again?",
+              "storagePath": "audio-lessons/greek-module1-lesson18.mp3"
+            },
+            {
+              "id": "lesson19",
+              "title": "Lesson 19 · Family and friends",
+              "storagePath": "audio-lessons/greek-module1-lesson19.mp3"
+            },
+            {
+              "id": "lesson20",
+              "title": "Lesson 20 · Review: an evening at the taverna",
+              "storagePath": "audio-lessons/greek-module1-lesson20.mp3"
+            },
+            {
+              "id": "lesson21",
+              "title": "Lesson 21 · At the hotel",
+              "storagePath": "audio-lessons/greek-module1-lesson21.mp3"
+            },
+            {
+              "id": "lesson22",
+              "title": "Lesson 22 · Days of the week",
+              "storagePath": "audio-lessons/greek-module1-lesson22.mp3"
+            },
+            {
+              "id": "lesson23",
+              "title": "Lesson 23 · Weather: sun, rain, sea",
+              "storagePath": "audio-lessons/greek-module1-lesson23.mp3"
+            },
+            {
+              "id": "lesson24",
+              "title": "Lesson 24 · A day trip",
+              "storagePath": "audio-lessons/greek-module1-lesson24.mp3"
+            },
+            {
+              "id": "lesson25",
+              "title": "Lesson 25 · Shopping",
+              "storagePath": "audio-lessons/greek-module1-lesson25.mp3"
+            },
+            {
+              "id": "lesson26",
+              "title": "Lesson 26 · Feeling unwell",
+              "storagePath": "audio-lessons/greek-module1-lesson26.mp3"
+            },
+            {
+              "id": "lesson27",
+              "title": "Lesson 27 · Invitations",
+              "storagePath": "audio-lessons/greek-module1-lesson27.mp3"
+            },
+            {
+              "id": "lesson28",
+              "title": "Lesson 28 · Tomorrow: I must, I will go, I see",
+              "storagePath": "audio-lessons/greek-module1-lesson28.mp3"
+            },
+            {
+              "id": "lesson29",
+              "title": "Lesson 29 · On the phone",
+              "storagePath": "audio-lessons/greek-module1-lesson29.mp3"
+            },
+            {
+              "id": "lesson30",
+              "title": "Lesson 30 · Grand review: a whole day in Thessaloniki",
+              "storagePath": "audio-lessons/greek-module1-lesson30.mp3"
             }
           ]
         }

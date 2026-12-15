@@ -3,7 +3,7 @@
  * Source of truth lives as JSON in curriculum/<language>/<module>/.
  */
 
-export type Status = 'draft' | 'checked' | 'approved' | 'published';
+export type Status = 'draft' | 'checked' | 'approved' | 'published' | 'archived';
 
 /** curriculum/<language>/<module>/module.json — written by a human. */
 export interface ModuleConfig {
@@ -24,6 +24,17 @@ export interface ModuleConfig {
   /** Originality guard: lesson 1 may contain at most one of these meanings. */
   avoidInLesson1?: string[];
   status: Status;
+  /** Present in archived modules: when the module may be edited again. */
+  frozenUntil?: string;
+  /** Pause tweaks for a module. Defaults match method-v1. */
+  pausePolicy?: {
+    /** Fraction of the method-v1 pause used where the writer shortens it. */
+    scale?: number;
+    /** Lowest pause allowed inside the opening dialogue (listen-only). */
+    minPause?: number;
+    /** Range for the opening dialogue's listen-only pauses. */
+    dialoguePauseRange?: [number, number];
+  };
   notes?: string;
 }
 

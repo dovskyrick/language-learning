@@ -1,0 +1,1812 @@
+{
+  "lesson": 30,
+  "title": "Grand review",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Grand review: a whole day in Paris from breakfast to goodnight. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Bonne chance, Santé !",
+      "items": [
+        "i234",
+        "i235"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Bonne journée, Bienvenue",
+      "items": [
+        "i237",
+        "i238"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Merci infiniment",
+      "items": [
+        "i240"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"have a good trip\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + have a good trip.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour Bon voyage",
+      "items": [
+        "i001",
+        "i233"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"have a good trip\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"have a good trip\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"I'll call you back\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Je vous rappelle",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + have a good trip + a coffee.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît Bon voyage un café",
+      "items": [
+        "i002",
+        "i233",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "What is the word for \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "dans une heure",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"good luck\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Bonne chance",
+      "items": [
+        "i234"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b011",
+      "say": "Now build a new sentence: I would like + have a good trip.",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Je voudrais Bon voyage",
+      "items": [
+        "i004",
+        "i233"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"have a good trip\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Bonne chance",
+      "items": [
+        "i234"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Bonne chance",
+      "items": [
+        "i234"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b015",
+      "say": "Do you remember how to say \"see you later\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "à tout à l'heure",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: thank you + good luck + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Merci Bonne chance Oui",
+      "items": [
+        "i005",
+        "i234",
+        "i006"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"cheers! / bless you!\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b018",
+      "say": "How do you say \"hello (on the phone)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Allô",
+      "items": [
+        "i230"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Bonne chance",
+      "items": [
+        "i234"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"cheers! / bless you!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"cheers! / bless you!\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"who is speaking?\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b022",
+      "target": "Qui est à l'appareil ?",
+      "items": [
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: no + good luck.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Non Bonne chance",
+      "items": [
+        "i007",
+        "i234"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + cheers! / bless you! + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Au revoir Santé ! de l'eau",
+      "items": [
+        "i008",
+        "i235",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat: \"enjoy your meal\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"cheers! / bless you!\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"enjoy your meal\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "un message",
+      "items": [
+        "i232"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"enjoy your meal\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"call me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Appelez-moi",
+      "items": [
+        "i225"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b031",
+      "say": "Now build a new sentence: how much is it? + cheers! / bless you!.",
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "target": "Combien ça coûte ? Santé !",
+      "items": [
+        "i010",
+        "i235"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: one / a (masculine) + enjoy your meal + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "un Bon appétit et",
+      "items": [
+        "i011",
+        "i236",
+        "i012"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat: \"have a good day\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b033",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"enjoy your meal\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"have a good day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"my number\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "mon numéro",
+      "items": [
+        "i226"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"have a good day\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"I have to\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Je dois",
+      "items": [
+        "i219"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: a tea + enjoy your meal.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "un thé Bon appétit",
+      "items": [
+        "i013",
+        "i236"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b040",
+      "say": "Now build a new sentence: for you (polite) + have a good day + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b040",
+      "target": "pour vous Bonne journée un peu",
+      "items": [
+        "i014",
+        "i237",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Listen, then repeat: \"welcome\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "e",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b041",
+      "target": "nue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b041",
+      "target": "venue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b041",
+      "target": "envenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b041",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"have a good trip\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"have a good day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"welcome\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.3
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"welcome\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say \"the museum\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "le musée",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"the park\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "le parc",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: one more + have a good day.",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "encore un Bonne journée",
+      "items": [
+        "i016",
+        "i237"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Bonne chance",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b050",
+      "say": "This is how you say \"until next time\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"welcome\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"until next time\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"an exhibition\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "une exposition",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b054",
+      "say": "What is the word for \"until next time\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "bientôt",
+      "items": [
+        "i223"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: what is your name? (polite) + have a good day + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b056",
+      "target": "Comment vous appelez-vous ? Bonne journée Je m'appelle...",
+      "items": [
+        "i017",
+        "i237",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"cheers! / bless you!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b058",
+      "say": "This is how you say \"thank you very much indeed\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Merci infiniment",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b059",
+      "say": "What is the word for \"until next time\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"thank you very much indeed\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Merci infiniment",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"red\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b062",
+      "say": "Tell me: \"thank you very much indeed\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Merci infiniment",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + have a good day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Enchanté Bonne journée",
+      "items": [
+        "i019",
+        "i237"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b065",
+      "say": "Do you remember how to say \"enjoy your meal\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"I'll take it\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: me + welcome + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "moi Bienvenue vous",
+      "items": [
+        "i020",
+        "i238",
+        "i021"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b068",
+      "say": "How do you say \"thank you very much indeed\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Merci infiniment",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: a friend (male) + until next time.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "un ami À la prochaine",
+      "items": [
+        "i022",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Do you remember how to say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: here is + thank you very much indeed + madam.",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "voici Merci infiniment madame",
+      "items": [
+        "i023",
+        "i240",
+        "i024"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: where are you from? (polite) + have a good trip.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "D'où venez-vous ? Bon voyage",
+      "items": [
+        "i025",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"have a good day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b074",
+      "say": "What is the word for \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "un verre",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: I come from... + good luck + I am.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b075",
+      "target": "Je viens de... Bonne chance Je suis",
+      "items": [
+        "i026",
+        "i234",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: French (male) + cheers! / bless you!.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "français Santé !",
+      "items": [
+        "i028",
+        "i235"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: English (male) + enjoy your meal + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "anglais Bon appétit j'habite à...",
+      "items": [
+        "i029",
+        "i236",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "How do you say \"shall we go?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "on y va ?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: Paris + have a good day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Paris Bonne journée",
+      "items": [
+        "i031",
+        "i237"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: London + welcome + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londres Bienvenue deux",
+      "items": [
+        "i032",
+        "i238",
+        "i033"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: three + until next time.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "trois À la prochaine",
+      "items": [
+        "i034",
+        "i239"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"welcome\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "bonne soirée",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: four + thank you very much indeed + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "quatre Merci infiniment cinq",
+      "items": [
+        "i035",
+        "i240",
+        "i036"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one euro + have a good trip.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "un euro Bon voyage",
+      "items": [
+        "i037",
+        "i233"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b086",
+      "say": "Say \"four\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: a newspaper + good luck + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "un journal Bonne chance un timbre",
+      "items": [
+        "i038",
+        "i234",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: that's all + cheers! / bless you!.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "C'est tout Santé !",
+      "items": [
+        "i040",
+        "i235"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b089",
+      "say": "What is the word for \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"until next time\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: a baguette + enjoy your meal + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "une baguette Bon appétit un croissant",
+      "items": [
+        "i041",
+        "i236",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: bread + have a good day.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "du pain Bonne journée",
+      "items": [
+        "i043",
+        "i237"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: I'll take / I'm taking + welcome + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Je prends Bienvenue une",
+      "items": [
+        "i044",
+        "i238",
+        "i045"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: a cake + until next time.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b094",
+      "target": "un gâteau À la prochaine",
+      "items": [
+        "i046",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good trip\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bon voyage",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"good luck\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bonne chance",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"cheers! / bless you!\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Santé !",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"enjoy your meal\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bon appétit",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good day\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bonne journée",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"welcome\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bienvenue",
+      "items": [
+        "i238"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"until next time\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "À la prochaine",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"thank you very much indeed\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Merci infiniment",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll call you back\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je vous rappelle",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dans une heure",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"see you later\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "à tout à l'heure",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"hello (on the phone)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Allô",
+      "items": [
+        "i230"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"who is speaking?\". Say it back.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b095",
+      "target": "Qui est à l'appareil ?",
+      "items": [
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a message\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un message",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"call me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Appelez-moi",
+      "items": [
+        "i225"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mon numéro",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I have to\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je dois",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the museum\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le musée",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the park\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "le parc",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"an exhibition\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "une exposition",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bientôt",
+      "items": [
+        "i223"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"red\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rouge",
+      "items": [
+        "i195"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "trop cher",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je le prends",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la taille",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a glass\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un verre",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "target": "on y va ?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5.1
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bonne soirée",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.3
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"four\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"five\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 3.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 30. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

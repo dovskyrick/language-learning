@@ -1,0 +1,1635 @@
+{
+  "lesson": 5,
+  "title": "Numbers one to five while paying at a kiosk (tabac)",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Numbers one to five while paying at a kiosk (tabac). Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "trois, quatre",
+      "items": [
+        "i034",
+        "i035"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "un euro, un journal",
+      "items": [
+        "i037",
+        "i038"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"two\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour deux",
+      "items": [
+        "i001",
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"two\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"London\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + two + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît deux un café",
+      "items": [
+        "i002",
+        "i033",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais deux",
+      "items": [
+        "i004",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"three\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"two\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"three\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"where are you from? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: thank you + three + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Merci trois Oui",
+      "items": [
+        "i005",
+        "i034",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: no + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Non deux",
+      "items": [
+        "i007",
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"four\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "How do you say \"I come from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"four\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"four\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Now build a new sentence: goodbye + four + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b022",
+      "target": "Au revoir quatre de l'eau",
+      "items": [
+        "i008",
+        "i035",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: how much is it? + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Combien ça coûte ? deux",
+      "items": [
+        "i010",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Here is how to say \"five\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Do you remember how to say \"I am\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"four\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"five\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Now build a new sentence: one / a (masculine) + five + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "un cinq et",
+      "items": [
+        "i011",
+        "i036",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: a tea + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "un thé deux",
+      "items": [
+        "i013",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "To say \"one euro\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Tell me: \"French (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "How do you say \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"one euro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"one euro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Now build a new sentence: for you (polite) + one euro + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b036",
+      "target": "pour vous un euro un peu",
+      "items": [
+        "i014",
+        "i037",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: one more + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "encore un deux",
+      "items": [
+        "i016",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "This is how you say \"a newspaper\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "What is the word for \"English (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"one euro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"a newspaper\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Now build a new sentence: what is your name? (polite) + a newspaper + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b044",
+      "target": "Comment vous appelez-vous ? un journal Je m'appelle...",
+      "items": [
+        "i017",
+        "i038",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "This is how you say \"a stamp\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"a newspaper\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Now build a new sentence: nice to meet you + a newspaper.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Enchanté un journal",
+      "items": [
+        "i019",
+        "i038"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"Paris\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Now build a new sentence: me + a stamp + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "target": "moi un timbre vous",
+      "items": [
+        "i020",
+        "i039",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "This is how you say \"that's all\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"that's all\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"four\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is the word for \"madam\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "madame",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now build a new sentence: a friend (male) + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "un ami un timbre",
+      "items": [
+        "i022",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now build a new sentence: here is + that's all + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "target": "voici C'est tout Bonjour",
+      "items": [
+        "i023",
+        "i040",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: please + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "s'il vous plaît deux",
+      "items": [
+        "i002",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Now build a new sentence: a coffee + three + I would like.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "un café trois Je voudrais",
+      "items": [
+        "i003",
+        "i034",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "What is the word for \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Do you remember how to say \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"what is your name? (polite)\" in French.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Comment vous appelez-vous ?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: thank you + four.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Merci quatre",
+      "items": [
+        "i005",
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now build a new sentence: yes + five + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Oui cinq Non",
+      "items": [
+        "i006",
+        "i036",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: goodbye + one euro.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Au revoir un euro",
+      "items": [
+        "i008",
+        "i037"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: some water + a newspaper + how much is it?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b070",
+      "target": "de l'eau un journal Combien ça coûte ?",
+      "items": [
+        "i009",
+        "i038",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Say \"one euro\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Tell me: \"my name is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Je m'appelle...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: one / a (masculine) + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "un un timbre",
+      "items": [
+        "i011",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: and + that's all + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "et C'est tout un thé",
+      "items": [
+        "i012",
+        "i040",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: for you (polite) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "pour vous deux",
+      "items": [
+        "i014",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: a little + three + one more.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "un peu trois encore un",
+      "items": [
+        "i015",
+        "i034",
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: nice to meet you + four.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Enchanté quatre",
+      "items": [
+        "i019",
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "How do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "What is the word for \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Enchanté",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: me + five + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "moi cinq vous",
+      "items": [
+        "i020",
+        "i036",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: a friend (male) + one euro.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "un ami un euro",
+      "items": [
+        "i022",
+        "i037"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: here is + a newspaper + madam.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "voici un journal madame",
+      "items": [
+        "i023",
+        "i038",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: where are you from? (polite) + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b083",
+      "target": "D'où venez-vous ? un timbre",
+      "items": [
+        "i025",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "What is the word for \"me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "moi",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: I come from... + that's all + I am.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Je viens de... C'est tout Je suis",
+      "items": [
+        "i026",
+        "i040",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: French (male) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "français deux",
+      "items": [
+        "i028",
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: English (male) + three + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "anglais trois j'habite à...",
+      "items": [
+        "i029",
+        "i034",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: Paris + four.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Paris quatre",
+      "items": [
+        "i031",
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: London + five + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Londres cinq Bonjour",
+      "items": [
+        "i032",
+        "i036",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: please + one euro.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "s'il vous plaît un euro",
+      "items": [
+        "i002",
+        "i037"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Tell me: \"that's all\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: a coffee + a newspaper + I would like.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "un café un journal Je voudrais",
+      "items": [
+        "i003",
+        "i038",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "deux",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "trois",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"four\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "quatre",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"five\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "cinq",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one euro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un journal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un timbre",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "C'est tout",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"London\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where are you from? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I come from...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"French (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"English (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Paris\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"madam\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "madame",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"what is your name? (polite)\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Comment vous appelez-vous ?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je m'appelle...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Enchanté",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "moi",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 5. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

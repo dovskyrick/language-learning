@@ -1,0 +1,1682 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "à droite, près",
+      "items": [
+        "i066",
+        "i067"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "le métro, la rue",
+      "items": [
+        "i069",
+        "i070"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"to the left\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour à gauche",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"to the left\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"the square\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "la place",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + to the left + a coffee.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît à gauche un café",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais à gauche",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"to the right\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"to the left\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"to the right\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "ici",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: thank you + to the right + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Merci à droite Oui",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Say \"over there\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "là-bas",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Non à gauche",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"near\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"straight ahead\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "tout droit",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: goodbye + near + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Au revoir près de l'eau",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: how much is it? + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Combien ça coûte ? à gauche",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat: \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"excuse me (polite)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Excusez-moi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: one / a (masculine) + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "un loin et",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Say \"where is...\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Où est...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "un thé à gauche",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat: \"the metro\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the hotel\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "l'hôtel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me: \"the metro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: for you (polite) + the metro + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b038",
+      "target": "pour vous le métro un peu",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "encore un à gauche",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"the street\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"to the left\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"the metro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "l'arrêt de bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Now build a new sentence: what is your name? (polite) + the street + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b046",
+      "target": "Comment vous appelez-vous ? la rue Je m'appelle...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"I'm well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Here is how to say \"at the corner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"at the corner\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"at the corner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"so-so\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + the street.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Enchanté la rue",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: me + at the corner + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "moi au coin vous",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"turn (polite command)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is the word for \"turn (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"turn (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Say \"and you? (polite)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: a friend (male) + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "un ami au coin",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: here is + turn (polite command) + madam.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "voici tournez madame",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Do you remember how to say \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"turn (polite command)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? (polite) + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "D'où venez-vous ? à gauche",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: I come from... + to the right + I am.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Je viens de... à droite Je suis",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: French (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "français près",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: English (male) + far + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "anglais loin j'habite à...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Paris + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Paris le métro",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "What is the word for \"French (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: London + the street + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Londres la rue deux",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "trois au coin",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: four + turn (polite command) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "quatre tournez cinq",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "How do you say \"English (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "un euro à gauche",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you remember how to say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: a newspaper + to the right + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "un journal à droite un timbre",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: that's all + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "C'est tout près",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: a baguette + far + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "une baguette loin un croissant",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: bread + the metro.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "du pain le métro",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: I'll take / I'm taking + the street + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Je prends la rue une",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Tell me: \"at the corner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"Paris\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: a cake + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "un gâteau au coin",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: it is + turn (polite command) + very good.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "c'est tournez très bon",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: good evening + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Bonsoir à gauche",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: good night + to the right + how are you? (informal).",
+      "pause": 7.5
+    },
+    {
+      "beat": "b092",
+      "target": "Bonne nuit à droite Comment ça va ?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Bonjour près",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "à gauche",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "à droite",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "près",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "loin",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "le métro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la rue",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"at the corner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "au coin",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"turn (polite command)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tournez",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la place",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ici",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"over there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "là-bas",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tout droit",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Excusez-moi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Où est...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "l'hôtel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "l'arrêt de bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ça va bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Comme ci comme ça",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"and you? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et vous ?",
+      "items": [
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Merci beaucoup",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "À bientôt",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"French (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"English (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Paris\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 9. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

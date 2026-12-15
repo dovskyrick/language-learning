@@ -1,0 +1,1635 @@
+{
+  "lesson": 4,
+  "title": "Where are you from? Cities and countries, I live in…",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Where are you from? Cities and countries, I live in…. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Je viens de..., Je suis",
+      "items": [
+        "i026",
+        "i027"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "anglais, j'habite à...",
+      "items": [
+        "i029",
+        "i030"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"where are you from? (polite)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + where are you from? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bonjour D'où venez-vous ?",
+      "items": [
+        "i001",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"where are you from? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"where are you from? (polite)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "vous",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: please + where are you from? (polite) + a coffee.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît D'où venez-vous ? un café",
+      "items": [
+        "i002",
+        "i025",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like + where are you from? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Je voudrais D'où venez-vous ?",
+      "items": [
+        "i004",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "This is how you say \"I come from...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"where are you from? (polite)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"I come from...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"a friend (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "un ami",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"I come from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: thank you + I come from... + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Merci Je viens de... Oui",
+      "items": [
+        "i005",
+        "i026",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: no + where are you from? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Non D'où venez-vous ?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"I am\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "How do you say \"here is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "voici",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is the word for \"I come from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"I am\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"I am\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Now build a new sentence: goodbye + I am + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b022",
+      "target": "Au revoir Je suis de l'eau",
+      "items": [
+        "i008",
+        "i027",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: how much is it? + where are you from? (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "Combien ça coûte ? D'où venez-vous ?",
+      "items": [
+        "i010",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Here is how to say \"French (male)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Do you remember how to say \"madam\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "madame",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"I am\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"French (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"French (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Now build a new sentence: one / a (masculine) + French (male) + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "un français et",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: a tea + where are you from? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "un thé D'où venez-vous ?",
+      "items": [
+        "i013",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "To say \"English (male)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Tell me: \"what is your name? (polite)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Comment vous appelez-vous ?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "How do you say \"French (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"English (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"English (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Now build a new sentence: for you (polite) + English (male) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "pour vous anglais un peu",
+      "items": [
+        "i014",
+        "i029",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: one more + where are you from? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b037",
+      "target": "encore un D'où venez-vous ?",
+      "items": [
+        "i016",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "This is how you say \"I live in...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "What is the word for \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Je m'appelle...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"English (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"I live in...\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"where are you from? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Now build a new sentence: nice to meet you + I live in... + me.",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Enchanté j'habite à... moi",
+      "items": [
+        "i019",
+        "i030",
+        "i020"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Enchanté",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "This is how you say \"Paris\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me: \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"Paris\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"I come from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"Paris\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Now build a new sentence: hello / good morning + I live in....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Bonjour j'habite à...",
+      "items": [
+        "i001",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "moi",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Now build a new sentence: please + Paris + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b053",
+      "target": "s'il vous plaît Paris un café",
+      "items": [
+        "i002",
+        "i031",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "This is how you say \"London\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"Paris\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"London\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"I am\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is the word for \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "un thé",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now build a new sentence: I would like + Paris.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Je voudrais Paris",
+      "items": [
+        "i004",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now build a new sentence: thank you + London + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Merci Londres Oui",
+      "items": [
+        "i005",
+        "i032",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: no + where are you from? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Non D'où venez-vous ?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Now build a new sentence: goodbye + I come from... + some water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b063",
+      "target": "Au revoir Je viens de... de l'eau",
+      "items": [
+        "i008",
+        "i026",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "What is the word for \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Do you remember how to say \"French (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"for you (polite)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "pour vous",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: how much is it? + I am.",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Combien ça coûte ? Je suis",
+      "items": [
+        "i010",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now build a new sentence: one / a (masculine) + French (male) + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "un français et",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: a little + English (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "un peu anglais",
+      "items": [
+        "i015",
+        "i029"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: one more + I live in... + what is your name? (polite).",
+      "pause": 7.5
+    },
+    {
+      "beat": "b070",
+      "target": "encore un j'habite à... Comment vous appelez-vous ?",
+      "items": [
+        "i016",
+        "i030",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Say \"English (male)\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Tell me: \"a little\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "un peu",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: my name is... + Paris.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Je m'appelle... Paris",
+      "items": [
+        "i018",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: you (polite) + London + a friend (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "vous Londres un ami",
+      "items": [
+        "i021",
+        "i032",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: here is + where are you from? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "voici D'où venez-vous ?",
+      "items": [
+        "i023",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: madam + I come from... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "madame Je viens de... Bonjour",
+      "items": [
+        "i024",
+        "i026",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: please + I am.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "s'il vous plaît Je suis",
+      "items": [
+        "i002",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "How do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "What is the word for \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "encore un",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: a coffee + French (male) + I would like.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "un café français Je voudrais",
+      "items": [
+        "i003",
+        "i028",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: thank you + English (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Merci anglais",
+      "items": [
+        "i005",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: yes + I live in... + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Oui j'habite à... Non",
+      "items": [
+        "i006",
+        "i030",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: goodbye + Paris.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Au revoir Paris",
+      "items": [
+        "i008",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "What is the word for \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "de l'eau",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"Paris\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: how much is it? + London + one / a (masculine).",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Combien ça coûte ? Londres un",
+      "items": [
+        "i010",
+        "i032",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: and + where are you from? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "et D'où venez-vous ?",
+      "items": [
+        "i012",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a tea + I come from... + for you (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b088",
+      "target": "un thé Je viens de... pour vous",
+      "items": [
+        "i013",
+        "i026",
+        "i014"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: what is your name? (polite) + I am.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Comment vous appelez-vous ? Je suis",
+      "items": [
+        "i017",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: my name is... + French (male) + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Je m'appelle... français Enchanté",
+      "items": [
+        "i018",
+        "i028",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: me + English (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "moi anglais",
+      "items": [
+        "i020",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Tell me: \"London\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: you (polite) + I live in... + a friend (male).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "vous j'habite à... un ami",
+      "items": [
+        "i021",
+        "i030",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where are you from? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "D'où venez-vous ?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I come from...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je viens de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je suis",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"French (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "français",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"English (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "anglais",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "j'habite à...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Paris\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Paris",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"London\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vous",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a friend (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un ami",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"here is\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "voici",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"madam\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "madame",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"what is your name? (polite)\". Say it back.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Comment vous appelez-vous ?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je m'appelle...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Enchanté",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "moi",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un thé",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pour vous",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a little\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un peu",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "encore un",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de l'eau",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 4. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

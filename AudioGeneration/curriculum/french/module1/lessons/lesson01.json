@@ -1,0 +1,1571 @@
+{
+  "lesson": 1,
+  "title": "Arriving at a café in Paris",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-15"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Arriving at a café in Paris: greeting the waiter and asking for a coffee. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "un café, s'il vous plaît",
+      "items": [
+        "i003",
+        "i002"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "Je voudrais un café, s'il vous plaît",
+      "items": [
+        "i004",
+        "i003",
+        "i002"
+      ],
+      "pause": 0.8
+    },
+    {
+      "beat": "b002",
+      "target": "Merci. Oui.",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"hello / good morning\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b004",
+      "say": "Here is how to say \"please\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b004",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"hello / good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"hello / good morning\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me: \"please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b008",
+      "say": "How do you say \"please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: hello / good morning + please.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Bonjour s'il vous plaît",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b010",
+      "say": "Now build a new sentence: hello / good morning + please.",
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "target": "Bonjour s'il vous plaît",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b011",
+      "say": "To say \"a coffee\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b011",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b011",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b011",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"a coffee\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b014",
+      "say": "What is the word for \"please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b015",
+      "say": "Do you remember how to say \"a coffee\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: a coffee + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "un café Bonjour",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: a coffee + hello / good morning + please.",
+      "pause": 6
+    },
+    {
+      "beat": "b017",
+      "target": "un café Bonjour s'il vous plaît",
+      "items": [
+        "i003",
+        "i001",
+        "i002"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"I would like\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b019",
+      "say": "Now build a new sentence: I would like + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Je voudrais Bonjour",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b020",
+      "say": "Do you remember how to say \"I would like\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b021",
+      "say": "Say \"a coffee\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me: \"I would like\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: I would like + please + a coffee.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "Je voudrais s'il vous plaît un café",
+      "items": [
+        "i004",
+        "i002",
+        "i003"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: I would like + a coffee.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Je voudrais un café",
+      "items": [
+        "i004",
+        "i003"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat: \"thank you\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"I would like\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b028",
+      "say": "Now build a new sentence: thank you + a coffee + I would like.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b028",
+      "target": "Merci un café Je voudrais",
+      "items": [
+        "i005",
+        "i003",
+        "i004"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b029",
+      "say": "What is the word for \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: thank you + I would like.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Merci Je voudrais",
+      "items": [
+        "i005",
+        "i004"
+      ],
+      "pause": 7
+    },
+    {
+      "beat": "b031",
+      "say": "Now build a new sentence: thank you + please + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Merci s'il vous plaît Bonjour",
+      "items": [
+        "i005",
+        "i002",
+        "i001"
+      ],
+      "pause": 5.8
+    },
+    {
+      "beat": "b032",
+      "say": "Here is how to say \"yes\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b032",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "How do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is the word for \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Now build a new sentence: yes + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Oui Merci",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"yes\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: yes + thank you + please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b037",
+      "target": "Oui Merci s'il vous plaît",
+      "items": [
+        "i006",
+        "i005",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Oui Bonjour",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "To say \"no\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b039",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b039",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"hello / good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"yes\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"no\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "What is the word for \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Now build a new sentence: no + yes + a coffee.",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "Non Oui un café",
+      "items": [
+        "i007",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Now build a new sentence: no + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Non Bonjour",
+      "items": [
+        "i007",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "To say \"goodbye\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b047",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b047",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is the word for \"a coffee\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"goodbye\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Now build a new sentence: goodbye + no + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "Au revoir Non Oui",
+      "items": [
+        "i008",
+        "i007",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Now build a new sentence: goodbye + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Au revoir Bonjour",
+      "items": [
+        "i008",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: goodbye + please + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b054",
+      "target": "Au revoir s'il vous plaît Non",
+      "items": [
+        "i008",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: goodbye + a coffee.",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Au revoir un café",
+      "items": [
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"I would like\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Now build a new sentence: no + I would like + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b058",
+      "target": "Non Je voudrais Au revoir",
+      "items": [
+        "i007",
+        "i004",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Now build a new sentence: thank you + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Merci Oui",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now build a new sentence: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Non Oui Au revoir",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now build a new sentence: thank you + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Merci Non",
+      "items": [
+        "i005",
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: goodbye + I would like + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Au revoir Je voudrais Merci",
+      "items": [
+        "i008",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Oui Bonjour",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: no + please + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Non s'il vous plaît Au revoir",
+      "items": [
+        "i007",
+        "i002",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now build a new sentence: a coffee + I would like.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "un café Je voudrais",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: yes + I would like + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Oui Je voudrais Non",
+      "items": [
+        "i006",
+        "i004",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now build a new sentence: goodbye + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Au revoir Merci",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: please + yes + a coffee.",
+      "pause": 6
+    },
+    {
+      "beat": "b069",
+      "target": "s'il vous plaît Oui un café",
+      "items": [
+        "i002",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Do you remember how to say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: no + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Non Au revoir",
+      "items": [
+        "i007",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: please + goodbye + a coffee.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "s'il vous plaît Au revoir un café",
+      "items": [
+        "i002",
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: I would like + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Je voudrais Bonjour",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: thank you + please + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Merci s'il vous plaît Non",
+      "items": [
+        "i005",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: a coffee + I would like.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "un café Je voudrais",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Say \"no\" in French.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: thank you + I would like + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Merci Je voudrais Oui",
+      "items": [
+        "i005",
+        "i004",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: goodbye + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Au revoir Merci",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: hello / good morning + yes + please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Bonjour Oui s'il vous plaît",
+      "items": [
+        "i001",
+        "i006",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: a coffee + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "un café Non",
+      "items": [
+        "i003",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: goodbye + hello / good morning + please.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Au revoir Bonjour s'il vous plaît",
+      "items": [
+        "i008",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: a coffee + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "un café Bonjour",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: I would like + please + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Je voudrais s'il vous plaît Merci",
+      "items": [
+        "i004",
+        "i002",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: yes + a coffee.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Oui un café",
+      "items": [
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: no + I would like + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Non Je voudrais Merci",
+      "items": [
+        "i007",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: yes + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Oui Merci",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Non Oui Au revoir",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: hello / good morning + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Bonjour Non",
+      "items": [
+        "i001",
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"hello / good morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"a coffee\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"I would like\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"yes\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"goodbye\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "s'il vous plaît",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"a coffee\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "un café",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"I would like\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Je voudrais",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Merci",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Oui",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"no\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Non",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Au revoir",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Bonjour",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Well done. You have finished lesson 1. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}
