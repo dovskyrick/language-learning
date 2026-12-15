@@ -3,6 +3,8 @@
 Same script in each file, about 30 s:
 ευχαριστώ · build-up στώ… ριστώ… χαριστώ… ευχαριστώ · syllables ευ χα ρι στώ · παρακαλώ καλημέρα Θεσσαλονίκη γιατρός συγγνώμη · σχολείο build-up (ο… λείο… σχολείο)
 
+Files live in `../samples/non-neural-greek/`.
+
 | File | Engine | License |
 |---|---|---|
 | `espeak-greek.mp3` | eSpeak NG 1.51, Greek formant voice | GPLv3: OK |

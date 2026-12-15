@@ -61,7 +61,7 @@ export function validateConfig(): void {
   if (errors.length > 0) {
     console.error('\n🚨 Configuration Errors:\n');
     errors.forEach(error => console.error(error));
-    console.error('\n📝 Please check the README.md for setup instructions.\n');
+    console.error('\n📝 Please check docs/SETUP.md for setup instructions.\n');
     process.exit(1);
   }
 

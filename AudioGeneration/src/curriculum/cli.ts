@@ -4,7 +4,7 @@
  *   npm run curriculum -- <command> <language>/<module> [lesson]
  *
  * Commands: status | plan-check | brief N | check N | render N | coverage | approve N | publish N
- * See curriculum/RUNBOOK.md for the order of work.
+ * See docs/curriculum/RUNBOOK.md for the order of work.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, resolve } from 'path';
@@ -84,7 +84,7 @@ function main() {
 
   switch (cmd) {
     case 'plan-check': {
-      if (!items.length) fail(`No items yet. Write ${p.items} first (see curriculum/method/planner.md).`);
+      if (!items.length) fail(`No items yet. Write ${p.items} first (see docs/curriculum/method/planner.md).`);
       report(`plan (${items.length} items)`, checkPlan(config, items));
       break;
     }

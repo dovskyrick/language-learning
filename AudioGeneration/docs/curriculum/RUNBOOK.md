@@ -4,8 +4,8 @@ For the AI session that writes lessons. Follow the steps in order. All commands 
 Module in this run: `greek/module1`. Branch: the one you are on (do not switch).
 
 ## 0. Read first (once)
-1. `curriculum/method/method.md`: how a lesson is written. **Most important.**
-2. `curriculum/method/planner.md`: how items are planned.
+1. `docs/curriculum/method/method.md`: how a lesson is written. **Most important.**
+2. `docs/curriculum/method/planner.md`: how items are planned.
 3. `curriculum/greek/module1/module.json`: themes and settings. Do not edit it.
 4. Run `npm install` if `node_modules/` is missing, then `npm run test:curriculum` (must pass).
 
