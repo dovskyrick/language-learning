@@ -1,7 +1,7 @@
 # Remote audio generation worker.
 # Change `app` to your Fly app name, then create the `audio_data` volume in the same region.
 app = "language-learning-audio"
-primary_region = "cdg"
+primary_region = "fra"
 
 [build]
   dockerfile = "Dockerfile"
