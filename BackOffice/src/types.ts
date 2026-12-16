@@ -51,6 +51,46 @@ export interface Review {
 
 export const TAGS = ['wrong sound', 'wrong stress', 'cut early', 'cut late', 'choppy', 'noise', 'robotic', 'spelled out'];
 
+// ---------- Remote audio generation (Firestore `generationRequests`) ----------
+
+export type GenerationStatus = 'queued' | 'running' | 'done' | 'failed';
+
+export interface GenerationRequestInput {
+  language: string;
+  module: string;
+  lessons: string;
+  upload?: boolean;
+  dryRun?: boolean;
+  preview?: boolean;
+  requester?: string;
+}
+
+export interface GenerationProgress {
+  totalLessons: number;
+  completedLessons: number;
+  currentLesson: number | null;
+  percent: number;
+}
+
+export interface GenerationRequest {
+  id: string;
+  language: string;
+  module: string;
+  lessons: string;
+  upload: boolean;
+  dryRun: boolean;
+  preview: boolean;
+  requester: string;
+  status: GenerationStatus;
+  progress: GenerationProgress | null;
+  logs: string[];
+  error: string | null;
+  createdAt?: string;
+  updatedAt?: string;
+  startedAt?: string;
+  finishedAt?: string;
+}
+
 export const KIND_LABEL: Record<ClipKind, string> = {
   whole: 'Whole word',
   syllable: 'Syllable',

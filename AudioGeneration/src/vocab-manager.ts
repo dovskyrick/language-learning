@@ -51,7 +51,7 @@ export class VocabManager {
       console.log(`📝 Created new vocab manifest for ${languageId}/${levelId}`);
     }
 
-    return this.manifest;
+    return this.manifest!;
   }
 
   /**

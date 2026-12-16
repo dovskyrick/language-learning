@@ -53,7 +53,8 @@ const LEAD_IN = 0.5; // seconds of silence at the very start
 
 const curDir = resolve('curriculum', language, module);
 const outDir = resolve('output', 'lessons', language, module);
-const cacheDir = resolve('output', 'tts-cache');
+const cacheDir = process.env.TTS_CACHE_DIR ? resolve(process.env.TTS_CACHE_DIR) : resolve('output', 'tts-cache');
+const manifestPath = process.env.MANIFEST_PATH ? resolve(process.env.MANIFEST_PATH) : resolve('../manifest.json');
 const pad2 = (n: number) => String(n).padStart(2, '0');
 
 let client: OpenAI | null = null;
@@ -194,7 +195,10 @@ async function main() {
         const name = `${language}-${module}-lesson${pad2(n)}`;
         await storage.uploadFile(r.mp3, `audio-lessons/${name}.mp3`, 'audio/mpeg');
         await storage.uploadFile(r.timeline, `lesson-metadata/${name}.timeline.json`, 'application/json');
-        upsertLesson(resolve('../manifest.json'), config, n, r.title, `audio-lessons/${name}.mp3`);
+        upsertLesson(manifestPath, config, n, r.title, `audio-lessons/${name}.mp3`);
+      }
+      if (process.env.REMOTE_PROGRESS === '1') {
+        console.log(`::progress::${JSON.stringify({ total: lessons.length, completed: done.length, lesson: r.n, title: r.title })}`);
       }
     }
   } catch (e) {
@@ -203,7 +207,7 @@ async function main() {
     process.exitCode = 1;
   } finally {
     if (storage && done.length) {
-      await storage.uploadFile(resolve('../manifest.json'), 'manifest.json', 'application/json');
+      await storage.uploadFile(manifestPath, 'manifest.json', 'application/json');
       console.log(`✓ manifest.json uploaded with ${done.length} new/updated lesson(s)`);
     }
   }
