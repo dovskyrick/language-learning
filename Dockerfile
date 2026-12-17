@@ -3,8 +3,7 @@ FROM ubuntu:24.04
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Ubuntu multiverse carries mbrola and the Greek/French voice packages.
-RUN echo "deb http://archive.ubuntu.com/ubuntu noble universe multiverse" > /etc/apt/sources.list.d/audio-extra.list \
-  && apt-get update \
+RUN apt-get update \
   && apt-get install -y --no-install-recommends \
     ca-certificates \
     curl \
