@@ -11,6 +11,7 @@ primary_region = "fra"
   TTS_CACHE_DIR = "/data/tts-cache"
   COST_TRACKER_PATH = "/data/cost-tracker.json"
   MANIFEST_PATH = "/data/manifest.json"
+  TTS_CACHE_MAX_BYTES = "536870912"
   POLL_INTERVAL_MS = "300000"
 
 [[mounts]]

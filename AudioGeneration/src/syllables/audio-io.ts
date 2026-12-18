@@ -25,6 +25,14 @@ export function decode(file: string): Float32Array {
   return out;
 }
 
+/** Decode MP3 bytes from memory (used when a cache write is skipped or fails). */
+export function decodeMp3Buffer(buffer: Buffer): Float32Array {
+  const raw = ffmpeg(['-f', 'mp3', '-i', 'pipe:0', '-f', 's16le', '-ac', '1', '-ar', String(SAMPLE_RATE), '-'], buffer);
+  const out = new Float32Array(raw.length / 2);
+  for (let i = 0; i < out.length; i++) out[i] = raw.readInt16LE(i * 2) / 32768;
+  return out;
+}
+
 export function encodeMp3(pcm: Float32Array, file: string, bitrate = '64k'): void {
   const raw = Buffer.alloc(pcm.length * 2);
   for (let i = 0; i < pcm.length; i++) {
