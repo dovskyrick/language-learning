@@ -37,7 +37,8 @@ export default function CelebrationScreen({ navigation, route }: CelebrationScre
   const isFocused = useIsFocused();
 
   const goToProgress = useCallback(() => {
-    navigation.navigate('Home', {
+    // popTo (not navigate) so the celebration is removed and Home stays the root.
+    navigation.popTo('Home', {
       tab: 'progress',
       moduleKey,
       nonce: Date.now(),
