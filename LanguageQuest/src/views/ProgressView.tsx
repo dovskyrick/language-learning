@@ -9,6 +9,7 @@ import {
 } from 'react-native';
 import Ladder from '../components/Ladder';
 import { useProgress } from '../state/ProgressContext';
+import { Lesson } from '../types';
 import { ModuleRef, lessonName, lessonNumber } from '../utils/library';
 import { theme } from '../theme';
 
@@ -16,12 +17,14 @@ interface ProgressViewProps {
   modules: ModuleRef[];
   activeModule: ModuleRef | null;
   onSelectModule: (key: string) => void;
+  onOpenLesson: (lesson: Lesson) => void;
 }
 
 export default function ProgressView({
   modules,
   activeModule,
   onSelectModule,
+  onOpenLesson,
 }: ProgressViewProps) {
   const { completed, resetProgress } = useProgress();
 
@@ -29,8 +32,11 @@ export default function ProgressView({
   const total = lessons.length;
   const completedCount = lessons.filter((lesson) => !!completed[lesson.id]).length;
   const percent = total > 0 ? Math.round((completedCount / total) * 100) : 0;
-  const nextIndex = lessons.findIndex((lesson) => !completed[lesson.id]);
+  // The current lesson is the rung just above the knight; once finished, the last lesson can be replayed.
+  const nextIndex = completedCount < total ? completedCount : -1;
   const nextLesson = nextIndex >= 0 ? lessons[nextIndex] : null;
+  const listenLesson = nextLesson ?? lessons[total - 1] ?? null;
+  const listenIndex = nextLesson ? nextIndex : total - 1;
 
   const confirmReset = () => {
     Alert.alert(
@@ -95,14 +101,45 @@ export default function ProgressView({
             <View style={styles.progressTrack}>
               <View style={[styles.progressFill, { width: `${percent}%` }]} />
             </View>
-            <Text style={styles.nextText} numberOfLines={2}>
-              {nextLesson
-                ? `Up next · Lesson ${lessonNumber(nextLesson, nextIndex)} · ${lessonName(nextLesson)}`
-                : 'Every step complete. You reached the top!'}
-            </Text>
           </View>
 
-          <Ladder lessons={lessons} completedCount={completedCount} />
+          {listenLesson && (
+            <TouchableOpacity
+              style={styles.nextCard}
+              onPress={() => onOpenLesson(listenLesson)}
+              activeOpacity={0.75}
+              accessibilityRole="button"
+              accessibilityLabel={
+                nextLesson
+                  ? `Listen to lesson ${lessonNumber(listenLesson, listenIndex)}: ${lessonName(listenLesson)}`
+                  : `Replay lesson ${lessonNumber(listenLesson, listenIndex)}: ${lessonName(listenLesson)}`
+              }
+            >
+              <View style={styles.nextCardText}>
+                <Text style={styles.nextEyebrow}>
+                  {nextLesson
+                    ? `Up next · Lesson ${lessonNumber(listenLesson, listenIndex)}`
+                    : 'Ladder complete'}
+                </Text>
+                <Text style={styles.nextTitle} numberOfLines={1}>
+                  {nextLesson
+                    ? lessonName(listenLesson)
+                    : `Replay · ${lessonName(listenLesson)}`}
+                </Text>
+              </View>
+              <View style={styles.listenPill}>
+                <Text style={styles.listenGlyph}>▶</Text>
+                <Text style={styles.listenText}>{nextLesson ? 'Listen' : 'Replay'}</Text>
+              </View>
+            </TouchableOpacity>
+          )}
+
+          <Ladder
+            lessons={lessons}
+            completedCount={completedCount}
+            onSelectLesson={onOpenLesson}
+            onPressToken={listenLesson ? () => onOpenLesson(listenLesson) : undefined}
+          />
 
           <TouchableOpacity
             style={styles.resetButton}
@@ -175,7 +212,7 @@ const styles = StyleSheet.create({
   summary: {
     paddingHorizontal: 24,
     paddingTop: 18,
-    paddingBottom: 4,
+    paddingBottom: 0,
   },
   summaryRow: {
     flexDirection: 'row',
@@ -206,11 +243,56 @@ const styles = StyleSheet.create({
     borderRadius: 4,
     backgroundColor: theme.colors.accent,
   },
-  nextText: {
-    ...theme.typography.caption,
-    color: theme.colors.muted,
-    marginTop: 10,
-    lineHeight: 18,
+  nextCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    marginHorizontal: 24,
+    marginTop: 14,
+    paddingLeft: 16,
+    paddingRight: 12,
+    paddingVertical: 12,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: theme.colors.line,
+    backgroundColor: theme.colors.surface,
+  },
+  nextCardText: {
+    flex: 1,
+  },
+  nextEyebrow: {
+    fontSize: 10,
+    fontWeight: '700',
+    letterSpacing: 1.3,
+    textTransform: 'uppercase',
+    color: theme.colors.accent,
+    marginBottom: 4,
+  },
+  nextTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: theme.colors.ink,
+    lineHeight: 21,
+  },
+  listenPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: theme.colors.ink,
+    borderRadius: theme.radii.pill,
+    paddingHorizontal: 14,
+    paddingVertical: 9,
+  },
+  listenGlyph: {
+    fontSize: 10,
+    color: theme.colors.surface,
+    marginTop: -1,
+  },
+  listenText: {
+    fontSize: 13,
+    fontWeight: '700',
+    color: theme.colors.surface,
+    letterSpacing: 0.2,
   },
   resetButton: {
     alignSelf: 'center',

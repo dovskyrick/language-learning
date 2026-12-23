@@ -7,11 +7,12 @@ import {
   StyleProp,
   StyleSheet,
   Text,
+  TouchableOpacity,
   View,
   ViewStyle,
 } from 'react-native';
 import { Lesson } from '../types';
-import { lessonNumber } from '../utils/library';
+import { lessonName, lessonNumber } from '../utils/library';
 import { theme } from '../theme';
 
 const STEP_Y = 76;
@@ -32,6 +33,10 @@ interface LadderProps {
   /** When set, the piece climbs from this level to completedCount after layout. */
   animateFrom?: number;
   onAnimationEnd?: () => void;
+  /** Makes every lesson rung tappable (used on the Progress tab). */
+  onSelectLesson?: (lesson: Lesson) => void;
+  /** Makes the chess knight tappable, e.g. to continue the current lesson. */
+  onPressToken?: () => void;
   style?: StyleProp<ViewStyle>;
 }
 
@@ -46,6 +51,8 @@ export default function Ladder({
   filledCount,
   animateFrom,
   onAnimationEnd,
+  onSelectLesson,
+  onPressToken,
   style,
 }: LadderProps) {
   const total = lessons.length;
@@ -222,10 +229,22 @@ export default function Ladder({
             {lessons.map((lesson, index) => {
               const level = index + 1;
               const completed = level <= filled;
-              const current = level === completedCount;
+              // While climbing, highlight the landing rung; otherwise highlight the next rung.
+              const nextLevel =
+                animateFrom !== undefined ? completedCount : Math.min(completedCount + 1, total);
+              const current = level === nextLevel;
+              const number = lessonNumber(lesson, index);
               return (
-                <View
+                <TouchableOpacity
                   key={lesson.id}
+                  disabled={!onSelectLesson}
+                  onPress={() => onSelectLesson?.(lesson)}
+                  activeOpacity={0.6}
+                  hitSlop={8}
+                  accessibilityRole={onSelectLesson ? 'button' : undefined}
+                  accessibilityLabel={`Lesson ${number} · ${lessonName(lesson)}${
+                    completed ? ', completed' : ''
+                  }`}
                   style={[
                     styles.node,
                     { left: xs[level] - NODE / 2, top: ys[level] - NODE / 2 },
@@ -234,12 +253,16 @@ export default function Ladder({
                   ]}
                 >
                   <Text
-                    style={[styles.nodeNumber, completed && styles.nodeNumberCompleted]}
+                    style={[
+                      styles.nodeNumber,
+                      current && !completed && styles.nodeNumberCurrent,
+                      completed && styles.nodeNumberCompleted,
+                    ]}
                     numberOfLines={1}
                   >
-                    {lessonNumber(lesson, index)}
+                    {number}
                   </Text>
-                </View>
+                </TouchableOpacity>
               );
             })}
 
@@ -256,9 +279,21 @@ export default function Ladder({
                   ],
                 },
               ]}
-              accessibilityLabel={`Level ${completedCount} of ${total}`}
+              accessibilityLabel={onPressToken ? undefined : `Level ${completedCount} of ${total}`}
             >
-              <Text style={styles.tokenGlyph}>♞</Text>
+              {onPressToken ? (
+                <TouchableOpacity
+                  style={styles.tokenTouch}
+                  onPress={onPressToken}
+                  activeOpacity={0.75}
+                  accessibilityRole="button"
+                  accessibilityLabel={`Listen to the current lesson, step ${completedCount} of ${total}`}
+                >
+                  <Text style={styles.tokenGlyph}>♞</Text>
+                </TouchableOpacity>
+              ) : (
+                <Text style={styles.tokenGlyph}>♞</Text>
+              )}
             </Animated.View>
           </View>
         </ScrollView>
@@ -332,6 +367,9 @@ const styles = StyleSheet.create({
     fontVariant: ['tabular-nums'],
     includeFontPadding: false,
   },
+  nodeNumberCurrent: {
+    color: theme.colors.accent,
+  },
   nodeNumberCompleted: {
     color: theme.colors.surface,
   },
@@ -352,6 +390,13 @@ const styles = StyleSheet.create({
     shadowRadius: 6,
     shadowOffset: { width: 0, height: 3 },
     elevation: 4,
+  },
+  tokenTouch: {
+    width: TOKEN,
+    height: TOKEN,
+    borderRadius: TOKEN / 2,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   tokenGlyph: {
     fontSize: 27,

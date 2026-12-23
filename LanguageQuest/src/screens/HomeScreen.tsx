@@ -73,6 +73,13 @@ export default function HomeScreen({ navigation, route }: HomeScreenProps) {
     [navigation],
   );
 
+  const openLessonFromProgress = useCallback(
+    (lesson: Lesson) => {
+      if (activeModule) openLesson(lesson, activeModule.key);
+    },
+    [activeModule, openLesson],
+  );
+
   const hasManifest = !!manifest;
 
   return (
@@ -127,6 +134,7 @@ export default function HomeScreen({ navigation, route }: HomeScreenProps) {
             modules={modules}
             activeModule={activeModule}
             onSelectModule={setSelectedModuleKey}
+            onOpenLesson={openLessonFromProgress}
           />
         )}
       </View>
