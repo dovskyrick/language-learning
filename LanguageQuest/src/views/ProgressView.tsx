@@ -32,11 +32,10 @@ export default function ProgressView({
   const total = lessons.length;
   const completedCount = lessons.filter((lesson) => !!completed[lesson.id]).length;
   const percent = total > 0 ? Math.round((completedCount / total) * 100) : 0;
-  // The current lesson is the rung just above the knight; once finished, the last lesson can be replayed.
-  const nextIndex = completedCount < total ? completedCount : -1;
+  // Only the next unfinished lesson in the module can be started from this tab.
+  const nextIndex = lessons.findIndex((lesson) => !completed[lesson.id]);
   const nextLesson = nextIndex >= 0 ? lessons[nextIndex] : null;
-  const listenLesson = nextLesson ?? lessons[total - 1] ?? null;
-  const listenIndex = nextLesson ? nextIndex : total - 1;
+  const nextLevel = nextIndex >= 0 ? nextIndex + 1 : undefined;
 
   const confirmReset = () => {
     Alert.alert(
@@ -103,42 +102,47 @@ export default function ProgressView({
             </View>
           </View>
 
-          {listenLesson && (
+          {nextLesson ? (
             <TouchableOpacity
               style={styles.nextCard}
-              onPress={() => onOpenLesson(listenLesson)}
+              onPress={() => onOpenLesson(nextLesson)}
               activeOpacity={0.75}
               accessibilityRole="button"
-              accessibilityLabel={
-                nextLesson
-                  ? `Listen to lesson ${lessonNumber(listenLesson, listenIndex)}: ${lessonName(listenLesson)}`
-                  : `Replay lesson ${lessonNumber(listenLesson, listenIndex)}: ${lessonName(listenLesson)}`
-              }
+              accessibilityLabel={`Listen to lesson ${lessonNumber(nextLesson, nextIndex)}: ${lessonName(nextLesson)}`}
             >
               <View style={styles.nextCardText}>
                 <Text style={styles.nextEyebrow}>
-                  {nextLesson
-                    ? `Up next · Lesson ${lessonNumber(listenLesson, listenIndex)}`
-                    : 'Ladder complete'}
+                  {`Up next · Lesson ${lessonNumber(nextLesson, nextIndex)}`}
                 </Text>
-                <Text style={styles.nextTitle} numberOfLines={1}>
-                  {nextLesson
-                    ? lessonName(listenLesson)
-                    : `Replay · ${lessonName(listenLesson)}`}
+                <Text style={styles.nextTitle} numberOfLines={2}>
+                  {lessonName(nextLesson)}
                 </Text>
               </View>
               <View style={styles.listenPill}>
                 <Text style={styles.listenGlyph}>▶</Text>
-                <Text style={styles.listenText}>{nextLesson ? 'Listen' : 'Replay'}</Text>
+                <Text style={styles.listenText}>Listen</Text>
               </View>
             </TouchableOpacity>
+          ) : (
+            <View style={styles.nextCard}>
+              <View style={styles.nextCardText}>
+                <Text style={styles.nextEyebrow}>Ladder complete</Text>
+                <Text style={styles.nextTitle} numberOfLines={2}>
+                  Every step complete. You reached the top!
+                </Text>
+              </View>
+              <View style={styles.donePill}>
+                <Text style={styles.donePillText}>✓ Done</Text>
+              </View>
+            </View>
           )}
 
           <Ladder
             lessons={lessons}
             completedCount={completedCount}
-            onSelectLesson={onOpenLesson}
-            onPressToken={listenLesson ? () => onOpenLesson(listenLesson) : undefined}
+            nextLevel={nextLevel}
+            onSelectLesson={nextLesson ? onOpenLesson : undefined}
+            onPressToken={nextLesson ? () => onOpenLesson(nextLesson) : undefined}
           />
 
           <TouchableOpacity
@@ -292,6 +296,18 @@ const styles = StyleSheet.create({
     fontSize: 13,
     fontWeight: '700',
     color: theme.colors.surface,
+    letterSpacing: 0.2,
+  },
+  donePill: {
+    backgroundColor: theme.colors.accentSoft,
+    borderRadius: theme.radii.pill,
+    paddingHorizontal: 12,
+    paddingVertical: 9,
+  },
+  donePillText: {
+    fontSize: 12,
+    fontWeight: '700',
+    color: theme.colors.accent,
     letterSpacing: 0.2,
   },
   resetButton: {

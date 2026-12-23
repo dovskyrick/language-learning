@@ -33,9 +33,13 @@ interface LadderProps {
   /** When set, the piece climbs from this level to completedCount after layout. */
   animateFrom?: number;
   onAnimationEnd?: () => void;
-  /** Makes every lesson rung tappable (used on the Progress tab). */
+  /**
+   * The one lesson rung that is currently available (1-based). Only that rung
+   * can be tapped when onSelectLesson is provided. Omit to lock every rung.
+   */
+  nextLevel?: number;
   onSelectLesson?: (lesson: Lesson) => void;
-  /** Makes the chess knight tappable, e.g. to continue the current lesson. */
+  /** Makes the chess knight tappable, e.g. to start the next lesson. */
   onPressToken?: () => void;
   style?: StyleProp<ViewStyle>;
 }
@@ -51,6 +55,7 @@ export default function Ladder({
   filledCount,
   animateFrom,
   onAnimationEnd,
+  nextLevel,
   onSelectLesson,
   onPressToken,
   style,
@@ -230,20 +235,24 @@ export default function Ladder({
               const level = index + 1;
               const completed = level <= filled;
               // While climbing, highlight the landing rung; otherwise highlight the next rung.
-              const nextLevel =
-                animateFrom !== undefined ? completedCount : Math.min(completedCount + 1, total);
-              const current = level === nextLevel;
+              const targetLevel =
+                animateFrom !== undefined
+                  ? completedCount
+                  : nextLevel ?? Math.min(completedCount + 1, total);
+              const current = level === targetLevel;
+              // Only the single next rung is available; everything else is locked.
+              const canOpen = !!onSelectLesson && nextLevel !== undefined && level === nextLevel;
               const number = lessonNumber(lesson, index);
               return (
                 <TouchableOpacity
                   key={lesson.id}
-                  disabled={!onSelectLesson}
+                  disabled={!canOpen}
                   onPress={() => onSelectLesson?.(lesson)}
                   activeOpacity={0.6}
-                  hitSlop={8}
-                  accessibilityRole={onSelectLesson ? 'button' : undefined}
+                  hitSlop={canOpen ? 8 : undefined}
+                  accessibilityRole={canOpen ? 'button' : undefined}
                   accessibilityLabel={`Lesson ${number} · ${lessonName(lesson)}${
-                    completed ? ', completed' : ''
+                    completed ? ', completed' : canOpen ? '' : ', locked'
                   }`}
                   style={[
                     styles.node,
@@ -287,7 +296,7 @@ export default function Ladder({
                   onPress={onPressToken}
                   activeOpacity={0.75}
                   accessibilityRole="button"
-                  accessibilityLabel={`Listen to the current lesson, step ${completedCount} of ${total}`}
+                  accessibilityLabel={`Listen to the next lesson, step ${completedCount + 1} of ${total}`}
                 >
                   <Text style={styles.tokenGlyph}>♞</Text>
                 </TouchableOpacity>
