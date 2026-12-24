@@ -1,0 +1,1820 @@
+{
+  "lesson": 20,
+  "title": "Review lesson",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Review lesson: an evening at a trattoria with new friends. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Già",
+      "items": [
+        "i159"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"together\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "me",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "eme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "sieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "From earlier lessons: how do you say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Now build a new sentence: hello / good morning + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Buongiorno. Insieme",
+      "items": [
+        "i001",
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + together + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Insieme. Grazie",
+      "items": [
+        "i002",
+        "i153",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"of course\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like... + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Vorrei... Insieme",
+      "items": [
+        "i004",
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Do you remember how to say \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Say \"of course\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"of course\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"a child\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + of course + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Certo. Sì",
+      "items": [
+        "i005",
+        "i154",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"a glass\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"the family\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"of course\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "From earlier lessons: how do you say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: no + of course.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "No. Certo",
+      "items": [
+        "i007",
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + a glass + some water.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. Un bicchiere. Dell'acqua",
+      "items": [
+        "i008",
+        "i155",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"shall we go?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"a glass\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"shall we go?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Put it together: how much is it? + a glass.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b030",
+      "target": "Quanto costa? Un bicchiere",
+      "items": [
+        "i010",
+        "i155"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "A quick review. Say \"my children\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + shall we go? + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. Ci andiamo? E",
+      "items": [
+        "i011",
+        "i156",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"have a good evening\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"my brother\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"have a good evening\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: a tea + shall we go?.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b038",
+      "target": "Un tè. Ci andiamo?",
+      "items": [
+        "i013",
+        "i156"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons: how do you say \"how do you say...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Come si dice...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + have a good evening + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b040",
+      "target": "Per lei. Buona serata. Un po'",
+      "items": [
+        "i014",
+        "i157",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"it is two o'clock\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"together\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"in Italian\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "in italiano",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Put it together: one more + have a good evening.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b047",
+      "target": "Ancora uno. Buona serata",
+      "items": [
+        "i016",
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick review. Say \"I understand\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Capisco",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"already\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"of course\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a word\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "una parola",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: what is your name? (polite) + have a good evening + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b055",
+      "target": "Mi chiamo... Come si chiama? Buona serata",
+      "items": [
+        "i017",
+        "i157",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + it is two o'clock.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b056",
+      "target": "Piacere. Sono le due",
+      "items": [
+        "i019",
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "This is how you say \"late\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"already\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"late\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "From earlier lessons: how do you say \"do you speak Italian? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Parla italiano?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "How do you say \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Do you still remember how to say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "il cioccolato",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I / me + it is two o'clock + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Io. Sono le due. Lei",
+      "items": [
+        "i020",
+        "i158",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + already.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Un amico. Già",
+      "items": [
+        "i022",
+        "i159"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "A quick review. Say \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "le verdure",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Do you remember how to say \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: here is + late + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Ecco. Tardi. Signora",
+      "items": [
+        "i023",
+        "i160",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + together.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b070",
+      "target": "Di dove sei? Insieme",
+      "items": [
+        "i025",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "What was \"the meat\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + of course + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "Sono di... Sono... Certo",
+      "items": [
+        "i026",
+        "i154",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Italian (male) + a glass.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Italiano. Un bicchiere",
+      "items": [
+        "i028",
+        "i155"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"have a good evening\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: English + shall we go? + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Abito a... Inglese. Ci andiamo?",
+      "items": [
+        "i029",
+        "i156",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons: how do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "il pesce",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Rome + have a good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Roma. Buona serata",
+      "items": [
+        "i031",
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + it is two o'clock + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Sono le due. Due",
+      "items": [
+        "i032",
+        "i158",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + already.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Già",
+      "items": [
+        "i034",
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "buono",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: four + late + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Quattro. Tardi. Cinque",
+      "items": [
+        "i035",
+        "i160",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: one euro + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Un euro. Insieme",
+      "items": [
+        "i037",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick review. Say \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "adesso",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + of course + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un giornale. Certo. Un francobollo",
+      "items": [
+        "i038",
+        "i154",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + a glass.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b086",
+      "target": "È tutto. Un bicchiere",
+      "items": [
+        "i040",
+        "i155"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + shall we go? + a croissant.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un maritozzo. Ci andiamo? Un cornetto",
+      "items": [
+        "i041",
+        "i156",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"today\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "oggi",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: bread + have a good evening.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b090",
+      "target": "Il pane. Buona serata",
+      "items": [
+        "i043",
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + it is two o'clock + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Prendo... Sono le due. Una",
+      "items": [
+        "i044",
+        "i158",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + already.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Una pasta. Già",
+      "items": [
+        "i046",
+        "i159"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + late + very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "È buonissimo. Tardi. Molto buono",
+      "items": [
+        "i047",
+        "i160",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"together\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "insieme",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"of course\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "certo",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a glass\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it is two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"late\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tardi",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my sister\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my parents\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a child\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the family\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my husband\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"how do you say...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Come si dice...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"in Italian\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "in italiano",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Capisco",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una parola",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"do you speak Italian? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Parla italiano?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il cioccolato",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "le verdure",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il pesce",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "buono",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "adesso",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "oggi",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 20. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

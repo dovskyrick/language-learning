@@ -1,0 +1,1819 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Un'ora. Due ore",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"what time is it?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + what time is it?.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Che ore sono?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Salgo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + what time is it? + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Che ore sono? Grazie",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + what time is it?.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei... Che ore sono?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"noon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "no",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "orno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "giorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "zogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"noon\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Scendo",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"noon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"the next stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "la prossima fermata",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + noon + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Mezzogiorno. Sì",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "What was \"is it far?\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "È lontano?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"later\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Now build a new sentence: no + noon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "No. Mezzogiorno",
+      "items": [
+        "i007",
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "l'autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + later + some water.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. Più tardi. Dell'acqua",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"this evening / tonight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "ra",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "sera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"later\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"this evening / tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "il centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "un biglietto",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: how much is it? + later.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Quanto costa? Più tardi",
+      "items": [
+        "i010",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + this evening / tonight + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. Stasera. E",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"this morning\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "na",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "tina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "mattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"which stop?\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Quale fermata?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"this morning\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "buono",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Tell me: \"what time is it?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Now build a new sentence: a tea + this evening / tonight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Un tè. Stasera",
+      "items": [
+        "i013",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"in the evening\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you still remember how to say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "adesso",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick review. Say \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "oggi",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Try to say: for you (polite) + this evening / tonight + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b047",
+      "target": "Per lei. Stasera. Un po'",
+      "items": [
+        "i014",
+        "i092",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"noon\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"one o'clock / an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What was \"tomorrow\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "domani",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: one more + this evening / tonight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Ancora uno. Stasera",
+      "items": [
+        "i016",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: what is your name? (polite) + this morning + my name is....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b055",
+      "target": "Mi chiamo... Come si chiama? Stamattina",
+      "items": [
+        "i017",
+        "i093",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Do you remember how to say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "This is how you say \"two o'clock / two hours\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"one o'clock / an hour\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"two o'clock / two hours\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "From earlier lessons: how do you say \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Allora",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "How do you say \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Così così",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Now build a new sentence: nice to meet you + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Piacere. Stamattina",
+      "items": [
+        "i019",
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I / me + in the evening + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b064",
+      "target": "Io. Di sera. Lei",
+      "items": [
+        "i020",
+        "i094",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "A quick review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Do you remember how to say \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Put it together: a friend (male) + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Un amico. Un'ora",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "What was \"thank you very much\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Grazie mille",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here is + two o'clock / two hours + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b070",
+      "target": "Ecco. Due ore. Signora",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: where are you from? (informal) + what time is it?.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b071",
+      "target": "Di dove sei? Che ore sono?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + noon + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "Sono di... Sono... Mezzogiorno",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "From earlier lessons: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "A presto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"this morning\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Put it together: Italian (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Italiano. Più tardi",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now a new sentence: English + this evening / tonight + I live in....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b076",
+      "target": "Abito a... Inglese. Stasera",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Rome + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Roma. Stamattina",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Do you still remember how to say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Un tè",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: London + in the evening + two.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b079",
+      "target": "Londra. Di sera. Due",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Tre. Un'ora",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "A quick review. Say \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "per lei",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Now a new sentence: four + two o'clock / two hours + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b083",
+      "target": "Quattro. Due ore. Cinque",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un euro. Che ore sono?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + noon + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un giornale. Mezzogiorno. Un francobollo",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "What was \"a little\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "un po'",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: that's all + later.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b087",
+      "target": "È tutto. Più tardi",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + this evening / tonight + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Un maritozzo. Stasera. Un cornetto",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: bread + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Il pane. Stamattina",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + in the evening + one / a (feminine).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b091",
+      "target": "Prendo... Di sera. Una",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"what time is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"noon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"this evening / tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one o'clock / an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"two o'clock / two hours\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I get on\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Salgo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Scendo",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the next stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la prossima fermata",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "È lontano?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "l'autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "il centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "un biglietto",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Quale fermata?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "buono",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "adesso",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "oggi",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "domani",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Allora",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Così così",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Grazie mille",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "A presto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Un tè",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "per lei",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 12. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

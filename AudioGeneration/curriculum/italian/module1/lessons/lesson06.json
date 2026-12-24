@@ -1,0 +1,1756 @@
+{
+  "lesson": 6,
+  "title": "At the bakery",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At the bakery: I want, bread, a maritozzo, one or two. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Prendo un maritozzo",
+      "items": [
+        "i044",
+        "i041"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Prendo una pasta",
+      "items": [
+        "i044",
+        "i046"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Una",
+      "items": [
+        "i045"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "È buonissimo. Molto buono",
+      "items": [
+        "i047",
+        "i048"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"a maritozzo (Roman sweet bun)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + a maritozzo (Roman sweet bun).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Un maritozzo",
+      "items": [
+        "i001",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"a maritozzo (Roman sweet bun)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"a maritozzo (Roman sweet bun)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"four\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "quattro",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + a maritozzo (Roman sweet bun) + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Un maritozzo. Grazie",
+      "items": [
+        "i002",
+        "i041",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + a maritozzo (Roman sweet bun).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei un maritozzo",
+      "items": [
+        "i004",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"a croissant\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"a maritozzo (Roman sweet bun)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"a croissant\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "cinque",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"a croissant\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + a croissant + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b015",
+      "target": "Prego. Un cornetto. Sì",
+      "items": [
+        "i005",
+        "i042",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick review. Say \"one euro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + a maritozzo (Roman sweet bun).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. Un maritozzo",
+      "items": [
+        "i007",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"bread\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a newspaper\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "un giornale",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + bread + some water.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b023",
+      "target": "Arrivederci. Il pane. Dell'acqua",
+      "items": [
+        "i008",
+        "i043",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + a maritozzo (Roman sweet bun).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b024",
+      "target": "Quanto costa? Un maritozzo",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"I'll take...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "From earlier lessons: how do you say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "un francobollo",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"bread\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: one + I'll take... + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Prendo... Uno. E",
+      "items": [
+        "i011",
+        "i044",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Do you still remember how to say \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "È tutto",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + a maritozzo (Roman sweet bun).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Un tè. Un maritozzo",
+      "items": [
+        "i013",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"one / a (feminine)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick review. Say \"two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "due",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"one / a (feminine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: for you (polite) + one / a (feminine) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Per lei. Una. Un po'",
+      "items": [
+        "i014",
+        "i045",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Put it together: one more + a maritozzo (Roman sweet bun).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b039",
+      "target": "Ancora uno. Un maritozzo",
+      "items": [
+        "i016",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"a pastry\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"a maritozzo (Roman sweet bun)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What was \"three\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "tre",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Now a new sentence: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Mi chiamo... Come si chiama? Una pasta",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons: how do you say \"I am...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Sono...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Listen, then repeat: \"it is very good\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"a croissant\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"a pastry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"it is very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the word for \"it is very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"Italian (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "italiano",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + a pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Piacere. Una pasta",
+      "items": [
+        "i019",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + it is very good + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b055",
+      "target": "Io. È buonissimo. Lei",
+      "items": [
+        "i020",
+        "i047",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "This is how you say \"very good\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Molto buono",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Molto buono",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"it is very good\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"very good\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Molto buono",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Molto buono",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick review. Say \"English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "inglese",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend (male) + it is very good.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b062",
+      "target": "Un amico. È buonissimo",
+      "items": [
+        "i022",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"I live in...\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Abito a...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + very good + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b064",
+      "target": "Ecco. Molto buono. Signora",
+      "items": [
+        "i023",
+        "i048",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you remember how to say \"very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Molto buono",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? (informal) + a maritozzo (Roman sweet bun).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Di dove sei? Un maritozzo",
+      "items": [
+        "i025",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons: how do you say \"Rome\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Roma",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: I am from... + a croissant + London.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Sono di Londra. Un cornetto",
+      "items": [
+        "i026",
+        "i042",
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: hello / good morning + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Buongiorno. Il pane",
+      "items": [
+        "i001",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: a coffee, please + I'll take... + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b071",
+      "target": "Prendo un caffè, per favore. Grazie",
+      "items": [
+        "i002",
+        "i044",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: I would like... + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Vorrei... Una",
+      "items": [
+        "i004",
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"one / a (feminine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Grazie",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: you're welcome / here you are + a pastry + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b075",
+      "target": "Prego. Una pasta. Sì",
+      "items": [
+        "i005",
+        "i046",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: no + it is very good.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "No. È buonissimo",
+      "items": [
+        "i007",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: goodbye + very good + some water.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b077",
+      "target": "Arrivederci. Molto buono. Dell'acqua",
+      "items": [
+        "i008",
+        "i048",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick review. Say \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Vorrei...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: how much is it? + a maritozzo (Roman sweet bun).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b079",
+      "target": "Quanto costa? Un maritozzo",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Tell me: \"a pastry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: one + a croissant + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b081",
+      "target": "Uno. Un cornetto. E",
+      "items": [
+        "i011",
+        "i042",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: a tea + bread.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "Un tè. Il pane",
+      "items": [
+        "i013",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"you're welcome / here you are\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Prego",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: for you (polite) + I'll take... + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Prendo un po'. Per lei",
+      "items": [
+        "i014",
+        "i044",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one more + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Ancora uno. Una",
+      "items": [
+        "i016",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Mi chiamo... Come si chiama? Una pasta",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "How do you say \"it is very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons: how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Sì",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: nice to meet you + it is very good.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Piacere. È buonissimo",
+      "items": [
+        "i019",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: I / me + very good + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b090",
+      "target": "Io. Molto buono. Lei",
+      "items": [
+        "i020",
+        "i048",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: a friend (male) + a maritozzo (Roman sweet bun).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b091",
+      "target": "Un amico. Un maritozzo",
+      "items": [
+        "i022",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: here is + a croissant + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Ecco. Un cornetto. Signora",
+      "items": [
+        "i023",
+        "i042",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: where are you from? (informal) + bread.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Di dove sei? Il pane",
+      "items": [
+        "i025",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a maritozzo (Roman sweet bun)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one / a (feminine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a pastry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una pasta",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it is very good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "è buonissimo",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"very good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Molto buono",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"four\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "quattro",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"five\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "cinque",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one euro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un giornale",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un francobollo",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "È tutto",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "due",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tre",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sono...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Italian (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "italiano",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"English\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "inglese",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Abito a...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Rome\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Roma",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Grazie",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vorrei...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"you're welcome / here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Prego",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"yes\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sì",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 6. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1744 @@
+{
+  "lesson": 29,
+  "title": "On the phone",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: On the phone: call me, my number, later, see you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "En una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"call me (polite)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + call me (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. Llámeme",
+      "items": [
+        "i001",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"call me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"call me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"maybe\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "quizás",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + call me (polite) + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. Llámeme. Gracias",
+      "items": [
+        "i002",
+        "i225",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"I will go\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Iré",
+      "items": [
+        "i217"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my number\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like... + call me (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Quisiera... Llámeme",
+      "items": [
+        "i004",
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Do you remember how to say \"call me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Say \"my number\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"my number\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"I want to see...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Quiero ver...",
+      "items": [
+        "i218"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + my number + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. Mi número. Sí",
+      "items": [
+        "i005",
+        "i226",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"I'll call you back (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"I have to go\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Tengo que irme",
+      "items": [
+        "i219"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"my number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"I'll call you back (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"I'll call you back (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "From earlier lessons: how do you say \"the museum\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "el museo",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: no + my number.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "No. Mi número",
+      "items": [
+        "i007",
+        "i226"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + I'll call you back (polite) + a glass of water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. Le llamo. Un vaso de agua",
+      "items": [
+        "i008",
+        "i227",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"in an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"I'll call you back (polite)\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"in an hour\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"the park\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "el parque",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"an exhibition\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "una exposición",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: how much is it? + I'll call you back (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "¿Cuánto cuesta? Le llamo",
+      "items": [
+        "i010",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + in an hour + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. En una hora. Y",
+      "items": [
+        "i011",
+        "i228",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"see you later\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"soon\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "pronto",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"see you later\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"delighted / nice to meet you (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Encantado",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: a tea + in an hour.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Un té. En una hora",
+      "items": [
+        "i013",
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + see you later + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b040",
+      "target": "Para usted. Hasta luego. Un poco",
+      "items": [
+        "i014",
+        "i229",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"hello? (on the phone, Spain)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"call me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"hello? (on the phone, Spain)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"hello? (on the phone, Spain)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"do you want...? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "¿Quieres...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick review. Say \"with pleasure\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "con mucho gusto",
+      "items": [
+        "i210"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: one more + see you later.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b048",
+      "target": "Otro más. Hasta luego",
+      "items": [
+        "i016",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"who is speaking?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"my number\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"hello? (on the phone, Spain)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"at my place\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "en mi casa",
+      "items": [
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "From earlier lessons: how do you say \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "cenar",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now a new sentence: what is your name? (polite) + see you later + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Me llamo... ¿Cómo se llama? Hasta luego",
+      "items": [
+        "i017",
+        "i229",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "This is how you say \"a message\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"I'll call you back (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"who is speaking?\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"a message\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "How do you say \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "el muelle",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "A quick review. Say \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "el barco",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + see you later.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b064",
+      "target": "Mucho gusto. Hasta luego",
+      "items": [
+        "i019",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: I / me + hello? (on the phone, Spain) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Yo. ¿Diga? Usted",
+      "items": [
+        "i020",
+        "i230",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Do you remember how to say \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"the island\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "la isla",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend (male) + who is speaking?.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b069",
+      "target": "Un amigo. ¿Quién habla?",
+      "items": [
+        "i022",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here is / here you are + a message + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Aquí está. Un mensaje. Señora",
+      "items": [
+        "i023",
+        "i232",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons: how do you say \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "¡Vamos!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: where are you from? (informal) + call me (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "¿De dónde eres? Llámeme",
+      "items": [
+        "i025",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: I am from... + my number + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Soy de... Soy... Mi número",
+      "items": [
+        "i026",
+        "i226",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"see you later\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Do you still remember how to say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "la familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Spanish (male) + I'll call you back (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Español. Le llamo",
+      "items": [
+        "i028",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: English (male) + in an hour + I live in....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b077",
+      "target": "Vivo en... Inglés. En una hora",
+      "items": [
+        "i029",
+        "i228",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: Madrid + see you later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Madrid. Hasta luego",
+      "items": [
+        "i031",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "A quick review. Say \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "mi mujer",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: London + hello? (on the phone, Spain) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londres. ¿Diga? Dos",
+      "items": [
+        "i032",
+        "i230",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: three + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tres. ¿Quién habla?",
+      "items": [
+        "i034",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"hello? (on the phone, Spain)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"my husband\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "mi marido",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + a message + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b084",
+      "target": "Cuatro. Un mensaje. Cinco",
+      "items": [
+        "i035",
+        "i232",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one euro + call me (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Un euro. Llámeme",
+      "items": [
+        "i037",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: a newspaper + my number + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b086",
+      "target": "Un periódico. Mi número. Un sello",
+      "items": [
+        "i038",
+        "i226",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "From earlier lessons: how do you say \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: that's all + I'll call you back (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Eso es todo. Le llamo",
+      "items": [
+        "i040",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "How do you say \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: a churro + in an hour + bread.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b090",
+      "target": "Un churro. En una hora. El pan",
+      "items": [
+        "i041",
+        "i228",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Do you still remember how to say \"where are you from? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "¿De dónde eres?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: I want... + see you later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Quiero... Hasta luego",
+      "items": [
+        "i043",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: one / a (feminine) + hello? (on the phone, Spain) + a palmier pastry.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b093",
+      "target": "Una. ¿Diga? Una palmera",
+      "items": [
+        "i044",
+        "i230",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: it is homemade + who is speaking?.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b094",
+      "target": "Es casero. ¿Quién habla?",
+      "items": [
+        "i046",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a new sentence: it is very good + a message + a cake.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b095",
+      "target": "Está muy bueno. Un mensaje. Un pastel",
+      "items": [
+        "i047",
+        "i232",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"call me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Llámeme",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"my number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "mi número",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I'll call you back (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Le llamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"in an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "en una hora",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"see you later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Hasta luego",
+      "items": [
+        "i229"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"hello? (on the phone, Spain)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "¿Diga?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"who is speaking?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "¿Quién habla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"a message\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "un mensaje",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"maybe\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "quizás",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I will go\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Iré",
+      "items": [
+        "i217"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I want to see...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Quiero ver...",
+      "items": [
+        "i218"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I have to go\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Tengo que irme",
+      "items": [
+        "i219"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the museum\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "el museo",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the park\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "el parque",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"an exhibition\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "una exposición",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "pronto",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"delighted / nice to meet you (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Encantado",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"do you want...? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "¿Quieres...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"with pleasure\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "con mucho gusto",
+      "items": [
+        "i210"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"at my place\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "en mi casa",
+      "items": [
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"to have dinner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "cenar",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the pier / quay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "el muelle",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "Well done. You have finished lesson 29. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

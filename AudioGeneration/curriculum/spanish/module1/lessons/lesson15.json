@@ -1,0 +1,1758 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Me gusta el queso",
+      "items": [
+        "i113",
+        "i116"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "No me gusta el pescado",
+      "items": [
+        "i114",
+        "i120"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Me gusta el chocolate",
+      "items": [
+        "i113",
+        "i117"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"I like...\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I like....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b004",
+      "target": "Me gusta... Buenos días",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"I like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"I like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "ese",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I like... + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Me gusta... Un café, por favor. Gracias",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + I like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera... Me gusta...",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"I don't like...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"I like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"I don't like...\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "es caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"I don't like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"cheap / inexpensive (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + I don't like... + yes.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b016",
+      "target": "No me gusta... De nada. Sí",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + I like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Me gusta... No",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"very / a lot\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"I don't like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"very / a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the market\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "el mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"very / a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "manzanas",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + very / a lot + a glass of water.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. Mucho. Un vaso de agua",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + I like....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b025",
+      "target": "Me gusta... ¿Cuánto cuesta?",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the cheese\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"very / a lot\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "fresas",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + the cheese + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. El queso. Y",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + I like....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b033",
+      "target": "Me gusta... Un té",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"the chocolate\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"this one (masculine)\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"the chocolate\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the chocolate + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b039",
+      "target": "Para usted. El chocolate. Un poco",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "cero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + I like....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b041",
+      "target": "Me gusta... Otro más",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"I like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"the vegetables\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"my phone number\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b046",
+      "target": "mi número de teléfono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + the vegetables + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Me llamo... ¿Cómo se llama? Las verduras",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"what is your number? (polite)\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b049",
+      "target": "¿Cuál es su número?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"I don't like...\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"the meat\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"six\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "seis",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the vegetables.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b056",
+      "target": "Mucho gusto. Las verduras",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + the meat + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b057",
+      "target": "Yo. La carne. Usted",
+      "items": [
+        "i020",
+        "i119",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"very / a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"the fish\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the meat\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"the fish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "siete",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "ahora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + the meat.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amigo. La carne",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is / here you are + the fish + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Aquí está. El pescado. Señora",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "hoy",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Me gusta... ¿De dónde eres?",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + I don't like... + I am....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b071",
+      "target": "Soy de... No me gusta... Soy...",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"tomorrow\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "mañana",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Spanish (male) + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Español. Mucho",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: English (male) + the cheese + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Vivo en... Inglés. El queso",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"the chocolate\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Madrid + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Madrid. El chocolate",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Entonces",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + the vegetables + two.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. Las verduras. Dos",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tres. La carne",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the fish + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b080",
+      "target": "Cuatro. El pescado. Cinco",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "un periódico",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + I like....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "Me gusta... Un euro",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a stamp + I don't like... + that's all.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b084",
+      "target": "No me gusta... Un sello. Eso es todo",
+      "items": [
+        "i039",
+        "i114",
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "un sello",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: a churro + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Un churro. Mucho",
+      "items": [
+        "i041",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: bread + the cheese + I want....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Quiero el queso. El pan",
+      "items": [
+        "i042",
+        "i116",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: one / a (feminine) + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Una. El chocolate",
+      "items": [
+        "i044",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"that's all\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Eso es todo",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: a palmier pastry + the vegetables + it is homemade.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b091",
+      "target": "Una palmera. Las verduras. Es casero",
+      "items": [
+        "i045",
+        "i118",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: it is very good + the meat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Está muy bueno. La carne",
+      "items": [
+        "i047",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: a cake + the fish + good afternoon / good evening.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "Un pastel. El pescado. Buenas tardes",
+      "items": [
+        "i048",
+        "i120",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening / good night + I like....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b094",
+      "target": "Me gusta... Buenas noches",
+      "items": [
+        "i050",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"very / a lot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ese",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it's expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "es caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"cheap / inexpensive (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "manzanas",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fresas",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my phone number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi número de teléfono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"what is your number? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "¿Cuál es su número?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "seis",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "siete",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ahora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hoy",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mañana",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Entonces",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 15. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1784 @@
+{
+  "lesson": 20,
+  "title": "Review lesson",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Review lesson: an evening at a tapas bar with new friends. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"together\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. Juntos",
+      "items": [
+        "i001",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "mi hermana",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + together + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. Juntos. Gracias",
+      "items": [
+        "i002",
+        "i153",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera... Juntos",
+      "items": [
+        "i004",
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"of course\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"of course\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "mis padres",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"of course\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"a child\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "un niño",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + of course + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. Claro. Sí",
+      "items": [
+        "i005",
+        "i154",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. Juntos",
+      "items": [
+        "i007",
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"a glass\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"of course\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the family\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "la familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "mi mujer",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + a glass + a glass of water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. Un vaso. Un vaso de agua",
+      "items": [
+        "i008",
+        "i155",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "¿Cuánto cuesta? Juntos",
+      "items": [
+        "i010",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"shall we go?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"a glass\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"shall we go?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "mi marido",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + shall we go? + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. ¿Nos vamos? Y",
+      "items": [
+        "i011",
+        "i156",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"my children\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "mis hijos",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Un té. Juntos",
+      "items": [
+        "i013",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"have a good evening / night\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"have a good evening / night\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b036",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"my brother\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "mi hermano",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"have a good evening / night\" in Spanish.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b038",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + have a good evening / night + a little.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b039",
+      "target": "Para usted. Que tengas buena noche. Un poco",
+      "items": [
+        "i014",
+        "i157",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"how do you say...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "¿Cómo se dice...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Otro más. Juntos",
+      "items": [
+        "i016",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"together\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"it is two o'clock\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"have a good evening / night\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b044",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"in Spanish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "en español",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + it is two o'clock + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Me llamo... ¿Cómo se llama? Son las dos",
+      "items": [
+        "i017",
+        "i158",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"I understand\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Entiendo",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"of course\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"already\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a word\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "una palabra",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + it is two o'clock.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Mucho gusto. Son las dos",
+      "items": [
+        "i019",
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + already + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Yo. Ya. Usted",
+      "items": [
+        "i020",
+        "i159",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"late\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"already\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"late\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"do you speak Spanish? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "¿Habla español?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + already.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Un amigo. Ya",
+      "items": [
+        "i022",
+        "i159"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is / here you are + late + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b066",
+      "target": "Aquí está. Tarde. Señora",
+      "items": [
+        "i023",
+        "i160",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + together.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b070",
+      "target": "¿De dónde eres? Juntos",
+      "items": [
+        "i025",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + of course + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b071",
+      "target": "Soy de... Soy... Claro",
+      "items": [
+        "i026",
+        "i154",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"the meat\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Spanish (male) + a glass.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Español. Un vaso",
+      "items": [
+        "i028",
+        "i155"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: English (male) + shall we go? + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Vivo en... Inglés. ¿Nos vamos?",
+      "items": [
+        "i029",
+        "i156",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"have a good evening / night\" in Spanish.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b075",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Madrid + have a good evening / night.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Madrid. Que tengas buena noche",
+      "items": [
+        "i031",
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + it is two o'clock + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. Son las dos. Dos",
+      "items": [
+        "i032",
+        "i158",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + already.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tres. Ya",
+      "items": [
+        "i034",
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + late + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Cuatro. Tarde. Cinco",
+      "items": [
+        "i035",
+        "i160",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "bueno",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. Juntos",
+      "items": [
+        "i037",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + of course + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un periódico. Claro. Un sello",
+      "items": [
+        "i038",
+        "i154",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "ahora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + a glass.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Eso es todo. Un vaso",
+      "items": [
+        "i040",
+        "i155"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a churro + shall we go? + bread.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un churro. ¿Nos vamos? El pan",
+      "items": [
+        "i041",
+        "i156",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: I want... + have a good evening / night.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Quiero... Que tengas buena noche",
+      "items": [
+        "i043",
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"today\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "hoy",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: one / a (feminine) + it is two o'clock + a palmier pastry.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b091",
+      "target": "Una. Son las dos. Una palmera",
+      "items": [
+        "i044",
+        "i158",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: it is homemade + already.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Es casero. Ya",
+      "items": [
+        "i046",
+        "i159"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + late + a cake.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "Está muy bueno. Tarde. Un pastel",
+      "items": [
+        "i047",
+        "i160",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good afternoon / good evening + together.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buenas tardes. Juntos",
+      "items": [
+        "i049",
+        "i153"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"together\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"of course\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a glass\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good evening / night\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"late\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my sister\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi hermana",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my parents\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mis padres",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a child\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un niño",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the family\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi mujer",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my husband\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi marido",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mis hijos",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi hermano",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"how do you say...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "¿Cómo se dice...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in Spanish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en español",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Entiendo",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una palabra",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you speak Spanish? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "¿Habla español?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"good (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bueno",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 20. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1731 @@
+{
+  "lesson": 26,
+  "title": "Feeling unwell",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Feeling unwell: I am tired, my head hurts, the pharmacy. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Una medicina. Il medico",
+      "items": [
+        "i204",
+        "i205"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Ho bisogno di riposo",
+      "items": [
+        "i206",
+        "i207"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "La farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"I am tired (male)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I am tired (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Sono stanco",
+      "items": [
+        "i001",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"I am tired (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"I am tired (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I am tired (male) + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Sono stanco. Grazie",
+      "items": [
+        "i002",
+        "i201",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"I have a headache\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like... + I am tired (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Vorrei... Sono stanco",
+      "items": [
+        "i004",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Do you remember how to say \"I am tired (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Say \"I have a headache\" in Italian.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b013",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"I have a headache\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b014",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + I have a headache + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Mi fa male la testa. Sì",
+      "items": [
+        "i005",
+        "i202",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"the pharmacy\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"small (masculine)\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"I have a headache\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b019",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "From earlier lessons: how do you say \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: no + I have a headache.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b023",
+      "target": "No. Mi fa male la testa",
+      "items": [
+        "i007",
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + the pharmacy + some water.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. La farmacia. Dell'acqua",
+      "items": [
+        "i008",
+        "i203",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"a medicine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"the pharmacy\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"I'll take it\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: how much is it? + the pharmacy.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Quanto costa? La farmacia",
+      "items": [
+        "i010",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + a medicine + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. Una medicina. E",
+      "items": [
+        "i011",
+        "i204",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"the doctor\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"the size\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"the doctor\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "la spiaggia",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: a tea + a medicine.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b039",
+      "target": "Un tè. Una medicina",
+      "items": [
+        "i013",
+        "i204"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + the doctor + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b040",
+      "target": "Per lei. Il medico. Un po'",
+      "items": [
+        "i014",
+        "i205",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"I need...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"I am tired (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "il molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick review. Say \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "la barca",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: one more + the doctor.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b048",
+      "target": "Ancora uno. Il medico",
+      "items": [
+        "i016",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"rest\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "so",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "poso",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"I have a headache\" in Italian.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b050",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"I need...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the island\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "l'isola",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "From earlier lessons: how do you say \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Andiamo!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now a new sentence: what is your name? (polite) + the doctor + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Mi chiamo... Come si chiama? Il medico",
+      "items": [
+        "i017",
+        "i205",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "This is how you say \"I'm not well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"rest\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"I'm not well\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b060",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Do you still remember how to say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "il bagno",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "How do you say \"I'm not well\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b062",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "A quick review. Say \"available / free (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "libero",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Piacere. Il medico",
+      "items": [
+        "i019",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What was \"a room\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "una camera",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Try to say: I / me + I need... + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Ho bisogno di... Io. Lei",
+      "items": [
+        "i020",
+        "i206",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Do you remember how to say \"I'm not well\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b068",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend (male) + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Un amico. Riposo",
+      "items": [
+        "i022",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "From earlier lessons: how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "la chiave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: here is + I'm not well + madam / Mrs.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b071",
+      "target": "Ecco. Non mi sento bene. Signora",
+      "items": [
+        "i023",
+        "i208",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: where are you from? (informal) + I am tired (male).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Di dove sei? Sono stanco",
+      "items": [
+        "i025",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"the doctor\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Avete...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: I am from... + I have a headache + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b075",
+      "target": "Sono di... Sono... Mi fa male la testa",
+      "items": [
+        "i026",
+        "i202",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Italian (male) + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Italiano. La farmacia",
+      "items": [
+        "i028",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: English + a medicine + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Abito a... Inglese. Una medicina",
+      "items": [
+        "i029",
+        "i204",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick review. Say \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "una prenotazione",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: Rome + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Roma. Il medico",
+      "items": [
+        "i031",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: London + I need... + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Ho bisogno di... Londra. Due",
+      "items": [
+        "i032",
+        "i206",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"I need...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What was \"a table for two\" in Italian?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "un tavolo per due",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: three + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Tre. Riposo",
+      "items": [
+        "i034",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + I'm not well + five.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b084",
+      "target": "Quattro. Non mi sento bene. Cinque",
+      "items": [
+        "i035",
+        "i208",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one euro + I am tired (male).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b085",
+      "target": "Un euro. Sono stanco",
+      "items": [
+        "i037",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "From earlier lessons: how do you say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "No",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: a newspaper + I have a headache + a stamp.",
+      "pause": 8.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un giornale. Mi fa male la testa. Un francobollo",
+      "items": [
+        "i038",
+        "i202",
+        "i039"
+      ],
+      "pause": 6.0
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: that's all + the pharmacy.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b088",
+      "target": "È tutto. La farmacia",
+      "items": [
+        "i040",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "How do you say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you still remember how to say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Arrivederci",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + a medicine + a croissant.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b091",
+      "target": "Un maritozzo. Una medicina. Un cornetto",
+      "items": [
+        "i041",
+        "i204",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: bread + the doctor.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Il pane. Il medico",
+      "items": [
+        "i043",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: I'll take... + I need... + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Prendo... Ho bisogno di... Una",
+      "items": [
+        "i044",
+        "i206",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: a pastry + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Una pasta. Riposo",
+      "items": [
+        "i046",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I am tired (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Sono stanco",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I have a headache\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mi fa male la testa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the pharmacy\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la farmacia",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a medicine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una medicina",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the doctor\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il medico",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I need...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ho bisogno di...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"rest\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "riposo",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'm not well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Non mi sento bene",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a gift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"big\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"small (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"red (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la spiaggia",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the pier / quay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la barca",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "l'isola",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"let's go!\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Andiamo!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bathroom\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il bagno",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 26. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

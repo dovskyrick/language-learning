@@ -1,0 +1,1756 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Dov'è l'albergo",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Dov'è la fermata dell'autobus",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Dov'è la piazza",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"where is...\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dov'è... Buongiorno",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Buonasera",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + where is... + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b008",
+      "target": "Dov'è... Un caffè, per favore. Grazie",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei... Dov'è...",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the hotel\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"the hotel\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Buonanotte",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + the hotel + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Prego. L'albergo. Sì",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick review. Say \"how are you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Come stai?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Dov'è... No",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"the bus stop\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"I'm well\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Sto bene",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + the bus stop + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Arrivederci. La fermata dell'autobus. Dell'acqua",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Dov'è... Quanto costa?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"the square\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "From earlier lessons: how do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Così così",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"the bus stop\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"the square\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: one + the square + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b030",
+      "target": "Uno. La piazza. E",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Do you still remember how to say \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Dov'è... Un tè",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"here\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick review. Say \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Grazie mille",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"here\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: for you (polite) + here + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Per lei. Qui. Un po'",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Put it together: one more + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Dov'è... Ancora uno",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"there\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"where is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What was \"see you soon\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "A presto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Now a new sentence: what is your name? (polite) + there + my name is....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b046",
+      "target": "Mi chiamo... Come si chiama? Lì",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons: how do you say \"a maritozzo (Roman sweet bun)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Listen, then repeat: \"straight ahead\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"the hotel\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the word for \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + there.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Piacere. Lì",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + straight ahead + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b055",
+      "target": "Io. Sempre dritto. Lei",
+      "items": [
+        "i020",
+        "i063",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "This is how you say \"excuse me (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"straight ahead\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"excuse me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick review. Say \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend (male) + straight ahead.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b062",
+      "target": "Un amico. Sempre dritto",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"I'll take...\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b064",
+      "target": "Ecco. Mi scusi. Signora",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you remember how to say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? (informal) + where is....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b067",
+      "target": "Dov'è... Di dove sei?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons: how do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: I am from... + the hotel + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b069",
+      "target": "Sono di... Sono... L'albergo",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: Italian (male) + the bus stop.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b070",
+      "target": "Italiano. La fermata dell'autobus",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: English + the square + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Abito a... Inglese. La piazza",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Rome + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Roma. Qui",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"here\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"what is your name? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Come si chiama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + there + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londra. Lì. Due",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Tre. Sempre dritto",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + excuse me (polite) + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b077",
+      "target": "Quattro. Mi scusi. Cinque",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick review. Say \"my name is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Mi chiamo...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: one euro + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Dov'è... Un euro",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Tell me: \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: a newspaper + the hotel + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b081",
+      "target": "Un giornale. L'albergo. Un francobollo",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: that's all + the bus stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "È tutto. La fermata dell'autobus",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"nice to meet you\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Piacere",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a pastry + the square + it is very good.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b084",
+      "target": "Una pasta. La piazza. È buonissimo",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: very good + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Molto buono. Qui",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: hello / good morning + there + a coffee, please.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b086",
+      "target": "Buongiorno. Lì. Un caffè, per favore",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "How do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons: how do you say \"I / me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "io",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: thank you + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Grazie. Sempre dritto",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b090",
+      "target": "Vorrei... Mi scusi. Prego",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Dov'è... Sì",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: no + the hotel + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "No. L'albergo. Arrivederci",
+      "items": [
+        "i007",
+        "i058",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: some water + the bus stop.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b093",
+      "target": "Dell'acqua. La fermata dell'autobus",
+      "items": [
+        "i009",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buonasera",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good night\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buonanotte",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"how are you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Come stai?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sto bene",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Così così",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Grazie mille",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "A presto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a maritozzo (Roman sweet bun)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un maritozzo",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un cornetto",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il pane",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Prendo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one / a (feminine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"what is your name? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Come si chiama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mi chiamo...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Piacere",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I / me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "io",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 8. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

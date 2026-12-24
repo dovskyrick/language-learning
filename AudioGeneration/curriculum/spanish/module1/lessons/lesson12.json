@@ -1,0 +1,1761 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Una hora. Las dos",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"what time is it?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. ¿Qué hora es?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Bajo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + what time is it? + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. ¿Qué hora es? Gracias",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + what time is it?.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera... ¿Qué hora es?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"noon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "ía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "odía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "diodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"noon\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "la próxima parada",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"noon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "¿Está lejos?",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + noon + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. Mediodía. Sí",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "What was \"the line (metro)\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "la línea",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"later\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Now build a new sentence: no + noon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "No. Mediodía",
+      "items": [
+        "i007",
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"the metro ticket\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b023",
+      "target": "el billete de metro",
+      "items": [
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + later + a glass of water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. Más tarde. Un vaso de agua",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"tonight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you still remember how to say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "el centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"later\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Put it together: how much is it? + later.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b030",
+      "target": "¿Cuánto cuesta? Más tarde",
+      "items": [
+        "i010",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "A quick review. Say \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "¿Qué parada?",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + tonight + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. Esta noche. Y",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"this morning\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"I get on\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Subo",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"this morning\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: a tea + tonight.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b038",
+      "target": "Un té. Esta noche",
+      "items": [
+        "i013",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons: how do you say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "bueno",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + this morning + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b040",
+      "target": "Para usted. Esta mañana. Un poco",
+      "items": [
+        "i014",
+        "i093",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"what time is it?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Here is how to say \"in the evening\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "ahora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you remember how to say \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Put it together: one more + this morning.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b047",
+      "target": "Otro más. Esta mañana",
+      "items": [
+        "i016",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick review. Say \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "hoy",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Now a new sentence: what is your name? (polite) + in the evening + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b049",
+      "target": "Me llamo... ¿Cómo se llama? Por la noche",
+      "items": [
+        "i017",
+        "i094",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"noon\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"one o'clock / an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"tomorrow\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "mañana",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + in the evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Mucho gusto. Por la noche",
+      "items": [
+        "i019",
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + one o'clock / an hour + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b057",
+      "target": "Yo. Una hora. Usted",
+      "items": [
+        "i020",
+        "i095",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"two o'clock\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "las dos",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "las dos",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"one o'clock / an hour\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "las dos",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Entonces",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "las dos",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Así así",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + one o'clock / an hour.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amigo. Una hora",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "A quick review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "¿Y tú?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: here is / here you are + two o'clock + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b068",
+      "target": "Aquí está. Las dos. Señora",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "las dos",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + what time is it?.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b070",
+      "target": "¿De dónde eres? ¿Qué hora es?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "What was \"thank you very much\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Muchas gracias",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + noon + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "Soy de... Soy... Mediodía",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Spanish (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Español. Más tarde",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"this morning\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: English (male) + tonight + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Vivo en... Inglés. Esta noche",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Hasta pronto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Madrid + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Madrid. Esta mañana",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + in the evening + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. Por la noche. Dos",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tres. Una hora",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "un té",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: four + two o'clock + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b081",
+      "target": "Cuatro. Las dos. Cinco",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: one euro + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b083",
+      "target": "Un euro. ¿Qué hora es?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick review. Say \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "para usted",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + noon + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un periódico. Mediodía. Un sello",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + later.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Eso es todo. Más tarde",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a churro + tonight + bread.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un churro. Esta noche. El pan",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"a little\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "un poco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: I want... + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Quiero... Esta mañana",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: one / a (feminine) + in the evening + a palmier pastry.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b091",
+      "target": "Una. Por la noche. Una palmera",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: it is homemade + one o'clock / an hour.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Es casero. Una hora",
+      "items": [
+        "i046",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + two o'clock + a cake.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Está muy bueno. Las dos. Un pastel",
+      "items": [
+        "i047",
+        "i096",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"what time is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Qué hora es?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"noon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mediodía",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "más tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one o'clock / an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "las dos",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bajo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the next stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la próxima parada",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Está lejos?",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the line (metro)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la línea",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the metro ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el billete de metro",
+      "items": [
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Qué parada?",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I get on\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Subo",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bueno",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ahora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hoy",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mañana",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Entonces",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Así así",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Y tú?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Muchas gracias",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 12. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

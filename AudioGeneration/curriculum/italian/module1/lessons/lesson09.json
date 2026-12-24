@@ -1,0 +1,1757 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "A sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "A destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Vicino. Lontano",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "All'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"to the left\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. A sinistra",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + to the left + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. A sinistra. Grazie",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei... A sinistra",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"to the right\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"to the right\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"to the right\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + to the right + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b015",
+      "target": "Prego. A destra. Sì",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick review. Say \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. A sinistra",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"near\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "no",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "cino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"straight ahead\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + near + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Arrivederci. Vicino. Dell'acqua",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + to the left.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b024",
+      "target": "Quanto costa? A sinistra",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "no",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "tano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"near\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "From earlier lessons: how do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you still remember how to say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. Lontano. E",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + to the left.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Un tè. A sinistra",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"the metro\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick review. Say \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"the metro\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: for you (polite) + the metro + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b038",
+      "target": "Per lei. La metropolitana. Un po'",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Tell me: \"to the left\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What was \"the bus stop\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"the street\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "From earlier lessons: how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Sto bene",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Put it together: one more + the metro.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b046",
+      "target": "Ancora uno. La metropolitana",
+      "items": [
+        "i016",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Now a new sentence: what is your name? (polite) + the street + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b047",
+      "target": "Mi chiamo... Come si chiama? La strada",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"to the right\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"at the corner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you still remember how to say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Così così",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + the street.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Piacere. La strada",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "A quick review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: I / me + at the corner + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Io. All'angolo. Lei",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "This is how you say \"turn right (polite command)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"at the corner\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"turn right (polite command)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"thank you very much\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Grazie mille",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "How do you say \"turn right (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Put it together: a friend (male) + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Un amico. All'angolo",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Ecco. Giri a destra. Signora",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "From earlier lessons: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "A presto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? (informal) + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Di dove sei? A sinistra",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Do you remember how to say \"turn right (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: I am from... + to the right + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Sono di... Sono... A destra",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: Italian (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Italiano. Vicino",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Do you still remember how to say \"Italian (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "italiano",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Now a new sentence: English + far + I live in....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "Abito a... Inglese. Lontano",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"the metro\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: Rome + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Roma. La metropolitana",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + the street + two.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b075",
+      "target": "Londra. La strada. Due",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "A quick review. Say \"English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "inglese",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Tre. All'angolo",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: four + turn right (polite command) + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Quattro. Giri a destra. Cinque",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: one euro + to the left.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b079",
+      "target": "Un euro. A sinistra",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Tell me: \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "What was \"I live in...\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Abito a...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: a newspaper + to the right + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b082",
+      "target": "Un giornale. A destra. Un francobollo",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: that's all + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "È tutto. Vicino",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + far + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un maritozzo. Lontano. Un cornetto",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons: how do you say \"Rome\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Roma",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: bread + the metro.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b086",
+      "target": "Il pane. La metropolitana",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: I'll take... + the street + one / a (feminine).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b087",
+      "target": "Prendo la strada. Una",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: a pastry + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Una pasta. All'angolo",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: it is very good + turn right (polite command) + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b090",
+      "target": "È buonissimo. Giri a destra. Molto buono",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: good evening + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Buonasera. A sinistra",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "a sinistra",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"at the corner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "all'angolo",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"turn right (polite command)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Giri a destra",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la piazza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "qui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "lì",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "sempre dritto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sto bene",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Così così",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Grazie mille",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "A presto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"Italian (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "italiano",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"English\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "inglese",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Abito a...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"Rome\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Roma",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 9. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

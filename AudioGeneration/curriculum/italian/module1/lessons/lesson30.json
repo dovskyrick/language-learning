@@ -1,0 +1,1766 @@
+{
+  "lesson": 30,
+  "title": "Grand review",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Grand review: a whole day in Rome from breakfast to goodnight. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"have a good trip\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + have a good trip.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Buon viaggio",
+      "items": [
+        "i001",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"have a good trip\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"have a good trip\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I'll call you back (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "La richiamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + have a good trip + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Buon viaggio. Grazie",
+      "items": [
+        "i002",
+        "i233",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "tra un'ora",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"good luck\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like... + have a good trip.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Vorrei... Buon viaggio",
+      "items": [
+        "i004",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Do you remember how to say \"have a good trip\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Say \"good luck\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"good luck\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"see you later\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "A più tardi",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + good luck + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Buona fortuna. Sì",
+      "items": [
+        "i005",
+        "i234",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"cheers! / bless you!\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"hello (on the phone)\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Pronto",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"cheers! / bless you!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"cheers! / bless you!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "From earlier lessons: how do you say \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Chi parla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: no + good luck.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "No. Buona fortuna",
+      "items": [
+        "i007",
+        "i234"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + cheers! / bless you! + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. Salute! Dell'acqua",
+      "items": [
+        "i008",
+        "i235",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"enjoy your meal\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"cheers! / bless you!\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"enjoy your meal\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "un messaggio",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"enjoy your meal\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"call me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Mi chiami",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: how much is it? + cheers! / bless you!.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Quanto costa? Salute!",
+      "items": [
+        "i010",
+        "i235"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + enjoy your meal + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. Buon appetito. E",
+      "items": [
+        "i011",
+        "i236",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"have a good day\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"enjoy your meal\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"have a good day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"my number\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "il mio numero",
+      "items": [
+        "i226"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"have a good day\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"I have to go\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Devo andare",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: a tea + enjoy your meal.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b039",
+      "target": "Un tè. Buon appetito",
+      "items": [
+        "i013",
+        "i236"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + have a good day + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b040",
+      "target": "Per lei. Buona giornata. Un po'",
+      "items": [
+        "i014",
+        "i237",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"welcome (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "to",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "nuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "venuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"have a good trip\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"have a good day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"welcome (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"welcome (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the museum\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "il museo",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick review. Say \"the park\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "il parco",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: one more + have a good day.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b048",
+      "target": "Ancora uno. Buona giornata",
+      "items": [
+        "i016",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"good luck\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Listen, then repeat: \"until next time\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"welcome (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"until next time\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"an exhibition\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "una mostra",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What's the word for \"until next time\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "From earlier lessons: how do you say \"soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "presto",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now a new sentence: what is your name? (polite) + have a good day + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Mi chiamo... Come si chiama? Buona giornata",
+      "items": [
+        "i017",
+        "i237",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"cheers! / bless you!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "This is how you say \"thank you very much indeed\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"until next time\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"thank you very much indeed\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Do you still remember how to say \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "How do you say \"thank you very much indeed\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "A quick review. Say \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + have a good day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Piacere. Buona giornata",
+      "items": [
+        "i019",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"enjoy your meal\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What was \"I'll take it\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Try to say: I / me + welcome (masculine) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Io. Benvenuto. Lei",
+      "items": [
+        "i020",
+        "i238",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Do you remember how to say \"thank you very much indeed\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend (male) + until next time.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b069",
+      "target": "Un amico. Alla prossima",
+      "items": [
+        "i022",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "From earlier lessons: how do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: here is + thank you very much indeed + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Ecco. Grazie di cuore. Signora",
+      "items": [
+        "i023",
+        "i240",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: where are you from? (informal) + have a good trip.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Di dove sei? Buon viaggio",
+      "items": [
+        "i025",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"have a good day\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "un bicchiere",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: I am from... + good luck + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Sono di... Sono... Buona fortuna",
+      "items": [
+        "i026",
+        "i234",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Italian (male) + cheers! / bless you!.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Italiano. Salute!",
+      "items": [
+        "i028",
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: English + enjoy your meal + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Abito a... Inglese. Buon appetito",
+      "items": [
+        "i029",
+        "i236",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick review. Say \"shall we go?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: Rome + have a good day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Roma. Buona giornata",
+      "items": [
+        "i031",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: London + welcome (masculine) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londra. Benvenuto. Due",
+      "items": [
+        "i032",
+        "i238",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: three + until next time.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tre. Alla prossima",
+      "items": [
+        "i034",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"welcome (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"have a good evening\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + thank you very much indeed + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Quattro. Grazie di cuore. Cinque",
+      "items": [
+        "i035",
+        "i240",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one euro + have a good trip.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b085",
+      "target": "Un euro. Buon viaggio",
+      "items": [
+        "i037",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "From earlier lessons: how do you say \"four\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "quattro",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: a newspaper + good luck + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un giornale. Buona fortuna. Un francobollo",
+      "items": [
+        "i038",
+        "i234",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: that's all + cheers! / bless you!.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "È tutto. Salute!",
+      "items": [
+        "i040",
+        "i235"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "cinque",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"until next time\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + enjoy your meal + a croissant.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b091",
+      "target": "Un maritozzo. Buon appetito. Un cornetto",
+      "items": [
+        "i041",
+        "i236",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: bread + have a good day.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Il pane. Buona giornata",
+      "items": [
+        "i043",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: I'll take... + welcome (masculine) + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Prendo... Benvenuto. Una",
+      "items": [
+        "i044",
+        "i238",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: a pastry + until next time.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b094",
+      "target": "Una pasta. Alla prossima",
+      "items": [
+        "i046",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good trip\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Buon viaggio",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"good luck\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Buona fortuna",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"cheers! / bless you!\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Salute!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"enjoy your meal\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Buon appetito",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good day\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Buona giornata",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"welcome (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Benvenuto",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"until next time\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Alla prossima",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"thank you very much indeed\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Grazie di cuore",
+      "items": [
+        "i240"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll call you back (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "La richiamo",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tra un'ora",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"see you later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "A più tardi",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"hello (on the phone)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Pronto",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"who is speaking?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Chi parla?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a message\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un messaggio",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"call me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mi chiami",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il mio numero",
+      "items": [
+        "i226"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I have to go\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Devo andare",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the museum\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il museo",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the park\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il parco",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"an exhibition\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una mostra",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "presto",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"red (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 30. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

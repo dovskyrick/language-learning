@@ -1,0 +1,1816 @@
+{
+  "lesson": 14,
+  "title": "At the market",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At the market: fruit, a kilo of, this one, that one, how much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Un chilo di mele",
+      "items": [
+        "i108",
+        "i106"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Un chilo di fragole",
+      "items": [
+        "i108",
+        "i107"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Questo. Quello",
+      "items": [
+        "i109",
+        "i110"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "È caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"the market\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Il mercato",
+      "items": [
+        "i001",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the market + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Il mercato. Grazie",
+      "items": [
+        "i002",
+        "i105",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei il mercato",
+      "items": [
+        "i004",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"apples\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"apples\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"apples\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"ten\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + apples + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Mele. Sì",
+      "items": [
+        "i005",
+        "i106",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. Il mercato",
+      "items": [
+        "i007",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"strawberries\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "le",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "gole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"zero\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"my phone number\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + strawberries + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. Fragole. Dell'acqua",
+      "items": [
+        "i008",
+        "i107",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + the market.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b025",
+      "target": "Quanto costa? Il mercato",
+      "items": [
+        "i010",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"a kilo of...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"strawberries\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"what is your number? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b029",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "A quick review. Say \"six\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + a kilo of... + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b032",
+      "target": "Un chilo di... Uno. E",
+      "items": [
+        "i011",
+        "i108",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + the market.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b033",
+      "target": "Un tè. Il mercato",
+      "items": [
+        "i013",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"this one (masculine)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"seven\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"this one (masculine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons: how do you say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + this one (masculine) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "target": "Per lei. Questo. Un po'",
+      "items": [
+        "i014",
+        "i109",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"the market\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Here is how to say \"that one (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you remember how to say \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Put it together: one more + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Ancora uno. Questo",
+      "items": [
+        "i016",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick review. Say \"this morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"apples\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Listen, then repeat: \"it's expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"that one (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"in the evening\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What's the word for \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: what is your name? (polite) + this one (masculine) + my name is....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b055",
+      "target": "Mi chiamo... Come si chiama? Questo",
+      "items": [
+        "i017",
+        "i109",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + that one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Piacere. Quello",
+      "items": [
+        "i019",
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "This is how you say \"cheap / inexpensive (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "co",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "mico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "nomico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "conomico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"it's expensive\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"cheap / inexpensive (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "How do you say \"cheap / inexpensive (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Do you still remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I / me + that one (masculine) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Io. Quello. Lei",
+      "items": [
+        "i020",
+        "i110",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + it's expensive.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amico. È caro",
+      "items": [
+        "i022",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Do you remember how to say \"cheap / inexpensive (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: here is + cheap / inexpensive (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Ecco. Economico. Signora",
+      "items": [
+        "i023",
+        "i112",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "What was \"the metro\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: where are you from? (informal) + the market.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Di dove sei? Il mercato",
+      "items": [
+        "i025",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + apples + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "Sono di... Sono... Mele",
+      "items": [
+        "i026",
+        "i106",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Italian (male) + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Italiano. Fragole",
+      "items": [
+        "i028",
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"this one (masculine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "From earlier lessons: how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now a new sentence: English + a kilo of... + I live in....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b076",
+      "target": "Un chilo di... Abito a... Inglese",
+      "items": [
+        "i029",
+        "i108",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Rome + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Roma. Questo",
+      "items": [
+        "i031",
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + that one (masculine) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Quello. Due",
+      "items": [
+        "i032",
+        "i110",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Do you still remember how to say \"I am...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Sono...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: three + it's expensive.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Tre. È caro",
+      "items": [
+        "i034",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"that one (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: four + cheap / inexpensive (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Quattro. Economico. Cinque",
+      "items": [
+        "i035",
+        "i112",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "A quick review. Say \"Italian (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "italiano",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + the market.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b084",
+      "target": "Un euro. Il mercato",
+      "items": [
+        "i037",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + apples + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un giornale. Mele. Un francobollo",
+      "items": [
+        "i038",
+        "i106",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "È tutto. Fragole",
+      "items": [
+        "i040",
+        "i107"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What was \"English\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "inglese",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + a kilo of... + a croissant.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b089",
+      "target": "Un chilo di... Un maritozzo. Un cornetto",
+      "items": [
+        "i041",
+        "i108",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: bread + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Il pane. Questo",
+      "items": [
+        "i043",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + that one (masculine) + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Prendo... Quello. Una",
+      "items": [
+        "i044",
+        "i110",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + it's expensive.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Una pasta. È caro",
+      "items": [
+        "i046",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "il mercato",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"this one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "quello",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"it's expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "è caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"cheap / inexpensive (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "economico",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"eight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"nine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"ten\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"my phone number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"what is your number? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"this evening / tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"one o'clock / an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "la metropolitana",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "la strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I am...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Sono...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"Italian (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "italiano",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"English\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "inglese",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Well done. You have finished lesson 14. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

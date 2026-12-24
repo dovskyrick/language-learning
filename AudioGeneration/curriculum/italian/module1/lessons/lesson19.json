@@ -1,0 +1,1757 @@
+{
+  "lesson": 19,
+  "title": "Family and friends",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Family and friends: my wife, my husband, children, a friend. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Mia moglie. Mio marito",
+      "items": [
+        "i145",
+        "i146"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "I miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Mio fratello. Mia sorella",
+      "items": [
+        "i148",
+        "i149"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "I miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"my wife\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Mia moglie",
+      "items": [
+        "i001",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I don't understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Non capisco",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + my wife + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Mia moglie. Grazie",
+      "items": [
+        "i002",
+        "i145",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei... Mia moglie",
+      "items": [
+        "i004",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my husband\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"my husband\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"more slowly, please\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b013",
+      "target": "Più lentamente, per favore",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"my husband\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"can you repeat? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Può ripetere?",
+      "items": [
+        "i140"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + my husband + yes.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Mio marito. Sì",
+      "items": [
+        "i005",
+        "i146",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. Mia moglie",
+      "items": [
+        "i007",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"my children\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"how do you say...?\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Come si dice...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"in Italian\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "in italiano",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + my children + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. I miei figli. Dell'acqua",
+      "items": [
+        "i008",
+        "i147",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + my wife.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b025",
+      "target": "Quanto costa? Mia moglie",
+      "items": [
+        "i010",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"my brother\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"my children\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"my brother\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Capisco",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + my brother + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. Mio fratello. E",
+      "items": [
+        "i011",
+        "i148",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"a word\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "una parola",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + my wife.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b033",
+      "target": "Un tè. Mia moglie",
+      "items": [
+        "i013",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"my sister\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"do you speak Italian? (polite)\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Parla italiano?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"my sister\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + my sister + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b039",
+      "target": "Per lei. Mia sorella. Un po'",
+      "items": [
+        "i014",
+        "i149",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "la birra",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + my wife.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b041",
+      "target": "Ancora uno. Mia moglie",
+      "items": [
+        "i016",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"my parents\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "l'insalata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + my parents + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Mi chiamo... Come si chiama? I miei genitori",
+      "items": [
+        "i017",
+        "i150",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"the dessert\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "il dolce",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"my husband\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"a child\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"my parents\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the chicken\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "il pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + my parents.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b056",
+      "target": "Piacere. I miei genitori",
+      "items": [
+        "i019",
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + a child + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b057",
+      "target": "Io. Un bambino. Lei",
+      "items": [
+        "i020",
+        "i151",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"the family\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"a child\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"the family\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"a carafe of water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "una caraffa d'acqua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + a child.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amico. Un bambino",
+      "items": [
+        "i022",
+        "i151"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + the family + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b066",
+      "target": "Ecco. La famiglia. Signora",
+      "items": [
+        "i023",
+        "i152",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + my wife.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Di dove sei? Mia moglie",
+      "items": [
+        "i025",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + my husband + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Sono di... Sono... Mio marito",
+      "items": [
+        "i026",
+        "i146",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"a kilo of...\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Italian (male) + my children.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b073",
+      "target": "Italiano. I miei figli",
+      "items": [
+        "i028",
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: English + my brother + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Abito a... Inglese. Mio fratello",
+      "items": [
+        "i029",
+        "i148",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"my sister\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Rome + my sister.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Roma. Mia sorella",
+      "items": [
+        "i031",
+        "i149"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + my parents + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. I miei genitori. Due",
+      "items": [
+        "i032",
+        "i150",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + a child.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Un bambino",
+      "items": [
+        "i034",
+        "i151"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the family + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b080",
+      "target": "Quattro. La famiglia. Cinque",
+      "items": [
+        "i035",
+        "i152",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "a destra",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + my wife.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. Mia moglie",
+      "items": [
+        "i037",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"my parents\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + my husband + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b084",
+      "target": "Un giornale. Mio marito. Un francobollo",
+      "items": [
+        "i038",
+        "i146",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "vicino",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + my children.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "È tutto. I miei figli",
+      "items": [
+        "i040",
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + my brother + a croissant.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un maritozzo. Mio fratello. Un cornetto",
+      "items": [
+        "i041",
+        "i148",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + my sister.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b088",
+      "target": "Il pane. Mia sorella",
+      "items": [
+        "i043",
+        "i149"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"far\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "lontano",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + my parents + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Prendo... I miei genitori. Una",
+      "items": [
+        "i044",
+        "i150",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + a child.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Una pasta. Un bambino",
+      "items": [
+        "i046",
+        "i151"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + the family + very good.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "È buonissimo. La famiglia. Molto buono",
+      "items": [
+        "i047",
+        "i152",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buonasera. Mia moglie",
+      "items": [
+        "i049",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mia moglie",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my husband\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mio marito",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "i miei figli",
+      "items": [
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mio fratello",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my sister\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mia sorella",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my parents\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "i miei genitori",
+      "items": [
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a child\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un bambino",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the family\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la famiglia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Non capisco",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"more slowly, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Più lentamente, per favore",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"can you repeat? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Può ripetere?",
+      "items": [
+        "i140"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"how do you say...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Come si dice...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in Italian\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "in italiano",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Capisco",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una parola",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you speak Italian? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Parla italiano?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the beer\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la birra",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the salad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "l'insalata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the dessert\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il dolce",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chicken\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a carafe of water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una caraffa d'acqua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mele",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fragole",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un chilo di...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "questo",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 19. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

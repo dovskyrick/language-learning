@@ -1,0 +1,1771 @@
+{
+  "lesson": 21,
+  "title": "At the hotel",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At the hotel: a room, the key, for three nights, breakfast. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "La recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "El baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "El desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"a room\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + a room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. Una habitación",
+      "items": [
+        "i001",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + a room + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. Una habitación. Gracias",
+      "items": [
+        "i002",
+        "i161",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera una habitación",
+      "items": [
+        "i004",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the key\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"the key\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"the key\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"of course\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + the key + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. La llave. Sí",
+      "items": [
+        "i005",
+        "i162",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. Una habitación",
+      "items": [
+        "i007",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"for three nights\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"for three nights\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a glass\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"for three nights\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + for three nights + a glass of water.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. Por tres noches. Un vaso de agua",
+      "items": [
+        "i008",
+        "i163",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + a room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b025",
+      "target": "¿Cuánto cuesta? Una habitación",
+      "items": [
+        "i010",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"breakfast\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"for three nights\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"breakfast\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"have a good evening / night\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b029",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"breakfast\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + breakfast + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. El desayuno. Y",
+      "items": [
+        "i011",
+        "i164",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + a room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b033",
+      "target": "Un té. Una habitación",
+      "items": [
+        "i013",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"the reception\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"breakfast\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"the reception\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"already\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"the reception\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the reception + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b039",
+      "target": "Para usted. La recepción. Un poco",
+      "items": [
+        "i014",
+        "i165",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "la familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + a room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b041",
+      "target": "Otro más. Una habitación",
+      "items": [
+        "i016",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"a room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"a lift\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"the reception\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "mi mujer",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + a lift + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Me llamo... ¿Cómo se llama? Un ascensor",
+      "items": [
+        "i017",
+        "i166",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"my husband\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "mi marido",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"the key\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"the bathroom\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"a lift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"my children\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "mis hijos",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + a lift.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b056",
+      "target": "Mucho gusto. Un ascensor",
+      "items": [
+        "i019",
+        "i166"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + the bathroom + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b057",
+      "target": "Yo. El baño. Usted",
+      "items": [
+        "i020",
+        "i167",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"for three nights\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"available / free\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the bathroom\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"available / free\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "mi hermano",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"available / free\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + the bathroom.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amigo. El baño",
+      "items": [
+        "i022",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is / here you are + available / free + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b066",
+      "target": "Aquí está. Libre. Señora",
+      "items": [
+        "i023",
+        "i168",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"breakfast\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"a table for two\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b068",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"available / free\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + a room.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "¿De dónde eres? Una habitación",
+      "items": [
+        "i025",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + the key + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Soy de... Soy... La llave",
+      "items": [
+        "i026",
+        "i162",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"the menu\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Spanish (male) + for three nights.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b073",
+      "target": "Español. Por tres noches",
+      "items": [
+        "i028",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: English (male) + breakfast + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Vivo en... Inglés. El desayuno",
+      "items": [
+        "i029",
+        "i164",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"the reception\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Madrid + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Madrid. La recepción",
+      "items": [
+        "i031",
+        "i165"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + a lift + two.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. Un ascensor. Dos",
+      "items": [
+        "i032",
+        "i166",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tres. El baño",
+      "items": [
+        "i034",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + available / free + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Cuatro. Libre. Cinco",
+      "items": [
+        "i035",
+        "i168",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"the line (metro)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "la línea",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + a room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. Una habitación",
+      "items": [
+        "i037",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"a lift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + the key + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b084",
+      "target": "Un periódico. La llave. Un sello",
+      "items": [
+        "i038",
+        "i162",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"the metro ticket\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b085",
+      "target": "el billete de metro",
+      "items": [
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + for three nights.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b086",
+      "target": "Eso es todo. Por tres noches",
+      "items": [
+        "i040",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a churro + breakfast + bread.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un churro. El desayuno. El pan",
+      "items": [
+        "i041",
+        "i164",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: I want... + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Quiero la recepción",
+      "items": [
+        "i043",
+        "i165"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"the town centre\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "el centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: one / a (feminine) + a lift + a palmier pastry.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Una. Un ascensor. Una palmera",
+      "items": [
+        "i044",
+        "i166",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: it is homemade + the bathroom.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Es casero. El baño",
+      "items": [
+        "i046",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + available / free + a cake.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "Está muy bueno. Libre. Un pastel",
+      "items": [
+        "i047",
+        "i168",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good afternoon / good evening + a room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b094",
+      "target": "Buenas tardes. Una habitación",
+      "items": [
+        "i049",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una habitación",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the key\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la llave",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"for three nights\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "por tres noches",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"breakfast\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el desayuno",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the reception\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la recepción",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un ascensor",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bathroom\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el baño",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"available / free\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "libre",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"late\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tarde",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"together\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "juntos",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"of course\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "claro",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a glass\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un vaso",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "¿Nos vamos?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good evening / night\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Que tengas buena noche",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "son las dos",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ya",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the family\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi mujer",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my husband\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi marido",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mis hijos",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mi hermano",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a table for two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the menu\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 21. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

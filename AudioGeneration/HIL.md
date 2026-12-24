@@ -5,14 +5,14 @@ Human-in-the-loop checklist for rendering a whole module and uploading it to the
 ## 1. Setup (once per PC)
 - [ ] `cd ~/Dev/language-learning/AudioGeneration && npm install`
 - [ ] `.env` has `OPENAI_API_KEY`; `firebase-service-account.json` is in this folder (see `docs/SETUP.md`).
-- [ ] `sudo apt install ffmpeg espeak-ng mbrola mbrola-gr2 mbrola-fr4` (Greek uses `gr2`, French uses `fr4`).
+- [ ] `sudo apt install ffmpeg espeak-ng mbrola mbrola-gr2 mbrola-fr4 mbrola-it3 mbrola-es1` (Greek uses `gr2`, French `fr4`, Italian `it3`, Spanish `es1`).
 
 ## 2. Budget
 - [ ] Optional: edit `budgetLimit` in `cost-tracker.json`. Rendering stops before going over it.
 
 ## 3. Render and upload
 - [ ] `npm run generate`
-- [ ] Pick the language (`french`, `greek`), then the module (`module1`…), lessons `all`, and answer `y` to upload.
+- [ ] Pick the language (`french`, `greek`, `italian`, `spanish`), then the module (`module1`…), lessons `all`, and answer `y` to upload.
 - [ ] Takes 15–30 minutes; each lesson uploads as soon as it is done.
 - [ ] If it stops (budget or network), rerun `npm run generate` with the same choices. Cached clips cost nothing.
 

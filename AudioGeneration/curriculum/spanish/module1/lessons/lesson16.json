@@ -1,0 +1,1679 @@
+{
+  "lesson": 16,
+  "title": "At a tapas bar",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At a tapas bar: a table for two, the menu, the bill please. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Voy a pedir el menú",
+      "items": [
+        "i126",
+        "i122"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "¿Tienen una reserva?",
+      "items": [
+        "i127",
+        "i128"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "La cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"a table for two\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + a table for two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. Una mesa para dos",
+      "items": [
+        "i001",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"a table for two\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b005",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"a table for two\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b006",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + a table for two + thank you.",
+      "pause": 8.0
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. Una mesa para dos. Gracias",
+      "items": [
+        "i002",
+        "i121",
+        "i003"
+      ],
+      "pause": 6.0
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + a table for two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera una mesa para dos",
+      "items": [
+        "i004",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the menu\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"a table for two\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b011",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"the menu\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"I don't like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"the menu\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"very / a lot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + the menu + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. El menú. Sí",
+      "items": [
+        "i005",
+        "i122",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + a table for two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b017",
+      "target": "No. Una mesa para dos",
+      "items": [
+        "i007",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"the bill\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the cheese\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + the bill + a glass of water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. La cuenta. Un vaso de agua",
+      "items": [
+        "i008",
+        "i123",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + a table for two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b025",
+      "target": "¿Cuánto cuesta? Una mesa para dos",
+      "items": [
+        "i010",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the bill, please\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"the bill\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"the bill, please\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b028",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"the bill, please\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b030",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + the bill, please + and.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. La cuenta, por favor. Y",
+      "items": [
+        "i011",
+        "i124",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"the meat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + a table for two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b033",
+      "target": "Un té. Una mesa para dos",
+      "items": [
+        "i013",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"a waiter\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"the bill, please\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b035",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"the fish\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"a waiter\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + a waiter + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b039",
+      "target": "Para usted. Un camarero. Un poco",
+      "items": [
+        "i014",
+        "i125",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "el mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + a table for two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b041",
+      "target": "Otro más. Una mesa para dos",
+      "items": [
+        "i016",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"a table for two\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b042",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"I am going to order...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"I am going to order...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "manzanas",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"I am going to order...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + I am going to order... + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Voy a pedir... Me llamo... ¿Cómo se llama?",
+      "items": [
+        "i017",
+        "i126",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "fresas",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"the menu\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"do you have...? (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"I am going to order...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a kilo of...\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "un kilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + I am going to order....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Voy a pedir... Mucho gusto",
+      "items": [
+        "i019",
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + do you have...? (polite) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "¿Tienen...? Yo. Usted",
+      "items": [
+        "i020",
+        "i127",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"a reservation\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"do you have...? (polite)\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"the metro ticket\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b064",
+      "target": "el billete de metro",
+      "items": [
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + do you have...? (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "¿Tienen un amigo?",
+      "items": [
+        "i022",
+        "i127"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is / here you are + a reservation + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Aquí está. Una reserva. Señora",
+      "items": [
+        "i023",
+        "i128",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"the bill, please\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b067",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "el centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + a table for two.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "¿De dónde eres? Una mesa para dos",
+      "items": [
+        "i025",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + the menu + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Soy de... Soy... El menú",
+      "items": [
+        "i026",
+        "i122",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"which stop?\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "¿Qué parada?",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Spanish (male) + the bill.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Español. La cuenta",
+      "items": [
+        "i028",
+        "i123"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: English (male) + the bill, please + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Vivo en... Inglés. La cuenta, por favor",
+      "items": [
+        "i029",
+        "i124",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"a waiter\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Madrid + a waiter.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Madrid. Un camarero",
+      "items": [
+        "i031",
+        "i125"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Subo",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + I am going to order... + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Voy a pedir... Londres. Dos",
+      "items": [
+        "i032",
+        "i126",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + do you have...? (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "¿Tienen...? Tres",
+      "items": [
+        "i034",
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + a reservation + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b080",
+      "target": "Cuatro. Una reserva. Cinco",
+      "items": [
+        "i035",
+        "i128",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"a churro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "un churro",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + a table for two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. Una mesa para dos",
+      "items": [
+        "i037",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"I am going to order...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + the menu + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b084",
+      "target": "Un periódico. El menú. Un sello",
+      "items": [
+        "i038",
+        "i122",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "el pan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + the bill.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Eso es todo. La cuenta",
+      "items": [
+        "i040",
+        "i123"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: I want... + the bill, please + one / a (feminine).",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Quiero la cuenta, por favor. Una",
+      "items": [
+        "i043",
+        "i124",
+        "i044"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a palmier pastry + a waiter.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b088",
+      "target": "Una palmera. Un camarero",
+      "items": [
+        "i045",
+        "i125"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"I want...\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Quiero...",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: it is homemade + I am going to order... + it is very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b091",
+      "target": "Voy a pedir... Es casero. Está muy bueno",
+      "items": [
+        "i046",
+        "i126",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a cake + do you have...? (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "¿Tienen un pastel?",
+      "items": [
+        "i048",
+        "i127"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: good afternoon / good evening + a reservation + good evening / good night.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "Buenas tardes. Una reserva. Buenas noches",
+      "items": [
+        "i049",
+        "i128",
+        "i050"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: how are you? (informal) + a table for two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b094",
+      "target": "¿Cómo estás? Una mesa para dos",
+      "items": [
+        "i051",
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a table for two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the menu\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bill, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a waiter\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I am going to order...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you have...? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Me gusta...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "No me gusta...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"very / a lot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mucho",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "el mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "manzanas",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fresas",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 16. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

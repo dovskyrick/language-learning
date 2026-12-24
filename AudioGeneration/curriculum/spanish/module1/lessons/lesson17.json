@@ -1,0 +1,1737 @@
+{
+  "lesson": 17,
+  "title": "Food and drink",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Food and drink: fish, salad, wine, beer, something sweet. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "El vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "El postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "El pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "El plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"the wine\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the wine.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. El vino",
+      "items": [
+        "i001",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"the wine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"the wine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"the bill, please\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b007",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the wine + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. El vino. Gracias",
+      "items": [
+        "i002",
+        "i129",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera el vino",
+      "items": [
+        "i004",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the beer\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"the wine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"the beer\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"the beer\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"I am going to order...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome + the beer + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. La cerveza. Sí",
+      "items": [
+        "i005",
+        "i130",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. El vino",
+      "items": [
+        "i007",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"the salad\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"the salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"do you have...? (polite)\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"the salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + the salad + a glass of water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b024",
+      "target": "Adiós. La ensalada. Un vaso de agua",
+      "items": [
+        "i008",
+        "i131",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + the wine.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b025",
+      "target": "¿Cuánto cuesta? El vino",
+      "items": [
+        "i010",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the dessert\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"the salad\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"the dessert\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"a table for two\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b029",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"the dessert\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + the dessert + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. El postre. Y",
+      "items": [
+        "i011",
+        "i132",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"the menu\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + the wine.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b033",
+      "target": "Un té. El vino",
+      "items": [
+        "i013",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"the chicken\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"the dessert\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"the chicken\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"the bill\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"the chicken\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the chicken + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b039",
+      "target": "Para usted. El pollo. Un poco",
+      "items": [
+        "i014",
+        "i133",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + the wine.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b041",
+      "target": "Otro más. El vino",
+      "items": [
+        "i016",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"the wine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"a jug of water\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"the chicken\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"a jug of water\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b045",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"a jug of water\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b047",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + a jug of water + my name is....",
+      "pause": 8.0
+    },
+    {
+      "beat": "b048",
+      "target": "Me llamo... ¿Cómo se llama? Una jarra de agua",
+      "items": [
+        "i017",
+        "i134",
+        "i018"
+      ],
+      "pause": 6.0
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"the beer\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"the dish of the day\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"a jug of water\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b052",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the dish of the day\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b053",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the meat\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"the dish of the day\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b055",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + a jug of water.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b056",
+      "target": "Mucho gusto. Una jarra de agua",
+      "items": [
+        "i019",
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + the dish of the day + you (polite).",
+      "pause": 6.0
+    },
+    {
+      "beat": "b057",
+      "target": "Yo. El plato del día. Usted",
+      "items": [
+        "i020",
+        "i135",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"the salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"delicious (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "so",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "oso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "cioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "licioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the dish of the day\" in Spanish.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b060",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"delicious (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"delicious (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "esta noche",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + the dish of the day.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amigo. El plato del día",
+      "items": [
+        "i022",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"the dessert\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "A quick review. Say \"this morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "esta mañana",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: here is / here you are + delicious (masculine) + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b068",
+      "target": "Aquí está. Delicioso. Señora",
+      "items": [
+        "i023",
+        "i136",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"delicious (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + the wine.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "¿De dónde eres? El vino",
+      "items": [
+        "i025",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "What was \"in the evening\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "por la noche",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + the beer + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Soy de... Soy... La cerveza",
+      "items": [
+        "i026",
+        "i130",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Spanish (male) + the salad.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Español. La ensalada",
+      "items": [
+        "i028",
+        "i131"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"the chicken\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: English (male) + the dessert + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Vivo en... Inglés. El postre",
+      "items": [
+        "i029",
+        "i132",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons: how do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "una hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Madrid + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Madrid. El pollo",
+      "items": [
+        "i031",
+        "i133"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + a jug of water + two.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. Una jarra de agua. Dos",
+      "items": [
+        "i032",
+        "i134",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the dish of the day.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Tres. El plato del día",
+      "items": [
+        "i034",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Estoy bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: four + delicious (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Cuatro. Delicioso. Cinco",
+      "items": [
+        "i035",
+        "i136",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"a jug of water\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: one euro + the wine.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b083",
+      "target": "Un euro. El vino",
+      "items": [
+        "i037",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick review. Say \"so-so\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Así así",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + the beer + a stamp.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b085",
+      "target": "Un periódico. La cerveza. Un sello",
+      "items": [
+        "i038",
+        "i130",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + the salad.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Eso es todo. La ensalada",
+      "items": [
+        "i040",
+        "i131"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a churro + the dessert + bread.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un churro. El postre. El pan",
+      "items": [
+        "i041",
+        "i132",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"and you? (informal)\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "¿Y tú?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "How do you say \"the dish of the day\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b089",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: I want... + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Quiero el pollo",
+      "items": [
+        "i043",
+        "i133"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: one / a (feminine) + a jug of water + a palmier pastry.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b091",
+      "target": "Una. Una jarra de agua. Una palmera",
+      "items": [
+        "i044",
+        "i134",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: it is homemade + the dish of the day.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b092",
+      "target": "Es casero. El plato del día",
+      "items": [
+        "i046",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + delicious (masculine) + a cake.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "Está muy bueno. Delicioso. Un pastel",
+      "items": [
+        "i047",
+        "i136",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the wine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el vino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the beer\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la cerveza",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the salad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la ensalada",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the dessert\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el postre",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the chicken\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el pollo",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a jug of water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una jarra de agua",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the dish of the day\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el plato del día",
+      "items": [
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"delicious (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "delicioso",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bill, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "La cuenta, por favor",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a waiter\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un camarero",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am going to order...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Voy a pedir...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"do you have...? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Tienen...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una reserva",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a table for two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "una mesa para dos",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the menu\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el menú",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la cuenta",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el queso",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "las verduras",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la carne",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el pescado",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 17. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

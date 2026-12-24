@@ -1,0 +1,1715 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "A la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "A la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Cerca. Lejos",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "El metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "En la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"to the left\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Buenos días. A la izquierda",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "la plaza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + to the left + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Un café, por favor. A la izquierda. Gracias",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + to the left.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b009",
+      "target": "Quisiera... A la izquierda",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"to the right\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"to the right\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "aquí",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"to the right\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome + to the right + yes.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b015",
+      "target": "De nada. A la derecha. Sí",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick review. Say \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "allí",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + to the left.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b017",
+      "target": "No. A la izquierda",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"near\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"straight ahead\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "todo recto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + near + a glass of water.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b023",
+      "target": "Adiós. Cerca. Un vaso de agua",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "¿Cuánto cuesta? A la izquierda",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "From earlier lessons: how do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Perdone",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"near\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Uno. Lejos. Y",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Do you still remember how to say \"where is...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "¿Dónde está...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b032",
+      "target": "Un té. A la izquierda",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"the metro\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick review. Say \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "el hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"the metro\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: for you (polite) + the metro + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b038",
+      "target": "Para usted. El metro. Un poco",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Put it together: one more + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Otro más. A la izquierda",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"the street\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"to the left\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What was \"the bus stop\" in Spanish?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b045",
+      "target": "la parada del autobús",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Now a new sentence: what is your name? (polite) + the street + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Me llamo... ¿Cómo se llama? La calle",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons: how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Estoy bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Listen, then repeat: \"at the corner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"to the right\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "What's the word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Así así",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + the street.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b054",
+      "target": "Mucho gusto. La calle",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + at the corner + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Yo. En la esquina. Usted",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "This is how you say \"turn right (polite command)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"at the corner\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"turn right (polite command)\".",
+      "pause": 5.0
+    },
+    {
+      "beat": "b059",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"turn right (polite command)\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b060",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "A quick review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "¿Y tú?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend (male) + at the corner.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Un amigo. En la esquina",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"thank you very much\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Muchas gracias",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is / here you are + turn right (polite command) + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b064",
+      "target": "Aquí está. Gire a la derecha. Señora",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you remember how to say \"turn right (polite command)\"?",
+      "pause": 5.0
+    },
+    {
+      "beat": "b066",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? (informal) + to the left.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b067",
+      "target": "¿De dónde eres? A la izquierda",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Hasta pronto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: I am from... + to the right + I am....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b069",
+      "target": "Soy de... Soy... A la derecha",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: Spanish (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Español. Cerca",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: English (male) + far + I live in....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b071",
+      "target": "Vivo en... Inglés. Lejos",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Madrid + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Madrid. El metro",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"the metro\" in Spanish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"Spanish (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "español",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + the street + two.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b075",
+      "target": "Londres. La calle. Dos",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + at the corner.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b076",
+      "target": "Tres. En la esquina",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + turn right (polite command) + five.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b077",
+      "target": "Cuatro. Gire a la derecha. Cinco",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick review. Say \"English (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "inglés",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: one euro + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Un euro. A la izquierda",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Tell me: \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: a newspaper + to the right + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b081",
+      "target": "Un periódico. A la derecha. Un sello",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: that's all + near.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b082",
+      "target": "Eso es todo. Cerca",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"I live in...\" in Spanish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Vivo en...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a churro + far + bread.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un churro. Lejos. El pan",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: I want... + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Quiero el metro",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: one / a (feminine) + the street + a palmier pastry.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Una. La calle. Una palmera",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "How do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons: how do you say \"Madrid\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Madrid",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: it is homemade + at the corner.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Es casero. En la esquina",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: it is very good + turn right (polite command) + a cake.",
+      "pause": 8.0
+    },
+    {
+      "beat": "b090",
+      "target": "Está muy bueno. Gire a la derecha. Un pastel",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 6.0
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: good afternoon / good evening + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Buenas tardes. A la izquierda",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: good evening / good night + to the right + how are you? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "Buenas noches. A la derecha. ¿Cómo estás?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Buenos días. Cerca",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a la izquierda",
+      "items": [
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a la derecha",
+      "items": [
+        "i066"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "cerca",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "lejos",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la calle",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"at the corner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en la esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"turn right (polite command)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Gire a la derecha",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la plaza",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "aquí",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "allí",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "todo recto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Perdone",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where is...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Dónde está...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "el hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la parada del autobús",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Estoy bien",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Así así",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "¿Y tú?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Muchas gracias",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hasta pronto",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Spanish (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "español",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 9. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

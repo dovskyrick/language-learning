@@ -1,0 +1,1805 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Grande. Piccolo",
+      "items": [
+        "i193",
+        "i194"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "La taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"big\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Grande",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "A che ora?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + big + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Grande. Grazie",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei... Grande",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"small (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "lo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "colo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"small (masculine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"the port\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "il porto",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"small (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"a return ticket\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "un biglietto andata e ritorno",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + small (masculine) + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Piccolo. Sì",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "What was \"the beach\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "la spiaggia",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"red (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Now build a new sentence: no + small (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "No. Piccolo",
+      "items": [
+        "i007",
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "il molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + red (masculine) + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. Rosso. Dell'acqua",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"too expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you still remember how to say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "la barca",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"red (masculine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Put it together: how much is it? + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Quanto costa? Rosso",
+      "items": [
+        "i010",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "A quick review. Say \"the island\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "l'isola",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + too expensive + and.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b032",
+      "target": "Uno. Troppo caro. E",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"I'll take it\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"let's go!\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Andiamo!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"I'll take it\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now build a new sentence: a tea + too expensive.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b038",
+      "target": "Un tè. Troppo caro",
+      "items": [
+        "i013",
+        "i196"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons: how do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "la pioggia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + I'll take it + a little.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b040",
+      "target": "Per lei. Lo prendo. Un po'",
+      "items": [
+        "i014",
+        "i197",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Here is how to say \"the size\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "il mare",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you remember how to say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Put it together: one more + I'll take it.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b047",
+      "target": "Ancora uno. Lo prendo",
+      "items": [
+        "i016",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick review. Say \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "il vento",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Now a new sentence: what is your name? (polite) + the size + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b049",
+      "target": "Mi chiamo... Come si chiama? La taglia",
+      "items": [
+        "i017",
+        "i198",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"small (masculine)\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"the fitting room\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"it is raining\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Piove",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the size.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Piacere. La taglia",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + the fitting room + you (polite).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b057",
+      "target": "Io. Il camerino. Lei",
+      "items": [
+        "i020",
+        "i199",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"a gift\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the fitting room\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"a gift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "C'è bel tempo",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + the fitting room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b065",
+      "target": "Un amico. Il camerino",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "A quick review. Say \"have a good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: here is + a gift + madam / Mrs.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b068",
+      "target": "Ecco. Un regalo. Signora",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + big.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b070",
+      "target": "Di dove sei? Grande",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "What was \"it is two o'clock\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + small (masculine) + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b072",
+      "target": "Sono di... Sono... Piccolo",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Italian (male) + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Italiano. Rosso",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"I'll take it\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: English + too expensive + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Abito a... Inglese. Troppo caro",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons: how do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Rome + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Roma. Lo prendo",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + the size + two.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. La taglia. Due",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Il camerino",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "il formaggio",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: four + a gift + five.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b081",
+      "target": "Quattro. Un regalo. Cinque",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: one euro + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Un euro. Grande",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick review. Say \"the chocolate\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "il cioccolato",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + small (masculine) + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un giornale. Piccolo. Un francobollo",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "È tutto. Rosso",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + too expensive + a croissant.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b087",
+      "target": "Un maritozzo. Troppo caro. Un cornetto",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"the vegetables\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "le verdure",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: bread + I'll take it.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b089",
+      "target": "Il pane. Lo prendo",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + the size + one / a (feminine).",
+      "pause": 5.0
+    },
+    {
+      "beat": "b091",
+      "target": "Prendo la taglia. Una",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + the fitting room.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b092",
+      "target": "Una pasta. Il camerino",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + a gift + very good.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b093",
+      "target": "È buonissimo. Un regalo. Molto buono",
+      "items": [
+        "i047",
+        "i200",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"big\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"small (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "piccolo",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"red (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rosso",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "troppo caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Lo prendo",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la taglia",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il camerino",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a gift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un regalo",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"at what time?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "A che ora?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the port\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il porto",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a return ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un biglietto andata e ritorno",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la spiaggia",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the pier / quay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la barca",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "l'isola",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"let's go!\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Andiamo!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "la pioggia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il mare",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il vento",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it is raining\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Piove",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the weather is nice\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "C'è bel tempo",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ci andiamo?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buona serata",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it is two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sono le due",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "già",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il formaggio",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "il cioccolato",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "le verdure",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 25. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

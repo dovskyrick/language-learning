@@ -1,0 +1,1797 @@
+{
+  "lesson": 13,
+  "title": "Numbers six to ten, giving a phone number",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-24"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Numbers six to ten, giving a phone number. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"six\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Buongiorno. Sei",
+      "items": [
+        "i001",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + six + thank you.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b008",
+      "target": "Un caffè, per favore. Sei. Grazie",
+      "items": [
+        "i002",
+        "i097",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Vorrei... Sei",
+      "items": [
+        "i004",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"seven\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"seven\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"noon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + seven + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prego. Sette. Sì",
+      "items": [
+        "i005",
+        "i098",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "No. Sei",
+      "items": [
+        "i007",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"eight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"later\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + eight + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Arrivederci. Otto. Dell'acqua",
+      "items": [
+        "i008",
+        "i099",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Quanto costa? Sei",
+      "items": [
+        "i010",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"nine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"eight\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"nine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + nine + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Uno. Nove. E",
+      "items": [
+        "i011",
+        "i100",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Un tè. Sei",
+      "items": [
+        "i013",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"ten\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"ten\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"one o'clock / an hour\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"ten\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + ten + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Per lei. Dieci. Un po'",
+      "items": [
+        "i014",
+        "i101",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "È lontano?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ancora uno. Sei",
+      "items": [
+        "i016",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"six\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"zero\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"ten\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "l'autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + zero + my name is....",
+      "pause": 6.0
+    },
+    {
+      "beat": "b048",
+      "target": "Mi chiamo... Come si chiama? Zero",
+      "items": [
+        "i017",
+        "i102",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "il centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"seven\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"my phone number\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"zero\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"my phone number\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b053",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a ticket\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "un biglietto",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"my phone number\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + zero.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Piacere. Zero",
+      "items": [
+        "i019",
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + my phone number + you (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b057",
+      "target": "Io. Il mio numero di telefono. Lei",
+      "items": [
+        "i020",
+        "i103",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"what is your number? (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"my phone number\" in Italian.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"what is your number? (polite)\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b061",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Quale fermata?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"what is your number? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + my phone number.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b065",
+      "target": "Un amico. Il mio numero di telefono",
+      "items": [
+        "i022",
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + what is your number? (polite) + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b066",
+      "target": "Ecco. Qual è il suo numero? Signora",
+      "items": [
+        "i023",
+        "i104",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"where is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"what is your number? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? (informal) + six.",
+      "pause": 5.0
+    },
+    {
+      "beat": "b070",
+      "target": "Di dove sei? Sei",
+      "items": [
+        "i025",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + seven + I am....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b071",
+      "target": "Sono di... Sono... Sette",
+      "items": [
+        "i026",
+        "i098",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"the hotel\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Italian (male) + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Italiano. Otto",
+      "items": [
+        "i028",
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: English + nine + I live in....",
+      "pause": 5.0
+    },
+    {
+      "beat": "b074",
+      "target": "Abito a... Inglese. Nove",
+      "items": [
+        "i029",
+        "i100",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"ten\" in Italian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Rome + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Roma. Dieci",
+      "items": [
+        "i031",
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + zero + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Zero. Due",
+      "items": [
+        "i032",
+        "i102",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + my phone number.",
+      "pause": 6.0
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Il mio numero di telefono",
+      "items": [
+        "i034",
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + what is your number? (polite) + five.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b080",
+      "target": "Quattro. Qual è il suo numero? Cinque",
+      "items": [
+        "i035",
+        "i104",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"madam / Mrs\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "signora",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. Sei",
+      "items": [
+        "i037",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"zero\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + seven + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un giornale. Sette. Un francobollo",
+      "items": [
+        "i038",
+        "i098",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"what is your name? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Come si chiama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "È tutto. Otto",
+      "items": [
+        "i040",
+        "i099"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a maritozzo (Roman sweet bun) + nine + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Un maritozzo. Nove. Un cornetto",
+      "items": [
+        "i041",
+        "i100",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Il pane. Dieci",
+      "items": [
+        "i043",
+        "i101"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"my name is...\" in Italian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Mi chiamo...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"my phone number\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + zero + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Prendo... Zero. Una",
+      "items": [
+        "i044",
+        "i102",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + my phone number.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "Una pasta. Il mio numero di telefono",
+      "items": [
+        "i046",
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + what is your number? (polite) + very good.",
+      "pause": 8.0
+    },
+    {
+      "beat": "b093",
+      "target": "È buonissimo. Qual è il suo numero? Molto buono",
+      "items": [
+        "i047",
+        "i104",
+        "i048"
+      ],
+      "pause": 6.0
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Buonasera. Sei",
+      "items": [
+        "i049",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sei",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sette",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"eight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "otto",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"nine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"ten\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dieci",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my phone number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il mio numero di telefono",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"what is your number? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Qual è il suo numero?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"two o'clock / two hours\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "due ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"what time is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Che ore sono?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"noon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mezzogiorno",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "più tardi",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this evening / tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stasera",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stamattina",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "di sera",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"one o'clock / an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un'ora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "È lontano?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "l'autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "il centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un biglietto",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Quale fermata?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mi scusi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Dov'è...",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "l'albergo",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "la fermata dell'autobus",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"madam / Mrs\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "signora",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"what is your name? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Come si chiama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 13. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

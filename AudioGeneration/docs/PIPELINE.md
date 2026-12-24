@@ -20,7 +20,7 @@ Renderer: `src/engine/render.ts` (`npm run lesson:render -- <language>/<module> 
 2. Picks a voice per line (`src/engine/voices.ts`):
    - `say` instructor text → OpenAI narrator voice
    - target phrase (2+ words) → OpenAI target voice
-   - target single word or build-up piece → eSpeak NG + MBROLA robot (`mb-gr2` Greek, `mb-fr4` French)
+   - target single word or build-up piece → eSpeak NG + MBROLA robot (`mb-gr2` Greek, `mb-fr4` French, `mb-it3` Italian, `mb-es1` Spanish)
    - explicit `"voice": "robot" | "openai"` overrides the automatic choice
 3. Trims, loudness-matches, inserts pauses, encodes one MP3 per lesson plus `.timeline.json`.
 4. Writes local files to `output/lessons/<language>/<module>/lessonNN.mp3` and `.timeline.json`; skips `draft` lessons.
