@@ -2,7 +2,7 @@ FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
-# Ubuntu multiverse carries mbrola and the Greek/French voice packages.
+# Ubuntu multiverse carries mbrola and the Greek/French/Italian/Spanish voice packages.
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \
     ca-certificates \
@@ -12,6 +12,8 @@ RUN apt-get update \
     mbrola \
     mbrola-gr2 \
     mbrola-fr4 \
+    mbrola-it3 \
+    mbrola-es1 \
   && curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
   && apt-get install -y --no-install-recommends nodejs \
   && rm -rf /var/lib/apt/lists/*

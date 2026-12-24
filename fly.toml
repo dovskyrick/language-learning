@@ -12,7 +12,7 @@ primary_region = "fra"
   COST_TRACKER_PATH = "/data/cost-tracker.json"
   MANIFEST_PATH = "/data/manifest.json"
   TTS_CACHE_MAX_BYTES = "536870912"
-  POLL_INTERVAL_MS = "300000"
+  POLL_INTERVAL_MS = "60000"
 
 [[mounts]]
   source = "audio_data"

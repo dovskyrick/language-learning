@@ -70,6 +70,8 @@ test('validates baked-in curriculum and picks robot voices', () => {
   assert.deepEqual(batch.lessons, [1, 2]);
   assert.equal(batch.robotVoice, 'mb-gr2');
   assert.equal(robotVoiceFor('french'), 'mb-fr4');
+  assert.equal(robotVoiceFor('italian'), 'mb-it3');
+  assert.equal(robotVoiceFor('spanish'), 'mb-es1');
   assert.throws(
     () => validateCurriculum(parseGenerationRequest({ ...base, language: 'klingon' }), resolve('curriculum')),
     /fresh deploy/,

@@ -7,7 +7,7 @@ The Fly poller claims queued jobs, processes one at a time, and writes progress,
 
 | Field | Type | Notes |
 |---|---|---|
-| `language` | string | e.g. `greek`, `french`; must match `curriculum/<language>/` baked into the deploy |
+| `language` | string | e.g. `greek`, `french`, `italian`, `spanish`; must match `curriculum/<language>/` baked into the deploy |
 | `module` | string | e.g. `module1` |
 | `lessons` | string | `all`, a number like `1`, or a range like `1-5` |
 | `upload` | boolean | Upload MP3/timeline and update Firebase `manifest.json` |

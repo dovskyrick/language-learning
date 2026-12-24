@@ -41,6 +41,8 @@ const LESSON_SPEC = /^(all|\d+|\d+-\d+)$/;
 export const ROBOT_VOICES: Record<string, string> = {
   greek: 'mb-gr2',
   french: 'mb-fr4',
+  italian: 'mb-it3',
+  spanish: 'mb-es1',
 };
 
 export function robotVoiceFor(language: string): string {

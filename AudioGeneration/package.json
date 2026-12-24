@@ -17,6 +17,7 @@
     "repair-vocab": "tsx src/vocab-repair.ts",
     "curriculum": "tsx src/curriculum/cli.ts",
     "remote:poller": "tsx src/remote/poller.ts",
+    "remote:enqueue": "tsx src/remote/enqueue.ts",
     "test:curriculum": "tsx --test src/curriculum/curriculum.test.ts src/syllables/syllables.test.ts src/engine/engine.test.ts src/engine/tts-cache.test.ts src/remote/validation.test.ts",
     "test:remote": "tsx --test src/remote/validation.test.ts",
     "lesson:render": "tsx src/engine/render.ts",
