@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'fs';
-import { join, resolve } from 'path';
+import { dirname, resolve } from 'path';
 
 /**
  * Cost Tracker
@@ -31,9 +31,9 @@ export class CostTracker {
   private readonly COST_PER_1000_CHARS = 0.015; // $0.015 per 1000 chars (tts-1)
   private readonly EUR_TO_USD_RATE = 0.92; // Approximate conversion (adjust as needed)
 
-  constructor() {
-    // Store cost tracker in project root (current working directory)
-    this.trackerPath = resolve(process.cwd(), 'cost-tracker.json');
+  constructor(trackerPath = process.env.COST_TRACKER_PATH || resolve(process.cwd(), 'cost-tracker.json')) {
+    // Env override lets the Fly container put the tracker on its persistent volume.
+    this.trackerPath = resolve(trackerPath);
     this.loadTracker();
   }
 
@@ -256,6 +256,7 @@ export class CostTracker {
   private saveTracker(): void {
     if (!this.data) return;
 
+    mkdirSync(dirname(this.trackerPath), { recursive: true });
     writeFileSync(this.trackerPath, JSON.stringify(this.data, null, 2), 'utf-8');
   }
 

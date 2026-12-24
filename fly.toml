@@ -1,0 +1,23 @@
+# Remote audio generation worker.
+# Change `app` to your Fly app name, then create the `audio_data` volume in the same region.
+app = "language-learning-audio"
+primary_region = "fra"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  FIREBASE_STORAGE_BUCKET = "jim-c9df8.firebasestorage.app"
+  TTS_CACHE_DIR = "/data/tts-cache"
+  COST_TRACKER_PATH = "/data/cost-tracker.json"
+  MANIFEST_PATH = "/data/manifest.json"
+  TTS_CACHE_MAX_BYTES = "536870912"
+  POLL_INTERVAL_MS = "300000"
+
+[[mounts]]
+  source = "audio_data"
+  destination = "/data"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "1gb"

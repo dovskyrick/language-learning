@@ -23,12 +23,13 @@ import { createHash } from 'crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { join, resolve } from 'path';
 import { Item, Lesson, ModuleConfig } from '../curriculum/types.js';
-import { decode, encodeMp3, SAMPLE_RATE, trim } from '../syllables/audio-io.js';
+import { decode, decodeMp3Buffer, encodeMp3, SAMPLE_RATE, trim } from '../syllables/audio-io.js';
 import { checkEspeak, robotSay, RobotVoice } from '../syllables/robot.js';
 import { CostTracker } from '../cost-tracker.js';
 import { voiceFor, Voicing } from './voices.js';
 import { levelTo, silence, speechDb } from './loudness.js';
 import { upsertLesson } from './manifest.js';
+import { TtsCache } from './tts-cache.js';
 
 const args = process.argv.slice(2);
 const pos = args.filter((a) => !a.startsWith('--'));
@@ -59,20 +60,31 @@ const LEAD_IN = 0.5; // seconds of silence at the very start
 
 const curDir = resolve('curriculum', language, module);
 const outDir = resolve('output', 'lessons', language, module);
-const cacheDir = resolve('output', 'tts-cache');
+const cacheDir = process.env.TTS_CACHE_DIR ? resolve(process.env.TTS_CACHE_DIR) : resolve('output', 'tts-cache');
+const cacheMaxBytes = Number(process.env.TTS_CACHE_MAX_BYTES || 0) || 0;
+const manifestPath = process.env.MANIFEST_PATH ? resolve(process.env.MANIFEST_PATH) : resolve('../manifest.json');
 const pad2 = (n: number) => String(n).padStart(2, '0');
+
+const ttsCache = new TtsCache(cacheDir, { maxBytes: cacheMaxBytes });
 
 let client: OpenAI | null = null;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
-const cacheFile = (v: Voicing) =>
-  join(cacheDir, createHash('sha1').update(`${MODEL}|${VOICE[v.role]}|${SPEED[v.role]}|${v.text}`).digest('hex').slice(0, 16) + '.mp3');
+const cacheKey = (v: Voicing) =>
+  createHash('sha1').update(`${MODEL}|${VOICE[v.role]}|${SPEED[v.role]}|${v.text}`).digest('hex').slice(0, 16);
 
 class BudgetError extends Error {}
 
 /** One OpenAI request, cached on disk. Retries rate limits and server errors with backoff. */
 async function openai(v: Voicing, costs: CostTracker, lessonId: string): Promise<Float32Array> {
-  const file = cacheFile(v);
-  if (existsSync(file)) return decode(file);
+  const key = cacheKey(v);
+  const cached = ttsCache.lookup(key);
+  if (cached) {
+    try {
+      return decode(cached);
+    } catch {
+      ttsCache.remove(key);
+    }
+  }
   if (!costs.canAfford(v.text)) throw new BudgetError('Budget limit reached (cost-tracker.json). Nothing more was sent.');
   client ??= new OpenAI({ maxRetries: 0 });
   for (let attempt = 0; ; attempt++) {
@@ -80,10 +92,12 @@ async function openai(v: Voicing, costs: CostTracker, lessonId: string): Promise
       const res = await client.audio.speech.create({
         model: MODEL, voice: VOICE[v.role] as 'alloy', input: v.text, speed: SPEED[v.role], response_format: 'mp3',
       });
-      writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+      const buffer = Buffer.from(await res.arrayBuffer());
+      const pcm = decodeMp3Buffer(buffer);
+      ttsCache.store(key, buffer);
       costs.recordRequest(v.text, language, module, lessonId);
       await sleep(300);
-      return decode(file);
+      return pcm;
     } catch (e) {
       const status = (e as { status?: number }).status ?? 0;
       if (attempt >= 5 || (status && status !== 429 && status < 500)) throw e;
@@ -121,8 +135,8 @@ async function renderLesson(n: number, byId: Map<string, Item>, costs: CostTrack
   const plan = lesson.lines.map((line) => ({ line, v: voiceFor(line, byId) }));
   const voiced = plan.filter((p) => p.v) as { line: Lesson['lines'][number]; v: Voicing }[];
   const toOpenAI = voiced.filter((p) => p.v.engine === 'openai');
-  const uniq = new Map(toOpenAI.map((p) => [cacheFile(p.v), p.v.text]));
-  const uncached = [...uniq].filter(([f]) => !existsSync(f));
+  const uniq = new Map(toOpenAI.map((p) => [cacheKey(p.v), p.v.text]));
+  const uncached = [...uniq].filter(([key]) => !ttsCache.has(key));
   const eur = uncached.reduce((s, [, t]) => s + costs.estimateCost(t), 0);
   const silent = plan.reduce((s, p) => s + p.line.pause, 0);
 
@@ -200,7 +214,10 @@ async function main() {
         const name = `${language}-${module}-lesson${pad2(n)}`;
         await storage.uploadFile(r.mp3, `audio-lessons/${name}.mp3`, 'audio/mpeg');
         await storage.uploadFile(r.timeline, `lesson-metadata/${name}.timeline.json`, 'application/json');
-        upsertLesson(resolve('../manifest.json'), config, n, r.title, `audio-lessons/${name}.mp3`);
+        upsertLesson(manifestPath, config, n, r.title, `audio-lessons/${name}.mp3`);
+      }
+      if (process.env.REMOTE_PROGRESS === '1') {
+        console.log(`::progress::${JSON.stringify({ total: lessons.length, completed: done.length, lesson: r.n, title: r.title })}`);
       }
     }
   } catch (e) {
@@ -209,7 +226,7 @@ async function main() {
     process.exitCode = 1;
   } finally {
     if (storage && done.length) {
-      await storage.uploadFile(resolve('../manifest.json'), 'manifest.json', 'application/json');
+      await storage.uploadFile(manifestPath, 'manifest.json', 'application/json');
       console.log(`✓ manifest.json uploaded with ${done.length} new/updated lesson(s)`);
     }
   }

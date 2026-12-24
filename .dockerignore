@@ -1,0 +1,28 @@
+.git
+.github
+**/node_modules
+**/dist
+**/.expo
+**/android
+**/ios
+
+# Never bake credentials into the image
+AudioGeneration/.env
+AudioGeneration/.env.*
+AudioGeneration/firebase-service-account.json
+
+# Generated audio, caches, and local curriculum briefs
+AudioGeneration/output
+AudioGeneration/lessons-audio
+AudioGeneration/curriculum/**/briefs
+AudioGeneration/decks
+
+# Not needed by the audio worker
+LanguageAudioPlayer
+BackOffice
+CloudFunctions
+company
+plans
+HIL-log
+*.md
+!AudioGeneration/docs/**

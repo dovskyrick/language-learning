@@ -1,7 +1,6 @@
 import admin from 'firebase-admin';
 import { config } from './config.js';
-import { readFileSync } from 'fs';
-import { resolve } from 'path';
+import { initFirebaseAdmin } from './firebase-admin.js';
 
 /**
  * Firebase Storage Service
@@ -9,20 +8,10 @@ import { resolve } from 'path';
  */
 export class FirebaseStorageService {
   private storage: admin.storage.Storage;
-  private bucket: admin.storage.Bucket;
+  private bucket: ReturnType<admin.storage.Storage['bucket']>;
 
   constructor() {
-    // Initialize Firebase Admin SDK
-    const serviceAccount = JSON.parse(
-      readFileSync(resolve(config.firebase.serviceAccountPath), 'utf-8')
-    );
-
-    if (!admin.apps.length) {
-      admin.initializeApp({
-        credential: admin.credential.cert(serviceAccount),
-        storageBucket: config.firebase.storageBucket,
-      });
-    }
+    initFirebaseAdmin();
 
     this.storage = admin.storage();
     this.bucket = this.storage.bucket();

@@ -333,7 +333,7 @@ async function main() {
       holesRepaired: sum.holesRepaired + r.holesRepaired,
       holesFailed: sum.holesFailed + r.holesFailed,
       errors: [...sum.errors, ...r.errors],
-    }), { totalFiles: 0, holesFound: 0, holesRepaired: 0, holesFailed: 0, errors: [] });
+    }), { totalFiles: 0, holesFound: 0, holesRepaired: 0, holesFailed: 0, errors: [] as RepairResult['errors'] });
 
     console.log(`Total files scanned:    ${total.totalFiles}`);
     console.log(`Holes found:            ${total.holesFound} 🕳️`);
