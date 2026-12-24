@@ -11,7 +11,7 @@ import { useLibrary } from '../state/LibraryContext';
 import { useProgress } from '../state/ProgressContext';
 import { Language, Lesson, Level } from '../types';
 import { parseLessonTitle } from '../utils/title';
-import { makeModuleKey } from '../utils/library';
+import { makeModuleKey, progressKey } from '../utils/library';
 import { theme } from '../theme';
 
 interface LibraryViewProps {
@@ -53,7 +53,11 @@ export default function LibraryView({ onOpenLesson, focused }: LibraryViewProps)
 
   if (!manifest) return null;
 
-  const doneIn = (lessons: Lesson[]) => lessons.filter((lesson) => !!completed[lesson.id]).length;
+  // Progress is scoped to a language + module so identical lesson ids never collide.
+  const currentModuleKey =
+    selectedLanguage && selectedLevel ? makeModuleKey(selectedLanguage.id, selectedLevel.id) : null;
+  const doneInModule = (moduleKey: string, lessons: Lesson[]) =>
+    lessons.filter((item) => !!completed[progressKey(moduleKey, item.id)]).length;
 
   const handleItemPress = (item: Language | Level | Lesson) => {
     if (viewMode === 'languages') {
@@ -91,7 +95,8 @@ export default function LibraryView({ onOpenLesson, focused }: LibraryViewProps)
     const isLesson = viewMode === 'lessons';
     const lesson = isLesson ? (item as Lesson) : null;
     const parsed = lesson ? parseLessonTitle(lesson.title) : null;
-    const lessonDone = lesson ? !!completed[lesson.id] : false;
+    const lessonDone =
+      lesson && currentModuleKey ? !!completed[progressKey(currentModuleKey, lesson.id)] : false;
 
     let primary = 'Unknown';
     let meta: string | null = null;
@@ -100,7 +105,8 @@ export default function LibraryView({ onOpenLesson, focused }: LibraryViewProps)
       primary = item.name;
       if ('lessons' in item) {
         const count = item.lessons.length;
-        const done = doneIn(item.lessons);
+        const moduleKey = selectedLanguage ? makeModuleKey(selectedLanguage.id, item.id) : null;
+        const done = moduleKey ? doneInModule(moduleKey, item.lessons) : 0;
         meta = `${count} ${count === 1 ? 'lesson' : 'lessons'}${done > 0 ? ` · ${done} done` : ''}`;
       }
     } else if ('title' in item) {
@@ -109,7 +115,10 @@ export default function LibraryView({ onOpenLesson, focused }: LibraryViewProps)
 
     if (viewMode === 'languages' && 'levels' in item) {
       const count = item.levels.length;
-      const done = doneIn(item.levels.flatMap((level) => level.lessons));
+      const done = item.levels.reduce(
+        (sum, level) => sum + doneInModule(makeModuleKey(item.id, level.id), level.lessons),
+        0,
+      );
       meta = `${count} ${count === 1 ? 'module' : 'modules'}${done > 0 ? ` · ${done} done` : ''}`;
     }
 

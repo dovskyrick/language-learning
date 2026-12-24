@@ -18,9 +18,11 @@ Storage manifest/audio access, audio engine seam and warm-paper theme.
   player is replaced by the celebration screen. The knight climbs the ladder
   first; then a "Well done!" panel slides in with **Continue** (back to the
   Progress tab) and **Share on social media** (UI placeholder, no-op for now).
-- **Local progress cache**: completed lesson IDs are stored on-device in
-  AsyncStorage under `language-quest-progress-v1`. There is no server sync yet,
-  and a "Reset progress" link in the Progress tab clears it for testing.
+- **Local progress cache**: completed lessons are stored on-device in
+  AsyncStorage under `language-quest-progress-v2`, keyed by
+  `<language>/<module>::<lessonId>` so each language and module tracks progress
+  separately. There is no server sync yet, and a "Reset progress" link in the
+  Progress tab clears it for testing.
 
 ## Structure
 

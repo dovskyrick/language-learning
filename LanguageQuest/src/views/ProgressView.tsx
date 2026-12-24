@@ -10,7 +10,7 @@ import {
 import Ladder from '../components/Ladder';
 import { useProgress } from '../state/ProgressContext';
 import { Lesson } from '../types';
-import { ModuleRef, lessonName, lessonNumber } from '../utils/library';
+import { ModuleRef, lessonName, lessonNumber, progressKey } from '../utils/library';
 import { theme } from '../theme';
 
 interface ProgressViewProps {
@@ -30,10 +30,12 @@ export default function ProgressView({
 
   const lessons = activeModule?.lessons ?? [];
   const total = lessons.length;
-  const completedCount = lessons.filter((lesson) => !!completed[lesson.id]).length;
+  const moduleKey = activeModule?.key ?? '';
+  const isDone = (lessonId: string) => !!completed[progressKey(moduleKey, lessonId)];
+  const completedCount = lessons.filter((lesson) => isDone(lesson.id)).length;
   const percent = total > 0 ? Math.round((completedCount / total) * 100) : 0;
   // Only the next unfinished lesson in the module can be started from this tab.
-  const nextIndex = lessons.findIndex((lesson) => !completed[lesson.id]);
+  const nextIndex = lessons.findIndex((lesson) => !isDone(lesson.id));
   const nextLesson = nextIndex >= 0 ? lessons[nextIndex] : null;
   const nextLevel = nextIndex >= 0 ? nextIndex + 1 : undefined;
 

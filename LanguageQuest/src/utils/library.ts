@@ -16,6 +16,13 @@ export interface ModuleRef {
 export const makeModuleKey = (languageId: string, levelId: string) =>
   `${languageId}/${levelId}`;
 
+/**
+ * Cache key for a completed lesson. Lesson ids ("lesson01"…) repeat across
+ * languages and modules, so progress must be scoped to its module.
+ */
+export const progressKey = (moduleKey: string, lessonId: string) =>
+  `${moduleKey}::${lessonId}`;
+
 export function flattenModules(manifest: Manifest): ModuleRef[] {
   const modules: ModuleRef[] = [];
   for (const language of manifest.languages) {

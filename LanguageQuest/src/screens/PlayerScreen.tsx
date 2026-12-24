@@ -14,7 +14,7 @@ import { RootStackParamList } from '../../App';
 import { usePlayback } from '../audio';
 import { useLibrary } from '../state/LibraryContext';
 import { useProgress } from '../state/ProgressContext';
-import { findModule } from '../utils/library';
+import { findModule, progressKey } from '../utils/library';
 import { formatTime } from '../utils/time';
 import { parseLessonTitle } from '../utils/title';
 import { theme } from '../theme';
@@ -62,10 +62,13 @@ export default function PlayerScreen({ navigation, route }: PlayerScreenProps) {
     let cancelled = false;
 
     const mod = findModule(manifest, moduleKey);
-    const siblingIds =
-      mod && mod.lessons.length > 0 ? mod.lessons.map((item) => item.id) : [lesson.id];
+    const lessonKey = progressKey(moduleKey, lesson.id);
+    const siblingKeys =
+      mod && mod.lessons.length > 0
+        ? mod.lessons.map((item) => progressKey(moduleKey, item.id))
+        : [lessonKey];
 
-    completeLesson(lesson.id, siblingIds)
+    completeLesson(lessonKey, siblingKeys)
       .then((result) => {
         if (cancelled) return;
         navigation.replace('Celebration', {

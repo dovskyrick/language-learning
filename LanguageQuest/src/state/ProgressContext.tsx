@@ -12,9 +12,11 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 /**
  * Progress is cached on-device for now (AsyncStorage) until accounts sync it.
- * Shape: { completed: { [lessonId]: completedAtMs } }
+ * Shape: { completed: { [moduleKey::lessonId]: completedAtMs } }
+ * v2 scopes keys to the module so different languages never share progress.
  */
-const STORAGE_KEY = 'language-quest-progress-v1';
+const STORAGE_KEY = 'language-quest-progress-v2';
+const LEGACY_STORAGE_KEY = 'language-quest-progress-v1';
 
 export interface CompletionResult {
   alreadyCompleted: boolean;
@@ -25,12 +27,13 @@ export interface CompletionResult {
 interface ProgressContextValue {
   ready: boolean;
   completed: Record<string, number>;
-  isCompleted: (lessonId: string) => boolean;
+  isCompleted: (lessonKey: string) => boolean;
   /**
-   * Marks a lesson complete. When siblingIds (the lessons in its module) are
-   * given, also returns the module's completed count before and after.
+   * Marks a lesson complete. When siblingKeys (the scoped keys of the lessons
+   * in its module) are given, also returns the module's completed count before
+   * and after.
    */
-  completeLesson: (lessonId: string, siblingIds?: string[]) => Promise<CompletionResult>;
+  completeLesson: (lessonKey: string, siblingKeys?: string[]) => Promise<CompletionResult>;
   resetProgress: () => Promise<void>;
 }
 
@@ -61,6 +64,8 @@ export function ProgressProvider({ children }: PropsWithChildren) {
           // A missing or unreadable cache simply starts from zero progress.
         })
         .finally(() => setReady(true));
+      // v1 keys were not scoped per module and reported progress across languages.
+      AsyncStorage.removeItem(LEGACY_STORAGE_KEY).catch(() => {});
     }
     return loadPromiseRef.current;
   }, []);
@@ -78,19 +83,19 @@ export function ProgressProvider({ children }: PropsWithChildren) {
   }, []);
 
   const completeLesson = useCallback(
-    async (lessonId: string, siblingIds?: string[]): Promise<CompletionResult> => {
+    async (lessonKey: string, siblingKeys?: string[]): Promise<CompletionResult> => {
       await ensureLoaded();
       const before = completedRef.current;
-      const ids = siblingIds && siblingIds.length > 0 ? siblingIds : [lessonId];
-      const previousCount = ids.filter((id) => !!before[id]).length;
-      if (before[lessonId]) {
+      const keys = siblingKeys && siblingKeys.length > 0 ? siblingKeys : [lessonKey];
+      const previousCount = keys.filter((key) => !!before[key]).length;
+      if (before[lessonKey]) {
         return { alreadyCompleted: true, previousCount, newCount: previousCount };
       }
-      const next = { ...before, [lessonId]: Date.now() };
+      const next = { ...before, [lessonKey]: Date.now() };
       completedRef.current = next;
       setCompleted(next);
       await persist(next);
-      const newCount = ids.filter((id) => !!next[id]).length;
+      const newCount = keys.filter((key) => !!next[key]).length;
       return { alreadyCompleted: false, previousCount, newCount };
     },
     [ensureLoaded, persist],
@@ -108,7 +113,7 @@ export function ProgressProvider({ children }: PropsWithChildren) {
   }, [ensureLoaded]);
 
   const isCompleted = useCallback(
-    (lessonId: string) => !!completed[lessonId],
+    (lessonKey: string) => !!completed[lessonKey],
     [completed],
   );
 
