@@ -1,0 +1,1757 @@
+{
+  "lesson": 19,
+  "title": "Family and friends",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Family and friends: my wife, my husband, children, a friend. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Min kone. Min mand",
+      "items": [
+        "i145",
+        "i146"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Min bror. Min søster",
+      "items": [
+        "i148",
+        "i149"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"my wife\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Min kone",
+      "items": [
+        "i001",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I don't understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Jeg forstår ikke",
+      "items": [
+        "i138"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + my wife + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Min kone. En kaffe, tak",
+      "items": [
+        "i002",
+        "i145",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + my wife.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Min kone",
+      "items": [
+        "i004",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my husband\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"my husband\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"a little more slowly, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Lidt langsommere, tak",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"my husband\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"can you repeat that?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Kan du gentage det?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + my husband + you're welcome.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Tak. Min mand. Selv tak",
+      "items": [
+        "i005",
+        "i146",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: yes + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ja. Min kone",
+      "items": [
+        "i007",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"my children\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"how do you say...?\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Hvordan siger man...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"in Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "På dansk",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + my children + water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Nej. Mine børn. Vand",
+      "items": [
+        "i008",
+        "i147",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: a tea, please + my wife.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "En te, tak. Min kone",
+      "items": [
+        "i010",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"my brother\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"my children\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"my brother\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Jeg forstår",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: for you + my brother + how much does it cost?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b031",
+      "target": "Til dig. Min bror. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i148",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"a word\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Et ord",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: one more + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "En mere. Min kone",
+      "items": [
+        "i013",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"my sister\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"do you speak Danish?\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Taler du dansk?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"my sister\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: just a moment + my sister + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Et øjeblik. Min søster. Farvel",
+      "items": [
+        "i014",
+        "i149",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Øl",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: a cup of coffee + my wife.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "En kop kaffe. Min kone",
+      "items": [
+        "i016",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"my parents\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Salat",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? + my parents + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jeg hedder... Hvad hedder du? Mine forældre",
+      "items": [
+        "i017",
+        "i150",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"the dessert\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Desserten",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"my husband\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"a child\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"my parents\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"chicken\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Kylling",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + my parents.",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Rart at møde dig. Mine forældre",
+      "items": [
+        "i019",
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I + a child + you.",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg. Et barn. Du",
+      "items": [
+        "i020",
+        "i151",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"the family\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"a child\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"the family\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"a jug of water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "En kande vand",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Æbler",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend + a child.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "En ven. Et barn",
+      "items": [
+        "i022",
+        "i151"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here you are + the family + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Værsgo. Familien. Frue",
+      "items": [
+        "i023",
+        "i152",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Jordbær",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? + my wife.",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Hvor kommer du fra? Min kone",
+      "items": [
+        "i025",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + my husband + I live in....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jeg kommer fra... Jeg bor i... Min mand",
+      "items": [
+        "i026",
+        "i146",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"a kilo of...\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Et kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Copenhagen + my children.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "København. Mine børn",
+      "items": [
+        "i028",
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: London + my brother + I speak Danish.",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "London. Min bror. Jeg taler dansk",
+      "items": [
+        "i029",
+        "i148",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"my sister\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: I speak English + my sister.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Jeg taler engelsk. Min søster",
+      "items": [
+        "i031",
+        "i149"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"this one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Denne her",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: I am Danish + my parents + two.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg er dansker. Mine forældre. To",
+      "items": [
+        "i032",
+        "i150",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + a child.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Et barn",
+      "items": [
+        "i034",
+        "i151"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the family + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Fire. Familien. Fem",
+      "items": [
+        "i035",
+        "i152",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Til højre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one krone + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "En krone. Min kone",
+      "items": [
+        "i037",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"my parents\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + my husband + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "En avis. Min mand. Et frimærke",
+      "items": [
+        "i038",
+        "i146",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Tæt på",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + my children.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Det er alt. Mine børn",
+      "items": [
+        "i040",
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a bread roll + my brother + a loaf of bread.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Et rundstykke. Min bror. Et brød",
+      "items": [
+        "i041",
+        "i148",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a cinnamon roll + my sister.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "En kanelsnegl. Min søster",
+      "items": [
+        "i043",
+        "i149"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"far away\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Langt væk",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + my parents + one / a (common gender).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Jeg tager... Mine forældre. En",
+      "items": [
+        "i044",
+        "i150",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: one / a (neuter) + a child.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Et. Et barn",
+      "items": [
+        "i046",
+        "i151"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it tastes good + the family + very fresh.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Det smager godt. Familien. Meget frisk",
+      "items": [
+        "i047",
+        "i152",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Godaften. Min kone",
+      "items": [
+        "i049",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my husband\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mine børn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my sister\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Min søster",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my parents\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mine forældre",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a child\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Et barn",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the family\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg forstår ikke",
+      "items": [
+        "i138"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a little more slowly, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Lidt langsommere, tak",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"can you repeat that?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Kan du gentage det?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"how do you say...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hvordan siger man...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in Danish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "På dansk",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg forstår",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Et ord",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you speak Danish?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Taler du dansk?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"beer\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Øl",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"salad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Salat",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the dessert\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Desserten",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"chicken\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Kylling",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a jug of water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "En kande vand",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Æbler",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jordbær",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Et kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Denne her",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 19. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1732 @@
+{
+  "lesson": 11,
+  "title": "Taking the bus",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Taking the bus: a ticket, to the centre, which stop. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"the bus\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Bussen",
+      "items": [
+        "i001",
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Okay",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + the bus + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Bussen. En kaffe, tak",
+      "items": [
+        "i002",
+        "i081",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + the bus.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Bussen",
+      "items": [
+        "i004",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the town centre\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"the town centre\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"that's fine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Det er fint",
+      "items": [
+        "i075"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"sorry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Beklager",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + the town centre + you're welcome.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Tak. Centrum. Selv tak",
+      "items": [
+        "i005",
+        "i082",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: yes + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ja. Bussen",
+      "items": [
+        "i007",
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"a ticket\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"good\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "God",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + a ticket + water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Nej. En billet. Vand",
+      "items": [
+        "i008",
+        "i083",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: a tea, please + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "En te, tak. Bussen",
+      "items": [
+        "i010",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"which stop?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"a ticket\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "I dag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: for you + which stop? + how much does it cost?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b031",
+      "target": "Til dig. Hvilket stoppested? Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i084",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"tomorrow\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "I morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: one more + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "En mere. Bussen",
+      "items": [
+        "i013",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"I get on\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"so / well\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Altså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"I get on\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: just a moment + I get on + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "Et øjeblik. Jeg stiger på. Farvel",
+      "items": [
+        "i014",
+        "i085",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Til højre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: a cup of coffee + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "En kop kaffe. Bussen",
+      "items": [
+        "i016",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"the bus\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"I get off\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Tæt på",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? + I get off + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jeg hedder... Hvad hedder du? Jeg stiger af",
+      "items": [
+        "i017",
+        "i086",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"far away\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Langt væk",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"the town centre\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"the next stop\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the metro\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Metroen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + I get off.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rart at møde dig. Jeg stiger af",
+      "items": [
+        "i019",
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I + the next stop + you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg. Det næste stoppested. Du",
+      "items": [
+        "i020",
+        "i087",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"is it far?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the next stop\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"is it far?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Gaden",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"is it far?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"a loaf of bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Et brød",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend + the next stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "En ven. Det næste stoppested",
+      "items": [
+        "i022",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here you are + is it far? + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Værsgo. Er det langt væk? Frue",
+      "items": [
+        "i023",
+        "i088",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"a cinnamon roll\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "En kanelsnegl",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"is it far?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Hvor kommer du fra? Bussen",
+      "items": [
+        "i025",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + the town centre + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jeg kommer fra... Jeg bor i... Centrum",
+      "items": [
+        "i026",
+        "i082",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"I'll take...\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Jeg tager...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Copenhagen + a ticket.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "København. En billet",
+      "items": [
+        "i028",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: London + which stop? + I speak Danish.",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "London. Hvilket stoppested? Jeg taler dansk",
+      "items": [
+        "i029",
+        "i084",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"I get on\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: I speak English + I get on.",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Jeg taler engelsk. Jeg stiger på",
+      "items": [
+        "i031",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"one / a (common gender)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "En",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: I am Danish + I get off + two.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg er dansker. Jeg stiger af. To",
+      "items": [
+        "i032",
+        "i086",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the next stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Det næste stoppested",
+      "items": [
+        "i034",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + is it far? + five.",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Fire. Er det langt væk? Fem",
+      "items": [
+        "i035",
+        "i088",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Godmorgen",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one krone + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "En krone. Bussen",
+      "items": [
+        "i037",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + the town centre + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "En avis. Centrum. Et frimærke",
+      "items": [
+        "i038",
+        "i082",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "En kaffe, tak",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + a ticket.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Det er alt. En billet",
+      "items": [
+        "i040",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a bread roll + which stop? + one / a (neuter).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Et rundstykke. Hvilket stoppested? Et",
+      "items": [
+        "i041",
+        "i084",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: it tastes good + I get on.",
+      "pause": 6
+    },
+    {
+      "beat": "b088",
+      "target": "Det smager godt. Jeg stiger på",
+      "items": [
+        "i047",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"I would like a coffee\" in Danish?",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Jeg vil gerne have en kaffe",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: very fresh + I get off + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Meget frisk. Jeg stiger af. Godaften",
+      "items": [
+        "i048",
+        "i086",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: good night + the next stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Godnat. Det næste stoppested",
+      "items": [
+        "i050",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: how are you? + is it far? + I'm well.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "Hvordan går det? Er det langt væk? Jeg har det godt",
+      "items": [
+        "i051",
+        "i088",
+        "i052"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: so-so + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sådan da. Bussen",
+      "items": [
+        "i053",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "En billet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hvilket stoppested?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I get on\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg stiger på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg stiger af",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the next stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det næste stoppested",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Er det langt væk?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Okay",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"that's fine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det er fint",
+      "items": [
+        "i075"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"sorry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Beklager",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "God",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "I dag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "I morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Altså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Til højre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Tæt på",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"far away\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Langt væk",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Metroen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Gaden",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a loaf of bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Et brød",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 11. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

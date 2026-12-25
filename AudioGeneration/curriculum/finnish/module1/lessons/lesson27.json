@@ -1,0 +1,1851 @@
+{
+  "lesson": 27,
+  "title": "Invitations",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Invitations: do you want to, together, tonight, with pleasure. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Haluatko syödä illallista?",
+      "items": [
+        "i209",
+        "i212"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"do you want to...?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello + do you want to...?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Haluatko...? Hei",
+      "items": [
+        "i001",
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"do you want to...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"do you want to...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Päätäni särkee",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good day / hello + do you want to...? + one coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Haluatko...? Hyvää päivää. Yksi kahvi, kiitos",
+      "items": [
+        "i002",
+        "i209",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Apteekki",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"with pleasure\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "än",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "lään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "lellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "elellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"do you want to...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"with pleasure\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick review. Say \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Lääke",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"with pleasure\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Put it together: I would like a coffee + do you want to...?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Haluatko...? Haluaisin kahvin",
+      "items": [
+        "i004",
+        "i209"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"the doctor\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Lääkäri",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: thank you + with pleasure + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Kiitos. Mielellään. Ole hyvä",
+      "items": [
+        "i005",
+        "i210",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"at my place\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "ni",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "nani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "onani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"with pleasure\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"at my place\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons: how do you say \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Tarvitsen...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"at my place\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Do you still remember how to say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Lepoa",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: yes + with pleasure.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Kyllä. Mielellään",
+      "items": [
+        "i007",
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try to say: no + at my place + water (some water).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ei. Luonani. Vettä",
+      "items": [
+        "i008",
+        "i211",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"to have dinner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"at my place\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"to have dinner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick review. Say \"I'm not well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Voin huonosti",
+      "items": [
+        "i208"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "What was \"I am tired\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Olen väsynyt",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Put it together: one tea, please + at my place.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Yksi tee, kiitos. Luonani",
+      "items": [
+        "i010",
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now a new sentence: for you + to have dinner + how much does it cost?.",
+      "pause": 6
+    },
+    {
+      "beat": "b033",
+      "target": "Sinulle. Syödä illallista. Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i212",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"a restaurant\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "la",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "tola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "vintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"a restaurant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons: how do you say \"small\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Pieni",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"a restaurant\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Tell me: \"do you want to...?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Punainen",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + to have dinner.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Yksi lisää. Syödä illallista",
+      "items": [
+        "i013",
+        "i212"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Here is how to say \"I'll call you\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"a restaurant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"I'll call you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "A quick review. Say \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Liian kallis",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you remember how to say \"I'll call you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "What was \"I'll take it\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Otan sen",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"with pleasure\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Try to say: just a moment + to have dinner + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "target": "Hetkinen. Syödä illallista. Näkemiin",
+      "items": [
+        "i014",
+        "i212",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Listen, then repeat: \"let's meet... / see you...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"I'll call you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"let's meet... / see you...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "From earlier lessons: how do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Koko",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What's the word for \"let's meet... / see you...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you still remember how to say \"Tuesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Tiistai",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: a cup of coffee + to have dinner.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Yksi kuppi kahvia. Syödä illallista",
+      "items": [
+        "i016",
+        "i212"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: what is your name? + a restaurant + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b057",
+      "target": "Nimeni on... Mikä sinun nimesi on? Ravintola",
+      "items": [
+        "i017",
+        "i213",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"at my place\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"gladly\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"let's meet... / see you...\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"gladly\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "A quick review. Say \"Wednesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Keskiviikko",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"gladly\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"Thursday\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Torstai",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: nice to meet you + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Hauska tavata. Ravintola",
+      "items": [
+        "i019",
+        "i213"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Try to say: I + I'll call you + you.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Minä. Soitan sinulle. Sinä",
+      "items": [
+        "i020",
+        "i214",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons: how do you say \"Friday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Perjantai",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"gladly\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: a friend + let's meet... / see you....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nähdään... Ystävä",
+      "items": [
+        "i022",
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: here you are + gladly + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Tässä, ole hyvä. Oikein mielellään. Rouva",
+      "items": [
+        "i023",
+        "i216",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Do you still remember how to say \"beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Olut",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: where are you from? + do you want to...?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Haluatko...? Mistä sinä olet kotoisin?",
+      "items": [
+        "i025",
+        "i209"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try to say: I am from... + with pleasure + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Olen kotoisin... Asun... Mielellään",
+      "items": [
+        "i026",
+        "i210",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"a restaurant\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "A quick review. Say \"salad\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Salaatti",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: in Helsinki + at my place.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Helsingissä. Luonani",
+      "items": [
+        "i028",
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: in London + to have dinner + I speak Finnish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Lontoossa. Syödä illallista. Puhun suomea",
+      "items": [
+        "i029",
+        "i212",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: I speak English + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Puhun englantia. Ravintola",
+      "items": [
+        "i031",
+        "i213"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What was \"dessert\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Jälkiruoka",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: I am Finnish + I'll call you + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b081",
+      "target": "Olen suomalainen. Soitan sinulle. Kaksi",
+      "items": [
+        "i032",
+        "i214",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"I'll call you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: three + let's meet... / see you....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Nähdään... Kolme",
+      "items": [
+        "i034",
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "From earlier lessons: how do you say \"one tea, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Yksi tee, kiitos",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: four + gladly + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Neljä. Oikein mielellään. Viisi",
+      "items": [
+        "i035",
+        "i216",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: one euro + do you want to...?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Haluatko...? Yksi euro",
+      "items": [
+        "i037",
+        "i209"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you still remember how to say \"for you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Sinulle",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Try to say: a newspaper + with pleasure + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Sanomalehti. Mielellään. Postimerkki",
+      "items": [
+        "i038",
+        "i210",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: that's all + at my place.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Siinä kaikki. Luonani",
+      "items": [
+        "i040",
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"let's meet... / see you...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now a new sentence: a cinnamon roll + to have dinner + bread.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Korvapuusti. Syödä illallista. Leipä",
+      "items": [
+        "i041",
+        "i212",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a sweet bun + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Pulla. Ravintola",
+      "items": [
+        "i043",
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"do you want to...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Haluatko...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"with pleasure\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Mielellään",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"at my place\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Luonani",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"to have dinner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Syödä illallista",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"a restaurant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Ravintola",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I'll call you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Soitan sinulle",
+      "items": [
+        "i214"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"let's meet... / see you...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Nähdään...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"gladly\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Oikein mielellään",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I have a headache\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Päätäni särkee",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the pharmacy\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Apteekki",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"a medicine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Lääke",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the doctor\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Lääkäri",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I need...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Tarvitsen...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"rest\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Lepoa",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I'm not well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Voin huonosti",
+      "items": [
+        "i208"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I am tired\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Olen väsynyt",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"small\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Pieni",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"red\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Punainen",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Liian kallis",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Otan sen",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Koko",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"Tuesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Tiistai",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"Wednesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Keskiviikko",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"Thursday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Torstai",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"Friday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Perjantai",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"beer\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Olut",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"salad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Salaatti",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"dessert\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Jälkiruoka",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Well done. You have finished lesson 27. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1803 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Stor. Lille",
+      "items": [
+        "i193",
+        "i194"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"big\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Stor",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Hvornår?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + big + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Stor. En kaffe, tak",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + big.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Stor",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"small\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"small\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"the port / harbour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"small\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"a return ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "En returbillet",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + small + you're welcome.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Tak. Lille. Selv tak",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: yes + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ja. Stor",
+      "items": [
+        "i007",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"red\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"small\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the beach\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"the pier\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Molen",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + red + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Nej. Rød. Vand",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: a tea, please + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "En te, tak. Stor",
+      "items": [
+        "i010",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"too expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"red\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Båden",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: for you + too expensive + how much does it cost?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b031",
+      "target": "Til dig. For dyr. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"the island\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Øen",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: one more + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "En mere. Stor",
+      "items": [
+        "i013",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"I'll take it\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"let's go!\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Lad os gå!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"I'll take it\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: just a moment + I'll take it + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "Et øjeblik. Jeg tager den. Farvel",
+      "items": [
+        "i014",
+        "i197",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: a cup of coffee + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "En kop kaffe. Stor",
+      "items": [
+        "i016",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"the size\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? + the size + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Jeg hedder... Hvad hedder du? Størrelsen",
+      "items": [
+        "i017",
+        "i198",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"small\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"the fitting room\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"it is raining\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the size.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rart at møde dig. Størrelsen",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I + the fitting room + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg. Prøverummet. Du",
+      "items": [
+        "i020",
+        "i199",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"a gift\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the fitting room\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"a gift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"nice weather\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Skal vi gå?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "En ven. Prøverummet",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here you are + a gift + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Værsgo. En gave. Frue",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"have a good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "God aften",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? + big.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Hvor kommer du fra? Stor",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + small + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jeg kommer fra... Jeg bor i... Lille",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"it is two o'clock\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Klokken er to",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Copenhagen + red.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "København. Rød",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: London + too expensive + I speak Danish.",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "London. For dyr. Jeg taler dansk",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"I'll take it\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: I speak English + I'll take it.",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Jeg taler engelsk. Jeg tager den",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Allerede",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: I am Danish + the size + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg er dansker. Størrelsen. To",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Prøverummet",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + a gift + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Fire. En gave. Fem",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Ost",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one krone + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "En krone. Stor",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + small + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "En avis. Lille. Et frimærke",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"chocolate\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Chokolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + red.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Det er alt. Rød",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a bread roll + too expensive + a loaf of bread.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Et rundstykke. For dyr. Et brød",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a cinnamon roll + I'll take it.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "En kanelsnegl. Jeg tager den",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"vegetables\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Grøntsager",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + the size + one / a (common gender).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Jeg tager... Størrelsen. En",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: one / a (neuter) + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Et. Prøverummet",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it tastes good + a gift + very fresh.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Det smager godt. En gave. Meget frisk",
+      "items": [
+        "i047",
+        "i200",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Godaften. Stor",
+      "items": [
+        "i049",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"big\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"small\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"red\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a gift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"at what time?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hvornår?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the port / harbour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a return ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "En returbillet",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the pier\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Molen",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Båden",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Øen",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"let's go!\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Lad os gå!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is raining\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"nice weather\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Skal vi gå?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "God aften",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Klokken er to",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Allerede",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ost",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Chokolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Grøntsager",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 25. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

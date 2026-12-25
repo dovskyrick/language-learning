@@ -1,0 +1,1702 @@
+{
+  "lesson": 3,
+  "title": "Meeting someone at the next table",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Meeting someone at the next table: names, nice to meet you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"what is your name?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello + what is your name?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Hei. Mikä sinun nimesi on?",
+      "items": [
+        "i001",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"what is your name?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"what is your name?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"one tea, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Yksi tee, kiitos",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good day / hello + what is your name? + one coffee, please.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Hyvää päivää. Mikä sinun nimesi on? Yksi kahvi, kiitos",
+      "items": [
+        "i002",
+        "i017",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + what is your name?.",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Haluaisin kahvin. Mikä sinun nimesi on?",
+      "items": [
+        "i004",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my name is...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"what is your name?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"my name is...\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"for you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Sinulle",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"my name is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: thank you + my name is... + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Nimeni on... Kiitos. Ole hyvä",
+      "items": [
+        "i005",
+        "i018",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: yes + what is your name?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Kyllä. Mikä sinun nimesi on?",
+      "items": [
+        "i007",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"nice to meet you\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "A quick review. Say \"how much does it cost?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Paljonko se maksaa?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Try to say: no + nice to meet you + water (some water).",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "Ei. Hauska tavata. Vettä",
+      "items": [
+        "i008",
+        "i019",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: one more + what is your name?.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "Yksi lisää. Mikä sinun nimesi on?",
+      "items": [
+        "i013",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "This is how you say \"I\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "What was \"one more\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Yksi lisää",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"nice to meet you\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"I\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"I\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Now a new sentence: just a moment + I + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Hetkinen. Minä. Näkemiin",
+      "items": [
+        "i014",
+        "i020",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: a cup of coffee + what is your name?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b030",
+      "target": "Yksi kuppi kahvia. Mikä sinun nimesi on?",
+      "items": [
+        "i016",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "To say \"you\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "From earlier lessons: how do you say \"just a moment\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Hetkinen",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "What's the word for \"I\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"you\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try to say: hello + you + good day / hello.",
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "target": "Hei. Sinä. Hyvää päivää",
+      "items": [
+        "i001",
+        "i021",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Put it together: one coffee, please + what is your name?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b037",
+      "target": "Yksi kahvi, kiitos. Mikä sinun nimesi on?",
+      "items": [
+        "i003",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Here is how to say \"a friend\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "vä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "tävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Tell me: \"you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "How do you say \"what is your name?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "What's the word for \"a friend\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"a friend\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Do you still remember how to say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Näkemiin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "A quick review. Say \"a cup of coffee\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Yksi kuppi kahvia",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Now a new sentence: I would like a coffee + a friend + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "Haluaisin kahvin. Ystävä. Kiitos",
+      "items": [
+        "i004",
+        "i022",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Listen, then repeat: \"here you are\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Say \"my name is...\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Tell me: \"a friend\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "What's the word for \"here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "What was \"water (some water)\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Vettä",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Now build a new sentence: you're welcome / here you are + a friend.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Ole hyvä. Ystävä",
+      "items": [
+        "i006",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Try to say: yes + here you are + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b053",
+      "target": "Kyllä. Tässä, ole hyvä. Ei",
+      "items": [
+        "i007",
+        "i023",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "This is how you say \"madam / Mrs\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"here you are\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"madam / Mrs\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"madam / Mrs\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "From earlier lessons: how do you say \"good day / hello\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Hyvää päivää",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Put it together: one tea, please + here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b060",
+      "target": "Yksi tee, kiitos. Tässä, ole hyvä",
+      "items": [
+        "i010",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now a new sentence: for you + madam / Mrs + how much does it cost?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b061",
+      "target": "Sinulle. Rouva. Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i024",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: hello + what is your name?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Hei. Mikä sinun nimesi on?",
+      "items": [
+        "i001",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What's the word for \"I\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you remember how to say \"madam / Mrs\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Do you still remember how to say \"one coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Yksi kahvi, kiitos",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: I would like a coffee + my name is... + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Nimeni on... Haluaisin kahvin. Kiitos",
+      "items": [
+        "i004",
+        "i018",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: you're welcome / here you are + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Ole hyvä. Hauska tavata",
+      "items": [
+        "i006",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: yes + I + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Kyllä. Minä. Ei",
+      "items": [
+        "i007",
+        "i020",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: water (some water) + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Vettä. Sinä",
+      "items": [
+        "i009",
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say \"you\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "A quick review. Say \"I would like a coffee\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Haluaisin kahvin",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: one tea, please + a friend + for you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Yksi tee, kiitos. Ystävä. Sinulle",
+      "items": [
+        "i010",
+        "i022",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: how much does it cost? + here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b073",
+      "target": "Paljonko se maksaa? Tässä, ole hyvä",
+      "items": [
+        "i012",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: one more + madam / Mrs + just a moment.",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Yksi lisää. Rouva. Hetkinen",
+      "items": [
+        "i013",
+        "i024",
+        "i014"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: goodbye + what is your name?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Näkemiin. Mikä sinun nimesi on?",
+      "items": [
+        "i015",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try to say: a cup of coffee + my name is... + hello.",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Nimeni on... Yksi kuppi kahvia. Hei",
+      "items": [
+        "i016",
+        "i018",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "What was \"thank you\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Kiitos",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Tell me: \"a friend\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: good day / hello + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Hyvää päivää. Hauska tavata",
+      "items": [
+        "i002",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: one coffee, please + I + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Yksi kahvi, kiitos. Minä. Ole hyvä",
+      "items": [
+        "i003",
+        "i020",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: yes + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Kyllä. Sinä",
+      "items": [
+        "i007",
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: no + a friend + water (some water).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Ei. Ystävä. Vettä",
+      "items": [
+        "i008",
+        "i022",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From earlier lessons: how do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Ole hyvä",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: one tea, please + here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Yksi tee, kiitos. Tässä, ole hyvä",
+      "items": [
+        "i010",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "How do you say \"here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: for you + madam / Mrs + how much does it cost?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Sinulle. Rouva. Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i024",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: one more + what is your name?.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Yksi lisää. Mikä sinun nimesi on?",
+      "items": [
+        "i013",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Try to say: just a moment + my name is... + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Nimeni on... Hetkinen. Näkemiin",
+      "items": [
+        "i014",
+        "i018",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: a cup of coffee + nice to meet you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Yksi kuppi kahvia. Hauska tavata",
+      "items": [
+        "i016",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: hello + I + good day / hello.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Hei. Minä. Hyvää päivää",
+      "items": [
+        "i001",
+        "i020",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: one coffee, please + you.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Yksi kahvi, kiitos. Sinä",
+      "items": [
+        "i003",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"what is your name?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hauska tavata",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Minä",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sinä",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a friend\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ystävä",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tässä, ole hyvä",
+      "items": [
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"madam / Mrs\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one tea, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi tee, kiitos",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"for you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sinulle",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"how much does it cost?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Paljonko se maksaa?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi lisää",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"just a moment\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hetkinen",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"goodbye\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Näkemiin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a cup of coffee\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi kuppi kahvia",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"water (some water)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Vettä",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good day / hello\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hyvää päivää",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one coffee, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi kahvi, kiitos",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I would like a coffee\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Haluaisin kahvin",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Kiitos",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"you're welcome / here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ole hyvä",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 3. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

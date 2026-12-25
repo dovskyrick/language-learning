@@ -1,0 +1,1692 @@
+{
+  "lesson": 29,
+  "title": "On the phone",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: On the phone: call me, my number, later, see you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"call me\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + call me.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Ring til mig",
+      "items": [
+        "i001",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"call me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"call me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"maybe\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Måske",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + call me + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Ring til mig. En kaffe, tak",
+      "items": [
+        "i002",
+        "i225",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"I will go / I'm leaving\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg tager af sted",
+      "items": [
+        "i217"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my number\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like a coffee + call me.",
+      "pause": 8
+    },
+    {
+      "beat": "b011",
+      "target": "Jeg vil gerne have en kaffe. Ring til mig",
+      "items": [
+        "i004",
+        "i225"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b012",
+      "say": "Do you remember how to say \"call me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Say \"my number\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"my number\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"I want to see...\".",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Jeg vil gerne se...",
+      "items": [
+        "i218"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + my number + you're welcome.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Tak. Mit nummer. Selv tak",
+      "items": [
+        "i005",
+        "i226",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"I'll call you back\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"I have to go home\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Jeg skal hjem",
+      "items": [
+        "i219"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"my number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"I'll call you back\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"I'll call you back\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "From earlier lessons: how do you say \"the museum\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Museet",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: yes + my number.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Ja. Mit nummer",
+      "items": [
+        "i007",
+        "i226"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + I'll call you back + water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Nej. Jeg ringer tilbage. Vand",
+      "items": [
+        "i008",
+        "i227",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"in an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"I'll call you back\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"in an hour\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"the park\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Parken",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"an exhibition\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "En udstilling",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: a tea, please + I'll call you back.",
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "target": "En te, tak. Jeg ringer tilbage",
+      "items": [
+        "i010",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: for you + in an hour + how much does it cost?.",
+      "pause": 8
+    },
+    {
+      "beat": "b032",
+      "target": "Til dig. Om en time. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i228",
+        "i012"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"see you later\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"soon\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Snart",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"see you later\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"a good idea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "En god ide",
+      "items": [
+        "i216"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + in an hour.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "En mere. Om en time",
+      "items": [
+        "i013",
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: just a moment + see you later + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b040",
+      "target": "Et øjeblik. Vi ses senere. Farvel",
+      "items": [
+        "i014",
+        "i229",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"hello (on the phone)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"call me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"hello (on the phone)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"hello (on the phone)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"do you want to...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Vil du...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick review. Say \"with pleasure\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Med fornøjelse",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: a cup of coffee + see you later.",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "En kop kaffe. Vi ses senere",
+      "items": [
+        "i016",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"who is speaking?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"my number\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"hello (on the phone)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"at my place\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Hjemme hos mig",
+      "items": [
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "From earlier lessons: how do you say \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Spise middag",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now a new sentence: what is your name? + see you later + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b056",
+      "target": "Jeg hedder... Hvad hedder du? Vi ses senere",
+      "items": [
+        "i017",
+        "i229",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "This is how you say \"a message\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"I'll call you back\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"who is speaking?\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"a message\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "How do you say \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"the pier\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Molen",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "A quick review. Say \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Båden",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + see you later.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b064",
+      "target": "Rart at møde dig. Vi ses senere",
+      "items": [
+        "i019",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: I + hello (on the phone) + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Jeg. Hallo. Du",
+      "items": [
+        "i020",
+        "i230",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Do you remember how to say \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"the island\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Øen",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend + who is speaking?.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "En ven. Hvem taler?",
+      "items": [
+        "i022",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here you are + a message + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Værsgo. En besked. Frue",
+      "items": [
+        "i023",
+        "i232",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons: how do you say \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Lad os gå!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: where are you from? + call me.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Hvor kommer du fra? Ring til mig",
+      "items": [
+        "i025",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: I am from... + my number + I live in....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b073",
+      "target": "Jeg kommer fra... Jeg bor i... Mit nummer",
+      "items": [
+        "i026",
+        "i226",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"see you later\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Do you still remember how to say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Familien",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Copenhagen + I'll call you back.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "København. Jeg ringer tilbage",
+      "items": [
+        "i028",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: London + in an hour + I speak Danish.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b077",
+      "target": "London. Om en time. Jeg taler dansk",
+      "items": [
+        "i029",
+        "i228",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: I speak English + see you later.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg taler engelsk. Vi ses senere",
+      "items": [
+        "i031",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "A quick review. Say \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: I am Danish + hello (on the phone) + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Jeg er dansker. Hallo. To",
+      "items": [
+        "i032",
+        "i230",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: three + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tre. Hvem taler?",
+      "items": [
+        "i034",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"hello (on the phone)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"my husband\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Min mand",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + a message + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Fire. En besked. Fem",
+      "items": [
+        "i035",
+        "i232",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one krone + call me.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "En krone. Ring til mig",
+      "items": [
+        "i037",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: a newspaper + my number + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "En avis. Mit nummer. Et frimærke",
+      "items": [
+        "i038",
+        "i226",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "From earlier lessons: how do you say \"I am Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: that's all + I'll call you back.",
+      "pause": 6
+    },
+    {
+      "beat": "b088",
+      "target": "Det er alt. Jeg ringer tilbage",
+      "items": [
+        "i040",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "How do you say \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: a bread roll + in an hour + a loaf of bread.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b090",
+      "target": "Et rundstykke. Om en time. Et brød",
+      "items": [
+        "i041",
+        "i228",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Do you still remember how to say \"where are you from?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a cinnamon roll + see you later.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "En kanelsnegl. Vi ses senere",
+      "items": [
+        "i043",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: I'll take... + hello (on the phone) + one / a (common gender).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Jeg tager... Hallo. En",
+      "items": [
+        "i044",
+        "i230",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: one / a (neuter) + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et. Hvem taler?",
+      "items": [
+        "i046",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a new sentence: it tastes good + a message + very fresh.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b095",
+      "target": "Det smager godt. En besked. Meget frisk",
+      "items": [
+        "i047",
+        "i232",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"call me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Ring til mig",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"my number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Mit nummer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I'll call you back\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg ringer tilbage",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"in an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Om en time",
+      "items": [
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"see you later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Vi ses senere",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"hello (on the phone)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Hallo",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"who is speaking?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Hvem taler?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"a message\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "En besked",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"maybe\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Måske",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I will go / I'm leaving\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg tager af sted",
+      "items": [
+        "i217"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I want to see...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg vil gerne se...",
+      "items": [
+        "i218"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I have to go home\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg skal hjem",
+      "items": [
+        "i219"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the museum\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Museet",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the park\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Parken",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"an exhibition\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "En udstilling",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Snart",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"a good idea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "En god ide",
+      "items": [
+        "i216"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"do you want to...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Vil du...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "Well done. You have finished lesson 29. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

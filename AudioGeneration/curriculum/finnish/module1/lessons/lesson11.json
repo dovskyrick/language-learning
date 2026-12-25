@@ -1,0 +1,1826 @@
+{
+  "lesson": 11,
+  "title": "Taking the tram",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Taking the tram: a ticket, to the centre, which stop. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"the tram\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "nu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "vaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "ovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "tiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "From earlier lessons: how do you say \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Okei",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"the tram\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"the tram\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Now build a new sentence: hello + the tram.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Hei. Raitiovaunu",
+      "items": [
+        "i001",
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good day / hello + the tram + one coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Hyvää päivää. Raitiovaunu. Yksi kahvi, kiitos",
+      "items": [
+        "i002",
+        "i081",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"that's good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Se on hyvä",
+      "items": [
+        "i075"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the town centre\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "ta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "kusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"the tram\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"the town centre\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick review. Say \"sorry / too bad\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Harmi",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Put it together: I would like a coffee + the tram.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Haluaisin kahvin. Raitiovaunu",
+      "items": [
+        "i004",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"good\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Hyvä",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: thank you + the town centre + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Kiitos. Keskusta. Ole hyvä",
+      "items": [
+        "i005",
+        "i082",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"a ticket\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "pu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "lippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "kalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons: how do you say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Nyt",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: yes + the town centre.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Kyllä. Keskusta",
+      "items": [
+        "i007",
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Do you still remember how to say \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Tänään",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try to say: no + a ticket + water (some water).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ei. Matkalippu. Vettä",
+      "items": [
+        "i008",
+        "i083",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"which stop?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"a ticket\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick review. Say \"tomorrow\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Huomenna",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one tea, please + a ticket.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Yksi tee, kiitos. Matkalippu",
+      "items": [
+        "i010",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: for you + which stop? + how much does it cost?.",
+      "pause": 6
+    },
+    {
+      "beat": "b032",
+      "target": "Sinulle. Mikä pysäkki? Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i084",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"I get on\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What was \"well / okay\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "No niin",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"I get on\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Oikealle",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + which stop?.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Yksi lisää. Mikä pysäkki?",
+      "items": [
+        "i013",
+        "i084"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Tell me: \"the tram\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"I get off\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you still remember how to say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Lähellä",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick review. Say \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Kaukana",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Try to say: just a moment + which stop? + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "Hetkinen. Mikä pysäkki? Näkemiin",
+      "items": [
+        "i014",
+        "i084",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: a cup of coffee + I get on.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Yksi kuppi kahvia. Nousen kyytiin",
+      "items": [
+        "i016",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"the town centre\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Listen, then repeat: \"the next stop\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"the metro\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What's the word for \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: what is your name? + I get on + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b055",
+      "target": "Nimeni on... Mikä sinun nimesi on? Nousen kyytiin",
+      "items": [
+        "i017",
+        "i085",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "From earlier lessons: how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Katu",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: nice to meet you + I get off.",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Hauska tavata. Jään pois",
+      "items": [
+        "i019",
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"is it far?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"the next stop\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Leipä",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I + I get off + you.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Minä. Jään pois. Sinä",
+      "items": [
+        "i020",
+        "i086",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "A quick review. Say \"a sweet bun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Pulla",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: a friend + the next stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Ystävä. Seuraava pysäkki",
+      "items": [
+        "i022",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: here you are + is it far? + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b068",
+      "target": "Tässä, ole hyvä. Onko se kaukana? Rouva",
+      "items": [
+        "i023",
+        "i088",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "What was \"I'll take a cinnamon roll\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Otan korvapuustin",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: where are you from? + the tram.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Mistä sinä olet kotoisin? Raitiovaunu",
+      "items": [
+        "i025",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + the town centre + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Olen kotoisin... Asun... Keskusta",
+      "items": [
+        "i026",
+        "i082",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "From earlier lessons: how do you say \"one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Yksi",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"I get on\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Put it together: in Helsinki + a ticket.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Helsingissä. Matkalippu",
+      "items": [
+        "i028",
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now a new sentence: in London + which stop? + I speak Finnish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Lontoossa. Mikä pysäkki? Puhun suomea",
+      "items": [
+        "i029",
+        "i084",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: I speak English + I get on.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Puhun englantia. Nousen kyytiin",
+      "items": [
+        "i031",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Do you still remember how to say \"good day / hello\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Hyvää päivää",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: I am Finnish + I get off + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Olen suomalainen. Jään pois. Kaksi",
+      "items": [
+        "i032",
+        "i086",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: three + the next stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Kolme. Seuraava pysäkki",
+      "items": [
+        "i034",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "A quick review. Say \"one coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Yksi kahvi, kiitos",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now a new sentence: four + is it far? + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b083",
+      "target": "Neljä. Onko se kaukana? Viisi",
+      "items": [
+        "i035",
+        "i088",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + the tram.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Yksi euro. Raitiovaunu",
+      "items": [
+        "i037",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + the town centre + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Sanomalehti. Keskusta. Postimerkki",
+      "items": [
+        "i038",
+        "i082",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "What was \"I would like a coffee\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Haluaisin kahvin",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: that's all + a ticket.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Siinä kaikki. Matkalippu",
+      "items": [
+        "i040",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: a cinnamon roll + which stop? + fresh.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Korvapuusti. Mikä pysäkki? Tuore",
+      "items": [
+        "i041",
+        "i084",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "How do you say \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: it is good + I get on.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "Se on hyvää. Nousen kyytiin",
+      "items": [
+        "i047",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: very fresh + I get off + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Erittäin tuore. Jään pois. Hyvää iltaa",
+      "items": [
+        "i048",
+        "i086",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the tram\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I get on\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the next stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Okei",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"that's good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Se on hyvä",
+      "items": [
+        "i075"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"sorry / too bad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Harmi",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hyvä",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nyt",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tänään",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Huomenna",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"well / okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "No niin",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Oikealle",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Lähellä",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Kaukana",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Katu",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Leipä",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a sweet bun\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Pulla",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I'll take a cinnamon roll\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Otan korvapuustin",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good day / hello\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hyvää päivää",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one coffee, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi kahvi, kiitos",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 11. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

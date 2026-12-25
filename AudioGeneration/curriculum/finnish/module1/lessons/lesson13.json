@@ -1,0 +1,1816 @@
+{
+  "lesson": 13,
+  "title": "Numbers six to ten, giving a phone number",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Numbers six to ten, giving a phone number. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"six\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hei. Kuusi",
+      "items": [
+        "i001",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good day / hello + six + one coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Hyvää päivää. Kuusi. Yksi kahvi, kiitos",
+      "items": [
+        "i002",
+        "i097",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Haluaisin kahvin. Kuusi",
+      "items": [
+        "i004",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"seven\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "män",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "semän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"seven\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"noon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + seven + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Kiitos. Seitsemän. Ole hyvä",
+      "items": [
+        "i005",
+        "i098",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "What was \"later\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"eight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "san",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "deksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons: how do you say \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: yes + seven.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Kyllä. Seitsemän",
+      "items": [
+        "i007",
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + eight + water (some water).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Ei. Kahdeksan. Vettä",
+      "items": [
+        "i008",
+        "i099",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"nine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "sän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "deksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"eight\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"nine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one tea, please + eight.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Yksi tee, kiitos. Kahdeksan",
+      "items": [
+        "i010",
+        "i099"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: for you + nine + how much does it cost?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b032",
+      "target": "Sinulle. Yhdeksän. Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i100",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"ten\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "nen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "menen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"ten\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"one hour\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"ten\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me: \"six\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons: how do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Now build a new sentence: one more + nine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Yksi lisää. Yhdeksän",
+      "items": [
+        "i013",
+        "i100"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"zero\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"ten\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you still remember how to say \"the tram\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick review. Say \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Say \"seven\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: just a moment + nine + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Hetkinen. Yhdeksän. Näkemiin",
+      "items": [
+        "i014",
+        "i100",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"my phone number\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"zero\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What was \"a ticket\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: a cup of coffee + nine.",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Yksi kuppi kahvia. Yhdeksän",
+      "items": [
+        "i016",
+        "i100"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "From earlier lessons: how do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Do you remember how to say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "This is how you say \"what is your number?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"my phone number\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"what is your number?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Do you still remember how to say \"I am looking for the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Etsin hotellia",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "How do you say \"what is your number?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now a new sentence: what is your name? + nine + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b062",
+      "target": "Nimeni on... Mikä sinun nimesi on? Yhdeksän",
+      "items": [
+        "i017",
+        "i100",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Now build a new sentence: nice to meet you + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Hauska tavata. Kymmenen",
+      "items": [
+        "i019",
+        "i101"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "A quick review. Say \"where is the hotel?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Missä on hotelli?",
+      "items": [
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: I + zero + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Minä. Nolla. Sinä",
+      "items": [
+        "i020",
+        "i102",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Do you remember how to say \"what is your number?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"where is the bus stop?\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Missä on bussipysäkki?",
+      "items": [
+        "i058"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend + my phone number.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Ystävä. Puhelinnumeroni",
+      "items": [
+        "i022",
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here you are + what is your number? + madam / Mrs.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b070",
+      "target": "Tässä, ole hyvä. Mikä sinun numerosi on? Rouva",
+      "items": [
+        "i023",
+        "i104",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: where are you from? + six.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Mistä sinä olet kotoisin? Kuusi",
+      "items": [
+        "i025",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons: how do you say \"where is the square?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Missä on aukio?",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: I am from... + seven + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Olen kotoisin... Asun... Seitsemän",
+      "items": [
+        "i026",
+        "i098",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"ten\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Put it together: in Helsinki + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Helsingissä. Kahdeksan",
+      "items": [
+        "i028",
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now a new sentence: in London + nine + I speak Finnish.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Lontoossa. Yhdeksän. Puhun suomea",
+      "items": [
+        "i029",
+        "i100",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Do you still remember how to say \"madam / Mrs\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: I speak English + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Puhun englantia. Kymmenen",
+      "items": [
+        "i031",
+        "i101"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: I am Finnish + zero + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Olen suomalainen. Nolla. Kaksi",
+      "items": [
+        "i032",
+        "i102",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: three + my phone number.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Kolme. Puhelinnumeroni",
+      "items": [
+        "i034",
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"zero\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "A quick review. Say \"what is your name?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now a new sentence: four + what is your number? + five.",
+      "pause": 6
+    },
+    {
+      "beat": "b083",
+      "target": "Neljä. Mikä sinun numerosi on? Viisi",
+      "items": [
+        "i035",
+        "i104",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Yksi euro. Kuusi",
+      "items": [
+        "i037",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"my name is...\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: a newspaper + seven + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Sanomalehti. Seitsemän. Postimerkki",
+      "items": [
+        "i038",
+        "i098",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: that's all + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Siinä kaikki. Kahdeksan",
+      "items": [
+        "i040",
+        "i099"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: a cinnamon roll + nine + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Korvapuusti. Yhdeksän. Leipä",
+      "items": [
+        "i041",
+        "i100",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: a sweet bun + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Pulla. Kymmenen",
+      "items": [
+        "i043",
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"eight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Kahdeksan",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"nine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Yhdeksän",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"ten\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Kymmenen",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"my phone number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"what is your number?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"what time is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"noon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"one hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"the tram\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"I am looking for the hotel\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Etsin hotellia",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"where is the hotel?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Missä on hotelli?",
+      "items": [
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"where is the bus stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Missä on bussipysäkki?",
+      "items": [
+        "i058"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"where is the square?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Missä on aukio?",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"madam / Mrs\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Rouva",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"what is your name?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Mikä sinun nimesi on?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Nimeni on...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Well done. You have finished lesson 13. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

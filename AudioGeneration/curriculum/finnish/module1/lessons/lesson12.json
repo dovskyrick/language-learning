@@ -1,0 +1,1831 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"what time is it?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Hei. Mitä kello on?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good day / hello + what time is it? + one coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Hyvää päivää. Mitä kello on? Yksi kahvi, kiitos",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Haluaisin kahvin. Mitä kello on?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"noon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "vä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "päivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "kipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"noon\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"noon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"the next stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + noon + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Kiitos. Keskipäivä. Ole hyvä",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "What was \"is it far?\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"later\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "min",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "hemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "öhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons: how do you say \"the tram\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: yes + noon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Kyllä. Keskipäivä",
+      "items": [
+        "i007",
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + later + water (some water).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Ei. Myöhemmin. Vettä",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"tonight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you still remember how to say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"later\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one tea, please + later.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Yksi tee, kiitos. Myöhemmin",
+      "items": [
+        "i010",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: for you + tonight + how much does it cost?.",
+      "pause": 6
+    },
+    {
+      "beat": "b032",
+      "target": "Sinulle. Tänä iltana. Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"this morning\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"which stop?\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"this morning\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Hyvä",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + tonight.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Yksi lisää. Tänä iltana",
+      "items": [
+        "i013",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Tell me: \"what time is it?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"in the evening\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "la",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "lalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you still remember how to say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Nyt",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick review. Say \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Tänään",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Try to say: just a moment + tonight + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "Hetkinen. Tänä iltana. Näkemiin",
+      "items": [
+        "i014",
+        "i092",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"noon\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"one hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"one hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What was \"tomorrow\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Huomenna",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"one hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: a cup of coffee + tonight.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b054",
+      "target": "Yksi kuppi kahvia. Tänä iltana",
+      "items": [
+        "i016",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: what is your name? + this morning + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b055",
+      "target": "Nimeni on... Mikä sinun nimesi on? Tänä aamuna",
+      "items": [
+        "i017",
+        "i093",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "This is how you say \"two o'clock\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"one hour\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "From earlier lessons: how do you say \"well / okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "No niin",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"so-so / quite good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Ihan hyvää",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Now build a new sentence: nice to meet you + this morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Hauska tavata. Tänä aamuna",
+      "items": [
+        "i019",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I + in the evening + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Minä. Illalla. Sinä",
+      "items": [
+        "i020",
+        "i094",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you remember how to say \"two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "A quick review. Say \"and you?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Entä sinulle?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Put it together: a friend + one hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Ystävä. Yksi tunti",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "What was \"thank you very much\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Kiitos paljon",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here you are + two o'clock + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Tässä, ole hyvä. Kello kaksi. Rouva",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: where are you from? + what time is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Mistä sinä olet kotoisin? Mitä kello on?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + noon + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Olen kotoisin... Asun... Keskipäivä",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"this morning\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "From earlier lessons: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Nähdään pian",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Put it together: in Helsinki + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Helsingissä. Myöhemmin",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now a new sentence: in London + tonight + I speak Finnish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Lontoossa. Tänä iltana. Puhun suomea",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: I speak English + this morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Puhun englantia. Tänä aamuna",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Do you still remember how to say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Yksi lisää",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: I am Finnish + in the evening + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Olen suomalainen. Illalla. Kaksi",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: three + one hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Kolme. Yksi tunti",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Tell me: \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "A quick review. Say \"just a moment\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Hetkinen",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Now a new sentence: four + two o'clock + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Neljä. Kello kaksi. Viisi",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Yksi euro. Mitä kello on?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + noon + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Sanomalehti. Keskipäivä. Postimerkki",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "What was \"goodbye\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Näkemiin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: that's all + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Siinä kaikki. Myöhemmin",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "How do you say \"one hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: a cinnamon roll + tonight + bread.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Korvapuusti. Tänä iltana. Leipä",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: a sweet bun + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Pulla. Tänä aamuna",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take a cinnamon roll + in the evening + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Otan korvapuustin. Illalla. Yksi",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"what time is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mitä kello on?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"noon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Keskipäivä",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Myöhemmin",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tänä iltana",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tänä aamuna",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Illalla",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi tunti",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Kello kaksi",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I get on\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nousen kyytiin",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Jään pois",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the next stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Seuraava pysäkki",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Onko se kaukana?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the tram\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Raitiovaunu",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Keskusta",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Matkalippu",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mikä pysäkki?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hyvä",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nyt",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tänään",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Huomenna",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"well / okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "No niin",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"so-so / quite good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ihan hyvää",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"and you?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Entä sinulle?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Kiitos paljon",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nähdään pian",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Yksi lisää",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"just a moment\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hetkinen",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"goodbye\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Näkemiin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 12. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

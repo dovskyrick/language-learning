@@ -1,0 +1,1715 @@
+{
+  "lesson": 7,
+  "title": "Times of day",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Times of day: good morning, good evening, how are you, so-so. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg har det godt. Og dig?",
+      "items": [
+        "i052",
+        "i054"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"good evening\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Godaften",
+      "items": [
+        "i001",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"one / a (neuter)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Et",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + good evening + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Godaften. En kaffe, tak",
+      "items": [
+        "i002",
+        "i049",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + good evening.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Godaften",
+      "items": [
+        "i004",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"good night\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"good night\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it tastes good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Det smager godt",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"good night\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: thank you + good night + you're welcome.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Tak. Godnat. Selv tak",
+      "items": [
+        "i005",
+        "i050",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick review. Say \"very fresh\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Meget frisk",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: yes + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ja. Godaften",
+      "items": [
+        "i007",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"how are you?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"how are you?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a bread roll\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Et rundstykke",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"how are you?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: no + how are you? + water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Nej. Hvordan går det? Vand",
+      "items": [
+        "i008",
+        "i051",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: a tea, please + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "En te, tak. Godaften",
+      "items": [
+        "i010",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"I'm well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "From earlier lessons: how do you say \"a loaf of bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Et brød",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"how are you?\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"I'm well\".",
+      "pause": 5
+    },
+    {
+      "beat": "b028",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"I'm well\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: for you + I'm well + how much does it cost?.",
+      "pause": 8
+    },
+    {
+      "beat": "b030",
+      "target": "Til dig. Jeg har det godt. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i052",
+        "i012"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "say": "Do you still remember how to say \"a cinnamon roll\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "En kanelsnegl",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: one more + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "En mere. Godaften",
+      "items": [
+        "i013",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"so-so\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"I'm well\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick review. Say \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jeg tager...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"so-so\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: just a moment + so-so + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Et øjeblik. Sådan da. Farvel",
+      "items": [
+        "i014",
+        "i053",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Put it together: a cup of coffee + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "En kop kaffe. Godaften",
+      "items": [
+        "i016",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Here is how to say \"and you?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Tell me: \"good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the word for \"and you?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"and you?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What was \"one / a (common gender)\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "En",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Now a new sentence: what is your name? + and you? + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Jeg hedder... Hvad hedder du? Og dig?",
+      "items": [
+        "i017",
+        "i054",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons: how do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "En avis",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Listen, then repeat: \"thank you very much\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"good night\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Tell me: \"and you?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the word for \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Et frimærke",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + and you?.",
+      "pause": 6
+    },
+    {
+      "beat": "b054",
+      "target": "Rart at møde dig. Og dig?",
+      "items": [
+        "i019",
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I + thank you very much + you.",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Jeg. Mange tak. Du",
+      "items": [
+        "i020",
+        "i055",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "This is how you say \"see you soon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"how are you?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"thank you very much\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me: \"see you soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "A quick review. Say \"that's all\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Det er alt",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "En ven. Mange tak",
+      "items": [
+        "i022",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"two\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "To",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here you are + see you soon + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Værsgo. Vi ses snart. Frue",
+      "items": [
+        "i023",
+        "i056",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What's the word for \"I'm well\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Do you remember how to say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: where are you from? + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Hvor kommer du fra? Godaften",
+      "items": [
+        "i025",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons: how do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Tre",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: I am from... + good night + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Jeg kommer fra... Jeg bor i... Godnat",
+      "items": [
+        "i026",
+        "i050",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: Copenhagen + how are you?.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "København. Hvordan går det?",
+      "items": [
+        "i028",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: London + I'm well + I speak Danish.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "London. Jeg har det godt. Jeg taler dansk",
+      "items": [
+        "i029",
+        "i052",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: I speak English + so-so.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Jeg taler engelsk. Sådan da",
+      "items": [
+        "i031",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say \"so-so\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"just a moment\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: I am Danish + and you? + four.",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "Jeg er dansker. Og dig? Fire",
+      "items": [
+        "i032",
+        "i054",
+        "i035"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: five + thank you very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Fem. Mange tak",
+      "items": [
+        "i036",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: one krone + see you soon + hello / hi.",
+      "pause": 6
+    },
+    {
+      "beat": "b077",
+      "target": "En krone. Vi ses snart. Hej",
+      "items": [
+        "i037",
+        "i056",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick review. Say \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: good morning + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Godmorgen. Godaften",
+      "items": [
+        "i002",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Tell me: \"and you?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: a coffee, please + good night + I would like a coffee.",
+      "pause": 8
+    },
+    {
+      "beat": "b081",
+      "target": "En kaffe, tak. Godnat. Jeg vil gerne have en kaffe",
+      "items": [
+        "i003",
+        "i050",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: thank you + how are you?.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Tak. Hvordan går det?",
+      "items": [
+        "i005",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"a cup of coffee\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: you're welcome + I'm well + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Selv tak. Jeg har det godt. Ja",
+      "items": [
+        "i006",
+        "i052",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: no + so-so.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Nej. Sådan da",
+      "items": [
+        "i008",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: water + and you? + a tea, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Vand. Og dig? En te, tak",
+      "items": [
+        "i009",
+        "i054",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "How do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons: how do you say \"water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: for you + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Til dig. Mange tak",
+      "items": [
+        "i011",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: how much does it cost? + see you soon + one more.",
+      "pause": 8
+    },
+    {
+      "beat": "b090",
+      "target": "Hvor meget koster det? Vi ses snart. En mere",
+      "items": [
+        "i012",
+        "i056",
+        "i013"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: what is your name? + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Hvad hedder du? Godaften",
+      "items": [
+        "i017",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: my name is... + good night + nice to meet you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "Jeg hedder... Godnat. Rart at møde dig",
+      "items": [
+        "i018",
+        "i050",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: I + how are you?.",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Jeg. Hvordan går det?",
+      "items": [
+        "i020",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Godaften",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good night\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Godnat",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"how are you?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hvordan går det?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg har det godt",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sådan da",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"and you?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Og dig?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mange tak",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one / a (neuter)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it tastes good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Det smager godt",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"very fresh\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Meget frisk",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a bread roll\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et rundstykke",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a loaf of bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et brød",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a cinnamon roll\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En kanelsnegl",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg tager...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one / a (common gender)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En avis",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et frimærke",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Det er alt",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "To",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tre",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"just a moment\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 7. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

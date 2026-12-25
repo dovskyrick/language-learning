@@ -1,0 +1,1627 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Ordering more: water, a tea for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"water\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Vand",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Try to say: good morning + water + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b007",
+      "target": "Godmorgen. Vand. En kaffe, tak",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "From earlier lessons: how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Ja",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Vand",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"a tea, please\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"a tea, please\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Now a new sentence: thank you + a tea, please + you're welcome.",
+      "pause": 6
+    },
+    {
+      "beat": "b013",
+      "target": "Tak. En te, tak. Selv tak",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"a tea, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: no + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Nej. Vand",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: hello / hi + a tea, please + good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Hej. En te, tak. Godmorgen",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"for you\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "How do you say \"a tea, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What's the word for \"for you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you still remember how to say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Nej",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"for you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Put it together: a coffee, please + water.",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "En kaffe, tak. Vand",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: I would like a coffee + a tea, please + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b023",
+      "target": "Jeg vil gerne have en kaffe. En te, tak. Tak",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "say": "This is how you say \"how much does it cost?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now build a new sentence: you're welcome + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Selv tak. Vand",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"for you\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"how much does it cost?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b027",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"how much does it cost?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b028",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "A quick review. Say \"hello / hi\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Hej",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try to say: yes + a tea, please + good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "Ja. En te, tak. Godmorgen",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "To say \"one more\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Put it together: one more + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "En mere. Vand",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "What's the word for \"how much does it cost?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"one more\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Now a new sentence: a coffee, please + a tea, please + I would like a coffee.",
+      "pause": 8
+    },
+    {
+      "beat": "b036",
+      "target": "En kaffe, tak. En te, tak. Jeg vil gerne have en kaffe",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: thank you + for you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Tak. Til dig",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Here is how to say \"just a moment\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Tell me: \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "How do you say \"water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "What's the word for \"just a moment\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"just a moment\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What was \"good morning\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Godmorgen",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Try to say: you're welcome + a tea, please + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b044",
+      "target": "Selv tak. En te, tak. Ja",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Put it together: no + for you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Nej. Til dig",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Listen, then repeat: \"goodbye\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Say \"just a moment\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Tell me: \"a tea, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the word for \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "From earlier lessons: how do you say \"a coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "En kaffe, tak",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Now a new sentence: hello / hi + a tea, please + I would like a coffee.",
+      "pause": 8
+    },
+    {
+      "beat": "b052",
+      "target": "Hej. En te, tak. Jeg vil gerne have en kaffe",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b053",
+      "say": "Now build a new sentence: thank you + for you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Tak. Til dig",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "This is how you say \"a cup of coffee\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"for you\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"a cup of coffee\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"a cup of coffee\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Do you still remember how to say \"I would like a coffee\"?",
+      "pause": 6
+    },
+    {
+      "beat": "b059",
+      "target": "Jeg vil gerne have en kaffe",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Try to say: you're welcome + a tea, please + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b060",
+      "target": "Selv tak. En te, tak. Ja",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Put it together: no + for you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Nej. Til dig",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now a new sentence: a cup of coffee + how much does it cost? + hello / hi.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b062",
+      "target": "En kop kaffe. Hvor meget koster det? Hej",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What's the word for \"how much does it cost?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Do you remember how to say \"a cup of coffee\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: good morning + one more.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Godmorgen. En mere",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: a coffee, please + just a moment + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "En kaffe, tak. Et øjeblik. Tak",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: you're welcome + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Selv tak. Farvel",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Tak",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: yes + a cup of coffee + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Ja. En kop kaffe. Nej",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say \"one more\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: hello / hi + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Hej. Vand",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: good morning + a tea, please + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Godmorgen. En te, tak. En kaffe, tak",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: I would like a coffee + for you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b073",
+      "target": "Jeg vil gerne have en kaffe. Til dig",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: you're welcome + how much does it cost? + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Selv tak. Hvor meget koster det? Ja",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: no + one more.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Nej. En mere",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try to say: just a moment + goodbye + hello / hi.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Et øjeblik. Farvel. Hej",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Tell me: \"just a moment\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "What was \"you're welcome\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Selv tak",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: good morning + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Godmorgen. Farvel",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: a coffee, please + a cup of coffee + I would like a coffee.",
+      "pause": 8
+    },
+    {
+      "beat": "b080",
+      "target": "En kaffe, tak. En kop kaffe. Jeg vil gerne have en kaffe",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: thank you + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tak. Vand",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: yes + a tea, please + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Ja. En te, tak. Nej",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: hello / hi + for you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Hej. Til dig",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "How do you say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: good morning + how much does it cost? + a coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b085",
+      "target": "Godmorgen. Hvor meget koster det? En kaffe, tak",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: I would like a coffee + one more.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b086",
+      "target": "Jeg vil gerne have en kaffe. En mere",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: thank you + just a moment + you're welcome.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Tak. Et øjeblik. Selv tak",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: yes + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ja. Farvel",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: no + a cup of coffee + hello / hi.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Nej. En kop kaffe. Hej",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: good morning + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Godmorgen. Vand",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "What's the word for \"a cup of coffee\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a tea, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En te, tak",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"for you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Til dig",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"how much does it cost?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hvor meget koster det?",
+      "items": [
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"just a moment\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"goodbye\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a cup of coffee\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"yes\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ja",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nej",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"hello / hi\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hej",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"good morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Godmorgen",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a coffee, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En kaffe, tak",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I would like a coffee\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Jeg vil gerne have en kaffe",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tak",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"you're welcome\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Selv tak",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 2. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1757 @@
+{
+  "lesson": 23,
+  "title": "Weather",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Weather: hot, cold, sun, rain, the sea. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Solen. Regnen",
+      "items": [
+        "i179",
+        "i180"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Havet. Vinden",
+      "items": [
+        "i181",
+        "i182"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"it is hot\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Det er varmt",
+      "items": [
+        "i001",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"Saturday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Lørdag",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + it is hot + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Det er varmt. En kaffe, tak",
+      "items": [
+        "i002",
+        "i177",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + it is hot.",
+      "pause": 8
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Det er varmt",
+      "items": [
+        "i004",
+        "i177"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"it is cold\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"it is cold\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"Sunday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Søndag",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"it is cold\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"the weekend\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Weekenden",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + it is cold + you're welcome.",
+      "pause": 6
+    },
+    {
+      "beat": "b016",
+      "target": "Tak. Det er koldt. Selv tak",
+      "items": [
+        "i005",
+        "i178",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: yes + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Ja. Det er varmt",
+      "items": [
+        "i007",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"the sun\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"the sun\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"Monday\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Mandag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"the sun\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"Tuesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Tirsdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + the sun + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Nej. Solen. Vand",
+      "items": [
+        "i008",
+        "i179",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: a tea, please + it is hot.",
+      "pause": 6
+    },
+    {
+      "beat": "b025",
+      "target": "En te, tak. Det er varmt",
+      "items": [
+        "i010",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the rain\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"the sun\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"the rain\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"Wednesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: for you + the rain + how much does it cost?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b031",
+      "target": "Til dig. Regnen. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i180",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"Thursday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: one more + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "En mere. Det er varmt",
+      "items": [
+        "i013",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"the sea\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"Friday\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"the sea\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: just a moment + the sea + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Et øjeblik. Havet. Farvel",
+      "items": [
+        "i014",
+        "i181",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "En elevator",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: a cup of coffee + it is hot.",
+      "pause": 6
+    },
+    {
+      "beat": "b041",
+      "target": "En kop kaffe. Det er varmt",
+      "items": [
+        "i016",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"it is hot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"the wind\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Badeværelset",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? + the wind + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Jeg hedder... Hvad hedder du? Vinden",
+      "items": [
+        "i017",
+        "i182",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick review. Say \"available / free\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Ledigt",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"it is cold\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"it is raining\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a room\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Et værelse",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the wind.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rart at møde dig. Vinden",
+      "items": [
+        "i019",
+        "i182"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I + it is raining + you.",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg. Det regner. Du",
+      "items": [
+        "i020",
+        "i183",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"the sun\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"nice weather\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"it is raining\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"nice weather\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons: how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Nøglen",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"nice weather\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"in Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "På dansk",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend + it is raining.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "En ven. Det regner",
+      "items": [
+        "i022",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here you are + nice weather + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Værsgo. Godt vejr. Frue",
+      "items": [
+        "i023",
+        "i184",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What's the word for \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick review. Say \"I understand\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Jeg forstår",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"nice weather\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? + it is hot.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Hvor kommer du fra? Det er varmt",
+      "items": [
+        "i025",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: I am from... + it is cold + I live in....",
+      "pause": 8
+    },
+    {
+      "beat": "b071",
+      "target": "Jeg kommer fra... Jeg bor i... Det er koldt",
+      "items": [
+        "i026",
+        "i178",
+        "i027"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"a word\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Et ord",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: Copenhagen + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "København. Solen",
+      "items": [
+        "i028",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: London + the rain + I speak Danish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "London. Regnen. Jeg taler dansk",
+      "items": [
+        "i029",
+        "i180",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say \"the sea\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: I speak English + the sea.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Jeg taler engelsk. Havet",
+      "items": [
+        "i031",
+        "i181"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons: how do you say \"do you speak Danish?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Taler du dansk?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: I am Danish + the wind + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg er dansker. Vinden. To",
+      "items": [
+        "i032",
+        "i182",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Det regner",
+      "items": [
+        "i034",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + nice weather + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Fire. Godt vejr. Fem",
+      "items": [
+        "i035",
+        "i184",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Nul",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one krone + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "En krone. Det er varmt",
+      "items": [
+        "i037",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + it is cold + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "En avis. Det er koldt. Et frimærke",
+      "items": [
+        "i038",
+        "i178",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick review. Say \"my phone number\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Mit telefonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + the sun.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Det er alt. Solen",
+      "items": [
+        "i040",
+        "i179"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a bread roll + the rain + a loaf of bread.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Et rundstykke. Regnen. Et brød",
+      "items": [
+        "i041",
+        "i180",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a cinnamon roll + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "En kanelsnegl. Havet",
+      "items": [
+        "i043",
+        "i181"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"what is your number?\" in Danish?",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Hvad er dit nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + the wind + one / a (common gender).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Jeg tager... Vinden. En",
+      "items": [
+        "i044",
+        "i182",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: one / a (neuter) + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Et. Det regner",
+      "items": [
+        "i046",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it tastes good + nice weather + very fresh.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Det smager godt. Godt vejr. Meget frisk",
+      "items": [
+        "i047",
+        "i184",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Godaften. Det er varmt",
+      "items": [
+        "i049",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is hot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is cold\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det er koldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the sun\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Regnen",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is raining\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"nice weather\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Godt vejr",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Saturday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Lørdag",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Sunday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Søndag",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the weekend\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Weekenden",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Monday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mandag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Tuesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Tirsdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Wednesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Thursday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Friday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "En elevator",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bathroom\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Badeværelset",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"available / free\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ledigt",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Et værelse",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the key\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Nøglen",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in Danish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "På dansk",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg forstår",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Et ord",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you speak Danish?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Taler du dansk?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 23. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

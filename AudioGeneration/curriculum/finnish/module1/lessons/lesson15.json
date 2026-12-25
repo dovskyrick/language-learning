@@ -1,0 +1,1813 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Juusto. Suklaa",
+      "items": [
+        "i116",
+        "i117"
+      ],
+      "pause": 0.4
+    },
+    {
+      "beat": "b002",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"I like cheese\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello + I like cheese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Hei. Pidän juustosta",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"I like cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"I like cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"that one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Tuo",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good day / hello + I like cheese + one coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Hyvää päivää. Pidän juustosta. Yksi kahvi, kiitos",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + I like cheese.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Haluaisin kahvin. Pidän juustosta",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"I don't like fish\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"I like cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"I don't like fish\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Se on kallista",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"I don't like fish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"cheap\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Halpaa",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + I don't like fish + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b016",
+      "target": "Kiitos. En pidä kalasta. Ole hyvä",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: yes + I like cheese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Kyllä. Pidän juustosta",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat: \"very much\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"I don't like fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the market square\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Kauppatori",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons: how do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Omenoita",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + very much + water (some water).",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Ei. Todella paljon. Vettä",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: one tea, please + I like cheese.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Yksi tee, kiitos. Pidän juustosta",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"cheese\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"very much\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me: \"cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Mansikoita",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "How do you say \"cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: for you + cheese + how much does it cost?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Sinulle. Juusto. Paljonko se maksaa?",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick review. Say \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: one more + I like cheese.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Yksi lisää. Pidän juustosta",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To say \"chocolate\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What's the word for \"cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you remember how to say \"chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"this one\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Tämä",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Say \"chocolate\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: just a moment + chocolate + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Hetkinen. Suklaa. Näkemiin",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons: how do you say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: a cup of coffee + I like cheese.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Yksi kuppi kahvia. Pidän juustosta",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"I like cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Here is how to say \"vegetables\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "set",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "nekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "hannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the word for \"vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "A quick review. Say \"what is your number?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Say \"I don't like fish\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Now a new sentence: what is your name? + vegetables + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b050",
+      "target": "Nimeni on... Mikä sinun nimesi on? Vihannekset",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Listen, then repeat: \"meat\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me: \"vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "How do you say \"meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"six\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "What's the word for \"meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + vegetables.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Hauska tavata. Vihannekset",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "From earlier lessons: how do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "This is how you say \"fish\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"meat\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Tell me: \"fish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Nyt",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I + vegetables + you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Minä. Vihannekset. Sinä",
+      "items": [
+        "i020",
+        "i118",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend + meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Ystävä. Liha",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "A quick review. Say \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Tänään",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: here you are + fish + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b068",
+      "target": "Tässä, ole hyvä. Kala. Rouva",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Do you remember how to say \"fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: where are you from? + I like cheese.",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Mistä sinä olet kotoisin? Pidän juustosta",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "What was \"tomorrow\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Huomenna",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: I am from... + I don't like fish + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "target": "Olen kotoisin... Asun... En pidä kalasta",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: in Helsinki + very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Helsingissä. Todella paljon",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"chocolate\" in Finnish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: in London + cheese + I speak Finnish.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Lontoossa. Juusto. Puhun suomea",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons: how do you say \"well / okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "No niin",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: I speak English + chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Puhun englantia. Suklaa",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: I am Finnish + vegetables + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Olen suomalainen. Vihannekset. Kaksi",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Kolme. Liha",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Sanomalehti",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: four + fish + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Neljä. Kala. Viisi",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + I like cheese.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Yksi euro. Pidän juustosta",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Tell me: \"vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "A quick review. Say \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Postimerkki",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: that's all + I don't like fish + a cinnamon roll.",
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "target": "Siinä kaikki. En pidä kalasta. Korvapuusti",
+      "items": [
+        "i040",
+        "i114",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: bread + very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Leipä. Todella paljon",
+      "items": [
+        "i042",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a sweet bun + cheese + I'll take a cinnamon roll.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Pulla. Juusto. Otan korvapuustin",
+      "items": [
+        "i043",
+        "i116",
+        "i044"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"that's all\" in Finnish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Siinä kaikki",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: one + chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Yksi. Suklaa",
+      "items": [
+        "i045",
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "How do you say \"meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: fresh + vegetables + it is good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Tuore. Vihannekset. Se on hyvää",
+      "items": [
+        "i046",
+        "i118",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: very fresh + meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Erittäin tuore. Liha",
+      "items": [
+        "i048",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: good evening + fish + good night.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Hyvää iltaa. Kala. Hyvää yötä",
+      "items": [
+        "i049",
+        "i120",
+        "i050"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I like cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Pidän juustosta",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I don't like fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En pidä kalasta",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Todella paljon",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Juusto",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Suklaa",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vihannekset",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Liha",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kala",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"that one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tuo",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it's expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Se on kallista",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"cheap\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Halpaa",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the market square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kauppatori",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Omenoita",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mansikoita",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a kilo of...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"this one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tämä",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nolla",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my phone number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Puhelinnumeroni",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"what is your number?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mikä sinun numerosi on?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kuusi",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Seitsemän",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nyt",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tänään",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Huomenna",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"well / okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "No niin",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sanomalehti",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Postimerkki",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Siinä kaikki",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 15. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

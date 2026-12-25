@@ -1,0 +1,1691 @@
+{
+  "lesson": 26,
+  "title": "Feeling unwell",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Feeling unwell: I am tired, my head hurts, the pharmacy. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "En medicin. Lægen",
+      "items": [
+        "i204",
+        "i205"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg har brug for hvile",
+      "items": [
+        "i206",
+        "i207"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 0.7
+    },
+    {
+      "beat": "b002",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"I am tired\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + I am tired.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Jeg er træt",
+      "items": [
+        "i001",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"I am tired\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"I am tired\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + I am tired + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Jeg er træt. En kaffe, tak",
+      "items": [
+        "i002",
+        "i201",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"I have a headache\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like a coffee + I am tired.",
+      "pause": 8
+    },
+    {
+      "beat": "b011",
+      "target": "Jeg vil gerne have en kaffe. Jeg er træt",
+      "items": [
+        "i004",
+        "i201"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b012",
+      "say": "Do you remember how to say \"I am tired\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Say \"I have a headache\" in Danish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b013",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"I have a headache\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b014",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "A quick review. Say \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: thank you + I have a headache + you're welcome.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b016",
+      "target": "Tak. Jeg har ondt i hovedet. Selv tak",
+      "items": [
+        "i005",
+        "i202",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"the pharmacy\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"small\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"I have a headache\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b019",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "From earlier lessons: how do you say \"red\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: yes + I have a headache.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "Ja. Jeg har ondt i hovedet",
+      "items": [
+        "i007",
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: no + the pharmacy + water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Nej. Apoteket. Vand",
+      "items": [
+        "i008",
+        "i203",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"a medicine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"the pharmacy\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you still remember how to say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "A quick review. Say \"I'll take it\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: a tea, please + the pharmacy.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "En te, tak. Apoteket",
+      "items": [
+        "i010",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: for you + a medicine + how much does it cost?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b032",
+      "target": "Til dig. En medicin. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i204",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To say \"the doctor\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What's the word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"the size\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Say \"the doctor\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons: how do you say \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + a medicine.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "En mere. En medicin",
+      "items": [
+        "i013",
+        "i204"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: just a moment + the doctor + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Et øjeblik. Lægen. Farvel",
+      "items": [
+        "i014",
+        "i205",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Here is how to say \"I need...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me: \"I am tired\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the word for \"I need...\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Do you remember how to say \"I need...\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the pier\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Molen",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick review. Say \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Båden",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: a cup of coffee + the doctor.",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "En kop kaffe. Lægen",
+      "items": [
+        "i016",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Listen, then repeat: \"rest\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"I have a headache\" in Danish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b050",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me: \"I need...\".",
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the word for \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the island\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Øen",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "From earlier lessons: how do you say \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Lad os gå!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now a new sentence: what is your name? + the doctor + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Jeg hedder... Hvad hedder du? Lægen",
+      "items": [
+        "i017",
+        "i205",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "This is how you say \"I'm not well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say \"rest\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me: \"I'm not well\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "How do you say \"I'm not well\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b061",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Badeværelset",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "A quick review. Say \"available / free\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Ledigt",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + the doctor.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Rart at møde dig. Lægen",
+      "items": [
+        "i019",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: I + I need... + you.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Jeg har brug for... Jeg. Du",
+      "items": [
+        "i020",
+        "i206",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What's the word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Do you remember how to say \"I'm not well\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"a room\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Et værelse",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "En ven. Hvile",
+      "items": [
+        "i022",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here you are + I'm not well + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Værsgo. Jeg har det ikke godt. Frue",
+      "items": [
+        "i023",
+        "i208",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons: how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Nøglen",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: where are you from? + I am tired.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Hvor kommer du fra? Jeg er træt",
+      "items": [
+        "i025",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: I am from... + I have a headache + I live in....",
+      "pause": 8
+    },
+    {
+      "beat": "b073",
+      "target": "Jeg kommer fra... Jeg bor i... Jeg har ondt i hovedet",
+      "items": [
+        "i026",
+        "i202",
+        "i027"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "say": "Say \"the doctor\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Do you still remember how to say \"do you have...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Har I...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Copenhagen + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "København. Apoteket",
+      "items": [
+        "i028",
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: London + a medicine + I speak Danish.",
+      "pause": 6
+    },
+    {
+      "beat": "b077",
+      "target": "London. En medicin. Jeg taler dansk",
+      "items": [
+        "i029",
+        "i204",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: I speak English + the doctor.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg taler engelsk. Lægen",
+      "items": [
+        "i031",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "A quick review. Say \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "En reservation",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: I am Danish + I need... + two.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b080",
+      "target": "Jeg har brug for... Jeg er dansker. To",
+      "items": [
+        "i032",
+        "i206",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: three + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tre. Hvile",
+      "items": [
+        "i034",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Tell me: \"I need...\".",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"a table for two\" in Danish?",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Et bord til to",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + I'm not well + five.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Fire. Jeg har det ikke godt. Fem",
+      "items": [
+        "i035",
+        "i208",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one krone + I am tired.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "En krone. Jeg er træt",
+      "items": [
+        "i037",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: a newspaper + I have a headache + a stamp.",
+      "pause": 8
+    },
+    {
+      "beat": "b086",
+      "target": "En avis. Jeg har ondt i hovedet. Et frimærke",
+      "items": [
+        "i038",
+        "i202",
+        "i039"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "say": "From earlier lessons: how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Ja",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: that's all + the pharmacy.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Det er alt. Apoteket",
+      "items": [
+        "i040",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "How do you say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: a bread roll + a medicine + a loaf of bread.",
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "target": "Et rundstykke. En medicin. Et brød",
+      "items": [
+        "i041",
+        "i204",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Do you still remember how to say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Nej",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a cinnamon roll + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En kanelsnegl. Lægen",
+      "items": [
+        "i043",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: I'll take... + I need... + one / a (common gender).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Jeg tager... Jeg har brug for... En",
+      "items": [
+        "i044",
+        "i206",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: one / a (neuter) + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Et. Hvile",
+      "items": [
+        "i046",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Now a new sentence: it tastes good + I'm not well + very fresh.",
+      "pause": 8
+    },
+    {
+      "beat": "b095",
+      "target": "Det smager godt. Jeg har det ikke godt. Meget frisk",
+      "items": [
+        "i047",
+        "i208",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b096",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I am tired\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg er træt",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I have a headache\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg har ondt i hovedet",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the pharmacy\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Apoteket",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"a medicine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "En medicin",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the doctor\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Lægen",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I need...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg har brug for...",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"rest\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Hvile",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I'm not well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg har det ikke godt",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Prøverummet",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"a gift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "En gave",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"big\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Stor",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"small\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Lille",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"red\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Rød",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "For dyr",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jeg tager den",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Størrelsen",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the pier\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Molen",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Båden",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "Well done. You have finished lesson 26. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

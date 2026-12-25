@@ -1,0 +1,1643 @@
+{
+  "lesson": 4,
+  "title": "Where are you from? Cities and countries, I live in…",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-25"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Where are you from? Cities and countries, I live in…. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg kommer fra København",
+      "items": [
+        "i026",
+        "i028"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg bor i København",
+      "items": [
+        "i027",
+        "i028"
+      ],
+      "pause": 0.6
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b002",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 0.3
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 0.5
+    },
+    {
+      "beat": "b003",
+      "say": "To say \"where are you from?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / hi + where are you from?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Hej. Hvor kommer du fra?",
+      "items": [
+        "i001",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "How do you say \"where are you from?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "What's the word for \"where are you from?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons: how do you say \"you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: good morning + where are you from? + a coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Godmorgen. Hvor kommer du fra? En kaffe, tak",
+      "items": [
+        "i002",
+        "i025",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like a coffee + where are you from?.",
+      "pause": 8
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gerne have en kaffe. Hvor kommer du fra?",
+      "items": [
+        "i004",
+        "i025"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"I am from...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Do you remember how to say \"where are you from?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"I am from...\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"a friend\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "En ven",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Tell me: \"I am from...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: thank you + I am from... + you're welcome.",
+      "pause": 6
+    },
+    {
+      "beat": "b015",
+      "target": "Jeg kommer fra... Tak. Selv tak",
+      "items": [
+        "i005",
+        "i026",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: yes + where are you from?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Ja. Hvor kommer du fra?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat: \"I live in...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "A quick review. Say \"here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Værsgo",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"I am from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What's the word for \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Do you remember how to say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Try to say: no + I live in... + water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b022",
+      "target": "Jeg bor i... Nej. Vand",
+      "items": [
+        "i008",
+        "i027",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: a tea, please + where are you from?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "En te, tak. Hvor kommer du fra?",
+      "items": [
+        "i010",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "This is how you say \"Copenhagen\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "What was \"madam / Mrs\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Frue",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"I live in...\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me: \"Copenhagen\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"Copenhagen\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Now a new sentence: for you + Copenhagen + how much does it cost?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b029",
+      "target": "Til dig. København. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: one more + where are you from?.",
+      "pause": 6
+    },
+    {
+      "beat": "b030",
+      "target": "En mere. Hvor kommer du fra?",
+      "items": [
+        "i013",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "To say \"London\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "From earlier lessons: how do you say \"what is your name?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Hvad hedder du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "What's the word for \"Copenhagen\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"London\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try to say: just a moment + London + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "target": "Et øjeblik. London. Farvel",
+      "items": [
+        "i014",
+        "i029",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Put it together: a cup of coffee + where are you from?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b037",
+      "target": "En kop kaffe. Hvor kommer du fra?",
+      "items": [
+        "i016",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Here is how to say \"I speak Danish\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Do you still remember how to say \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Jeg hedder...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Tell me: \"London\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "How do you say \"I speak Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "What's the word for \"where are you from?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Do you remember how to say \"I speak Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Now a new sentence: nice to meet you + I speak Danish + I.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b044",
+      "target": "Rart at møde dig. Jeg taler dansk. Jeg",
+      "items": [
+        "i019",
+        "i030",
+        "i020"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "A quick review. Say \"nice to meet you\".",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "Rart at møde dig",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Listen, then repeat: \"I speak English\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Say \"I speak Danish\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Tell me: \"I speak English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"I am from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "What's the word for \"I speak English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Now build a new sentence: hello / hi + I speak Danish.",
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "target": "Hej. Jeg taler dansk",
+      "items": [
+        "i001",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "What was \"I\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Try to say: good morning + I speak English + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b053",
+      "target": "Godmorgen. Jeg taler engelsk. En kaffe, tak",
+      "items": [
+        "i002",
+        "i031",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "This is how you say \"I am Danish\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"I speak English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"I am Danish\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me: \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"I am Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "From earlier lessons: how do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "En mere",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Put it together: I would like a coffee + I speak English.",
+      "pause": 8
+    },
+    {
+      "beat": "b060",
+      "target": "Jeg vil gerne have en kaffe. Jeg taler engelsk",
+      "items": [
+        "i004",
+        "i031"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b061",
+      "say": "Now a new sentence: thank you + I am Danish + you're welcome.",
+      "pause": 6
+    },
+    {
+      "beat": "b061",
+      "target": "Tak. Jeg er dansker. Selv tak",
+      "items": [
+        "i005",
+        "i032",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: yes + where are you from?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Ja. Hvor kommer du fra?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Try to say: no + I am from... + water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "Jeg kommer fra... Nej. Vand",
+      "items": [
+        "i008",
+        "i026",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "What's the word for \"I am Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Do you remember how to say \"Copenhagen\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you still remember how to say \"just a moment\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Et øjeblik",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: a tea, please + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Jeg bor i... En te, tak",
+      "items": [
+        "i010",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: for you + Copenhagen + how much does it cost?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b068",
+      "target": "Til dig. København. Hvor meget koster det?",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: goodbye + London.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Farvel. London",
+      "items": [
+        "i015",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Try to say: a cup of coffee + I speak Danish + what is your name?.",
+      "pause": 8
+    },
+    {
+      "beat": "b070",
+      "target": "En kop kaffe. Jeg taler dansk. Hvad hedder du?",
+      "items": [
+        "i016",
+        "i030",
+        "i017"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "say": "Say \"London\" in Danish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "A quick review. Say \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Farvel",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: my name is... + I speak English.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Jeg hedder... Jeg taler engelsk",
+      "items": [
+        "i018",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: you + I am Danish + a friend.",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Du. Jeg er dansker. En ven",
+      "items": [
+        "i021",
+        "i032",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: here you are + where are you from?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Værsgo. Hvor kommer du fra?",
+      "items": [
+        "i023",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try to say: madam / Mrs + I am from... + hello / hi.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Jeg kommer fra... Frue. Hej",
+      "items": [
+        "i024",
+        "i026",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: good morning + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Jeg bor i... Godmorgen",
+      "items": [
+        "i002",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Tell me: \"I speak Danish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "What was \"a cup of coffee\" in Danish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "En kop kaffe",
+      "items": [
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: a coffee, please + Copenhagen + I would like a coffee.",
+      "pause": 8
+    },
+    {
+      "beat": "b080",
+      "target": "En kaffe, tak. København. Jeg vil gerne have en kaffe",
+      "items": [
+        "i003",
+        "i028",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: thank you + London.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tak. London",
+      "items": [
+        "i005",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: you're welcome + I speak Danish + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "target": "Selv tak. Jeg taler dansk. Ja",
+      "items": [
+        "i006",
+        "i030",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: no + I speak English.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Nej. Jeg taler engelsk",
+      "items": [
+        "i008",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "From earlier lessons: how do you say \"water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Vand",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "How do you say \"I speak English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: a tea, please + I am Danish + for you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b086",
+      "target": "En te, tak. Jeg er dansker. Til dig",
+      "items": [
+        "i010",
+        "i032",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: how much does it cost? + where are you from?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b087",
+      "target": "Hvor meget koster det? Hvor kommer du fra?",
+      "items": [
+        "i012",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Try to say: one more + I am from... + just a moment.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b088",
+      "target": "Jeg kommer fra... En mere. Et øjeblik",
+      "items": [
+        "i013",
+        "i026",
+        "i014"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: what is your name? + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Jeg bor i... Hvad hedder du?",
+      "items": [
+        "i017",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: my name is... + Copenhagen + nice to meet you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b090",
+      "target": "Jeg hedder... København. Rart at møde dig",
+      "items": [
+        "i018",
+        "i028",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: I + London.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Jeg. London",
+      "items": [
+        "i020",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "What's the word for \"I am Danish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: you + I speak Danish + a friend.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Du. Jeg taler dansk. En ven",
+      "items": [
+        "i021",
+        "i030",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where are you from?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hvor kommer du fra?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am from...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg kommer fra...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg bor i...",
+      "items": [
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Copenhagen\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "København",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"London\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "London",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I speak Danish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg taler dansk",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I speak English\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg taler engelsk",
+      "items": [
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am Danish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg er dansker",
+      "items": [
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a friend\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En ven",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Værsgo",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"madam / Mrs\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Frue",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"what is your name?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hvad hedder du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg hedder...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Rart at møde dig",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 4. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}
