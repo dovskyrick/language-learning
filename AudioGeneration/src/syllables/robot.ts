@@ -23,13 +23,15 @@ export function robotInput(text: string): string {
 export function checkEspeak(voice: string): void {
   const lang = voice === 'el' || voice.startsWith('mb-gr') ? 'el'
     : voice === 'fr' || voice.startsWith('mb-fr') ? 'fr'
-    : voice.replace('mb-', '').slice(0, 2);
+    : voice.startsWith('mb-') ? voice.replace('mb-', '').slice(0, 2)
+    : voice.slice(0, 2);
   const r = spawnSync('espeak-ng', [`--voices=${lang}`]);
   if (r.error || r.status !== 0) throw new Error('espeak-ng not found. Install it: sudo apt install espeak-ng');
   const out = r.stdout.toString();
   const ok = voice === 'el' ? out.includes('grk/el')
     : voice === 'fr' ? out.includes('fr/fr')
-    : out.includes(voice.replace('mb-', 'mb/mb-'));
+    : voice.startsWith('mb-') ? out.includes(voice.replace('mb-', 'mb/mb-'))
+    : new RegExp(`(^|\\s)${voice}(\\s|$)`, 'm').test(out);
   if (!ok) {
     const pkg = voice.startsWith('mb-') ? `mbrola-${voice.replace('mb-', '')}` : 'espeak-ng';
     throw new Error(`eSpeak voice "${voice}" not installed. Install it: sudo apt install espeak-ng mbrola ${pkg}`);

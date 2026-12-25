@@ -43,6 +43,8 @@ export const ROBOT_VOICES: Record<string, string> = {
   french: 'mb-fr4',
   italian: 'mb-it3',
   spanish: 'mb-es1',
+  finnish: 'fi',
+  danish: 'da',
 };
 
 export function robotVoiceFor(language: string): string {

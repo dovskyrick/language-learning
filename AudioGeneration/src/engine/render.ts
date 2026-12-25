@@ -52,9 +52,18 @@ const ROBOT_VOICE: Record<string, string> = {
   french: 'mb-fr4',
   italian: 'mb-it3',
   spanish: 'mb-es1',
+  finnish: 'fi',
+  danish: 'da',
 };
 const ROBOT: RobotVoice = { voice: ROBOT_VOICE[language] ?? 'mb-gr2', speed: 140, pitch: 50 };
-const PREVIEW_LANG: Record<string, string> = { greek: 'el', french: 'fr', italian: 'it', spanish: 'es' };
+const PREVIEW_LANG: Record<string, string> = {
+  greek: 'el',
+  french: 'fr',
+  italian: 'it',
+  spanish: 'es',
+  finnish: 'fi',
+  danish: 'da',
+};
 const PREVIEW_VOICE = { narrator: 'en', target: PREVIEW_LANG[language] ?? 'el' };
 const LEAD_IN = 0.5; // seconds of silence at the very start
 

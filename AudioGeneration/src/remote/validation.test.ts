@@ -72,6 +72,8 @@ test('validates baked-in curriculum and picks robot voices', () => {
   assert.equal(robotVoiceFor('french'), 'mb-fr4');
   assert.equal(robotVoiceFor('italian'), 'mb-it3');
   assert.equal(robotVoiceFor('spanish'), 'mb-es1');
+  assert.equal(robotVoiceFor('finnish'), 'fi');
+  assert.equal(robotVoiceFor('danish'), 'da');
   assert.throws(
     () => validateCurriculum(parseGenerationRequest({ ...base, language: 'klingon' }), resolve('curriculum')),
     /fresh deploy/,
