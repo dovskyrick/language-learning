@@ -1,0 +1,1797 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi thích... Phô mai",
+      "items": [
+        "i113",
+        "i116"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi không thích... Cá",
+      "items": [
+        "i114",
+        "i120"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi thích... Sô cô la",
+      "items": [
+        "i113",
+        "i117"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"I like...\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Tôi thích...",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"I like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"I like...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "cái kia",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + I like... + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Tôi thích... Cảm ơn",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Tôi thích...",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"I don't like...\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"I like...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"I don't like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"it's expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "đắt quá",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"I don't like...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "say": "From earlier lessons in Vietnamese: how do you say \"cheap / inexpensive (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "rẻ",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: you're welcome / here you are + I don't like... + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Không có gì. Tôi không thích... Vâng",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + I like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Tôi thích...",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"very / a lot\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"I don't like...\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"very / a lot\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"the market\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "chợ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"very / a lot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "A quick Vietnamese review. Say \"apples\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "táo",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: goodbye + very / a lot + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Tạm biệt. Rất. Nước",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: how much is it? + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Bao nhiêu tiền? Tôi thích...",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Vietnamese phrase for \"the cheese\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"very / a lot\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"the cheese\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"strawberries\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "dâu tây",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Give me the Vietnamese phrase for \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: one + the cheese + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Một. Phô mai. Và",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Vietnamese. How do you say \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "một ký...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b033",
+      "say": "Combine these ideas: a tea + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "Một ly trà. Tôi thích...",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the chocolate\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"the cheese\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "How do you say \"the chocolate\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "say": "Earlier you learned \"this one (masculine)\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "cái này",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "What's the Vietnamese word for \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Vietnamese: for you (polite) + the chocolate + a little.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b039",
+      "target": "Cho quý khách. Sô cô la. Một chút",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "say": "Refresh your memory: \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Make a new sentence with: one more + I like....",
+      "pause": 6
+    },
+    {
+      "beat": "b041",
+      "target": "Thêm một cái nữa. Tôi thích...",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"I like...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Vietnamese: \"the vegetables\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"the chocolate\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"the vegetables\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b046",
+      "say": "From the previous lessons: \"my phone number\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b046",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "say": "In Vietnamese, how do you say \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: what is your name? (polite) + the vegetables + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Ông tên là gì? Rau. Tôi tên là...",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b049",
+      "say": "From earlier lessons in Vietnamese: how do you say \"what is your number? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b049",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"I don't like...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "say": "In Vietnamese, to say \"the meat\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"the vegetables\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Vietnamese phrase for \"the meat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b054",
+      "say": "Do you still remember how to say \"six\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"the meat\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: nice to meet you + the vegetables.",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Rất vui được gặp bạn. Rau",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: I / me + the meat + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi. Thịt. Ông",
+      "items": [
+        "i020",
+        "i119",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"very / a lot\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the fish\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "cá",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "cá",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Vietnamese word for \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"the fish\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "cá",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b062",
+      "say": "A quick Vietnamese review. Say \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b063",
+      "say": "Say \"the fish\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "cá",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"now\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "bây giờ",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: a friend (male) + the meat.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Một người bạn. Thịt",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: here is + the fish + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Đây là. Cá. Quý bà",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"the cheese\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Vietnamese. How do you say \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "hôm nay",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b069",
+      "say": "In Vietnamese, how do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "cá",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: where are you from? (informal) + I like....",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Bạn đến từ đâu? Tôi thích...",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: I am from... + I don't like... + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Tôi đến từ... Tôi không thích... Tôi là...",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"tomorrow\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "ngày mai",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: Vietnamese (male) + very / a lot.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Người Việt Nam. Rất",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Say it in Vietnamese: English + the cheese + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Tiếng Anh. Phô mai. Tôi sống ở...",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Can you say \"the chocolate\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Hanoi + the chocolate.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Hà Nội. Sô cô la",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Vậy thì",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: London + the vegetables + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Luân Đôn. Rau. Hai",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: three + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Ba. Thịt",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + the fish + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Bốn. Cá. Năm",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "From the previous lessons: \"a newspaper\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "một tờ báo",
+      "items": [
+        "i038"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: one euro + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Một euro. Tôi thích...",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "What is \"the vegetables\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a stamp + I don't like... + that's all.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b084",
+      "target": "Một con tem. Tôi không thích... Hết rồi",
+      "items": [
+        "i039",
+        "i114",
+        "i040"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons in Vietnamese: how do you say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "một con tem",
+      "items": [
+        "i039"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: a pastry + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Bánh ngọt. Rất",
+      "items": [
+        "i041",
+        "i115"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a croissant + the cheese + bread.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bánh sừng bò. Phô mai. Bánh mì",
+      "items": [
+        "i042",
+        "i116",
+        "i043"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: I'll take... + the chocolate.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Tôi lấy... Sô cô la",
+      "items": [
+        "i044",
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"that's all\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Hết rồi",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b090",
+      "say": "Give me the Vietnamese phrase for \"the meat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Vietnamese: one / a (feminine) + the vegetables + a pastry.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b091",
+      "target": "Một cái. Rau. Một cái bánh ngọt",
+      "items": [
+        "i045",
+        "i118",
+        "i046"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: it is very good + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Rất ngon. Thịt",
+      "items": [
+        "i047",
+        "i119"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: very good + the fish + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Rất tốt. Cá. Chào buổi tối",
+      "items": [
+        "i048",
+        "i120",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: good night + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b094",
+      "target": "Chúc ngủ ngon. Tôi thích...",
+      "items": [
+        "i050",
+        "i113"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"I like...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi thích...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"I don't like...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi không thích...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"very / a lot\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "rất",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the cheese\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the chocolate\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"the vegetables\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"the meat\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thịt",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"the fish\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "cá",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"that one (masculine)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "cái kia",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"it's expensive\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "đắt quá",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"cheap / inexpensive (masculine)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "rẻ",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the market\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "chợ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"apples\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "táo",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"strawberries\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "dâu tây",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"a kilo of...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một ký...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"this one (masculine)\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "cái này",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"zero\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"my phone number\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"what is your number? (polite)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"six\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"seven\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"now\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bây giờ",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"today\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "hôm nay",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"tomorrow\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "ngày mai",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"so / well\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Vậy thì",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"a newspaper\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một tờ báo",
+      "items": [
+        "i038"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"a stamp\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một con tem",
+      "items": [
+        "i039"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"that's all\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Hết rồi",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b096",
+      "say": "You have reached the end of lesson 15. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1783 @@
+{
+  "lesson": 23,
+  "title": "Weather",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Weather: hot, cold, sun, rain, the sea. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Slunce. Déšť",
+      "items": [
+        "i179",
+        "i180"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Moře. Vítr",
+      "items": [
+        "i181",
+        "i182"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"it is hot\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Je horko",
+      "items": [
+        "i001",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"it is hot\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"it is hot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"Saturday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "sobota",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + it is hot + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Je horko. Děkuji",
+      "items": [
+        "i002",
+        "i177",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Je horko",
+      "items": [
+        "i004",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"it is cold\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"it is hot\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"it is cold\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"Sunday\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "neděle",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"the weekend\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "víkend",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + it is cold + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Je zima. Ano",
+      "items": [
+        "i005",
+        "i178",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: no + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ne. Je horko",
+      "items": [
+        "i007",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat in Czech: \"the sun\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"it is cold\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"the sun\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Earlier you learned \"Monday\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "pondělí",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me \"the sun\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Refresh your memory: \"Tuesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "úterý",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + the sun + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Slunce. Voda",
+      "items": [
+        "i008",
+        "i179",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Combine these ideas: how much is it? + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Kolik to stojí? Je horko",
+      "items": [
+        "i010",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the rain\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "In Czech, how do you say \"the sun\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Can you say \"the rain\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From the previous lessons: \"Wednesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "středa",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What is \"the rain\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it in Czech: one + the rain + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Déšť. A",
+      "items": [
+        "i011",
+        "i180",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From earlier lessons in Czech: how do you say \"Thursday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "čtvrtek",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Make a new sentence with: a tea + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Čaj. Je horko",
+      "items": [
+        "i013",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "To express \"the sea\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Give me the Czech phrase for \"the rain\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "How would you express \"the sea\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Do you still remember how to say \"Friday\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "pátek",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"the sea\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: for you (polite) + the sea + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Pro vás. Moře. Trochu",
+      "items": [
+        "i014",
+        "i181",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "A quick Czech review. Say \"a lift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Try this combination: one more + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Ještě jeden. Je horko",
+      "items": [
+        "i016",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Czech word for \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "The Czech phrase for \"the wind\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"the sea\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Say \"the wind\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What was \"the bathroom\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me \"the wind\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: what is your name? (polite) + the wind + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Jak se jmenujete? Vítr. Jmenuji se...",
+      "items": [
+        "i017",
+        "i182",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Let's look back at Czech. How do you say \"available / free (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Czech, how do you say \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "You say \"it is raining\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Can you say \"the wind\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What is \"it is raining\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Earlier you learned \"a room\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Give me the Czech phrase for \"it is raining\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: nice to meet you + the wind.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Těší mě. Vítr",
+      "items": [
+        "i019",
+        "i182"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Put it together: I / me + it is raining + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Já. Prší. Vy",
+      "items": [
+        "i020",
+        "i183",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"the sun\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is the Czech phrase for \"the weather is nice\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"it is raining\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What's the Czech word for \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Refresh your memory: \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Do you remember how to say \"the weather is nice\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "From the previous lessons: \"in Czech\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "česky",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now a new sentence: a friend (male) + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Přítel. Prší",
+      "items": [
+        "i022",
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Build a phrase: here is + the weather is nice + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Tady je. Je hezké počasí. Paní",
+      "items": [
+        "i023",
+        "i184",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say \"the rain\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons in Czech: how do you say \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Rozumím",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Tell me \"the weather is nice\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: where are you from? (informal) + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Odkud jsi? Je horko",
+      "items": [
+        "i025",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Say it in Czech: I am from... + it is cold + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jsem z... Je zima. Jsem...",
+      "items": [
+        "i026",
+        "i178",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Do you still remember how to say \"a word\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "slovo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Make a new sentence with: Czech (male) + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Čech. Slunce",
+      "items": [
+        "i028",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now put these together: English + the rain + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Angličtina. Déšť. Bydlím v...",
+      "items": [
+        "i029",
+        "i180",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "In Czech, how do you say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: Prague + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Praha. Moře",
+      "items": [
+        "i031",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "A quick Czech review. Say \"do you speak Czech? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Mluvíte česky?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + the wind + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londýn. Vítr. Dva",
+      "items": [
+        "i032",
+        "i182",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: three + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tři. Prší",
+      "items": [
+        "i034",
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: four + the weather is nice + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Čtyři. Je hezké počasí. Pět",
+      "items": [
+        "i035",
+        "i184",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "What was \"zero\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "nula",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: one euro + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Jedno euro. Je horko",
+      "items": [
+        "i037",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Can you say \"the wind\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Build a phrase: a newspaper + it is cold + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Noviny. Je zima. Známka",
+      "items": [
+        "i038",
+        "i178",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Let's look back at Czech. How do you say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "moje telefonní číslo",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: that's all + the sun.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "To je vše. Slunce",
+      "items": [
+        "i040",
+        "i179"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + the rain + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Koláč. Déšť. Croissant",
+      "items": [
+        "i041",
+        "i180",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Make a new sentence with: bread + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Chléb. Moře",
+      "items": [
+        "i043",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Earlier you learned \"what is your number? (polite)\" in Czech. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Jaké je vaše číslo?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "What is \"it is raining\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: I'll take... + the wind + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Vezmu si... Vítr. Jedna",
+      "items": [
+        "i044",
+        "i182",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: a pastry + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Zákusek. Prší",
+      "items": [
+        "i046",
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: it is very good + the weather is nice + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "Je to moc dobré. Je hezké počasí. Moc dobré",
+      "items": [
+        "i047",
+        "i184",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Try to say: good evening + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Dobrý večer. Je horko",
+      "items": [
+        "i049",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"it is hot\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je horko",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"it is cold\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je zima",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the sun\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "slunce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the sea\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the wind\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is raining\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the weather is nice\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"Saturday\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sobota",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"Sunday\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "neděle",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the weekend\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "víkend",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Monday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pondělí",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Tuesday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "úterý",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Wednesday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "středa",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Thursday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "čtvrtek",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Friday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pátek",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a lift\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the bathroom\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"available / free (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the key\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"in Czech\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "česky",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Rozumím",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a word\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "slovo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"do you speak Czech? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mluvíte česky?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"zero\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nula",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my phone number\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moje telefonní číslo",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Nice work. You have finished lesson 23. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1756 @@
+{
+  "lesson": 6,
+  "title": "At the bakery",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At the bakery: I want, bread, a a koláč (Czech sweet pastry), one or two. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Vezmu si... Koláč",
+      "items": [
+        "i044",
+        "i041"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Vezmu si... Zákusek",
+      "items": [
+        "i044",
+        "i046"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Je to moc dobré. Moc dobré",
+      "items": [
+        "i047",
+        "i048"
+      ],
+      "pause": 0.73
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"a koláč (Czech sweet pastry)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Koláč",
+      "items": [
+        "i001",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"a koláč (Czech sweet pastry)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"a koláč (Czech sweet pastry)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"four\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "čtyři",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + a koláč (Czech sweet pastry) + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Koláč. Děkuji",
+      "items": [
+        "i002",
+        "i041",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Koláč",
+      "items": [
+        "i004",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"a croissant\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"a koláč (Czech sweet pastry)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"a croissant\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"five\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "pět",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Put it together: you're welcome / here you are + a croissant + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Prosím. Croissant. Ano",
+      "items": [
+        "i005",
+        "i042",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Let's look back at Czech. How do you say \"one euro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "jedno euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: no + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ne. Koláč",
+      "items": [
+        "i007",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat in Czech: \"bread\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"a croissant\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"bread\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Earlier you learned \"a newspaper\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "noviny",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me \"bread\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Build a phrase: goodbye + bread + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Na shledanou. Chléb. Voda",
+      "items": [
+        "i008",
+        "i043",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: how much is it? + a koláč (Czech sweet pastry).",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Kolik to stojí? Koláč",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"I'll take...\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Refresh your memory: \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "známka",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "In Czech, how do you say \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Can you say \"I'll take...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is \"I'll take...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Say it in Czech: one + I'll take... + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Jeden. Vezmu si... A",
+      "items": [
+        "i011",
+        "i044",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "From the previous lessons: \"that's all\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "To je vše",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Make a new sentence with: a tea + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Čaj. Koláč",
+      "items": [
+        "i013",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "To express \"one / a (feminine)\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Give me the Czech phrase for \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"one / a (feminine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From earlier lessons in Czech: how do you say \"two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "dva",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "How do you say \"one / a (feminine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now put these together: for you (polite) + one / a (feminine) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Pro vás. Jedna. Trochu",
+      "items": [
+        "i014",
+        "i045",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: one more + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Ještě jeden. Koláč",
+      "items": [
+        "i016",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "The Czech phrase for \"a pastry\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "What's the Czech word for \"a koláč (Czech sweet pastry)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"one / a (feminine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Say \"a pastry\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Tell me \"a pastry\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"three\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "tři",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Now build a new sentence: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Jak se jmenujete? Zákusek. Jmenuji se...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "A quick Czech review. Say \"I am...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jsem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "You say \"it is very good\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "In Czech, how do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"a pastry\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What is \"it is very good\" in Czech?",
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Give me the Czech phrase for \"it is very good\".",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"Czech (male)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Čech",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Try to say: nice to meet you + a pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Těší mě. Zákusek",
+      "items": [
+        "i019",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Put it together: I / me + it is very good + you (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b055",
+      "target": "Já. Je to moc dobré. Vy",
+      "items": [
+        "i020",
+        "i047",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is the Czech phrase for \"very good\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Moc dobré",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Moc dobré",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "How would you express \"bread\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"it is very good\" in Czech?",
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "What's the Czech word for \"very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Moc dobré",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"very good\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Moc dobré",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Let's look back at Czech. How do you say \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "angličtina",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now a new sentence: a friend (male) + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Přítel. Je to moc dobré",
+      "items": [
+        "i022",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"I live in...\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Bydlím v...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Build a phrase: here is + very good + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Tady je. Moc dobré. Paní",
+      "items": [
+        "i023",
+        "i048",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Say \"I'll take...\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Tell me \"very good\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Moc dobré",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Combine these ideas: where are you from? (informal) + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Odkud jsi? Koláč",
+      "items": [
+        "i025",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"Prague\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Praha",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Say it in Czech: I am from... + a croissant + London.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Jsem z... Croissant. Londýn",
+      "items": [
+        "i026",
+        "i042",
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Make a new sentence with: hello / good morning + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Dobrý den. Chléb",
+      "items": [
+        "i001",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now put these together: a coffee, please + I'll take... + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Kávu, prosím. Vezmu si... Děkuji",
+      "items": [
+        "i002",
+        "i044",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try this combination: I would like... + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Chtěl bych... Jedna",
+      "items": [
+        "i004",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "In Czech, how do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "From the previous lessons: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: you're welcome / here you are + a pastry + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Prosím. Zákusek. Ano",
+      "items": [
+        "i005",
+        "i046",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try to say: no + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Ne. Je to moc dobré",
+      "items": [
+        "i007",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: goodbye + very good + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Na shledanou. Moc dobré. Voda",
+      "items": [
+        "i008",
+        "i048",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From earlier lessons in Czech: how do you say \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now a new sentence: how much is it? + a koláč (Czech sweet pastry).",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Kolik to stojí? Koláč",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Can you say \"a pastry\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Build a phrase: one + a croissant + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Jeden. Croissant. A",
+      "items": [
+        "i011",
+        "i042",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Combine these ideas: a tea + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Čaj. Chléb",
+      "items": [
+        "i013",
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Do you still remember how to say \"you're welcome / here you are\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Say it in Czech: for you (polite) + I'll take... + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Pro vás. Vezmu si... Trochu",
+      "items": [
+        "i014",
+        "i044",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Make a new sentence with: one more + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Ještě jeden. Jedna",
+      "items": [
+        "i016",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Jak se jmenujete? Zákusek. Jmenuji se...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What is \"it is very good\" in Czech?",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "A quick Czech review. Say \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Try this combination: nice to meet you + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Těší mě. Je to moc dobré",
+      "items": [
+        "i019",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: I / me + very good + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Já. Moc dobré. Vy",
+      "items": [
+        "i020",
+        "i048",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: a friend (male) + a koláč (Czech sweet pastry).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Přítel. Koláč",
+      "items": [
+        "i022",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: here is + a croissant + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Tady je. Croissant. Paní",
+      "items": [
+        "i023",
+        "i042",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: where are you from? (informal) + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Odkud jsi? Chléb",
+      "items": [
+        "i025",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a koláč (Czech sweet pastry)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a croissant\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"bread\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"one / a (feminine)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a pastry\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zákusek",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"it is very good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "je to moc dobré",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"very good\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Moc dobré",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"four\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "čtyři",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"five\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pět",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"one euro\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedno euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "noviny",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a stamp\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "známka",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"that's all\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "To je vše",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dva",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"three\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tři",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"I am...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jsem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"Czech (male)\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Čech",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"English\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "angličtina",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bydlím v...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"Prague\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Praha",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"thank you\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"you're welcome / here you are\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"yes\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Nice work. You have finished lesson 6. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

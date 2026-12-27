@@ -1,0 +1,1783 @@
+{
+  "lesson": 23,
+  "title": "Weather",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Weather: hot, cold, sun, rain, the sea. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Güneş. Yağmur",
+      "items": [
+        "i179",
+        "i180"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Deniz. Rüzgar",
+      "items": [
+        "i181",
+        "i182"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"it is hot\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Hava sıcak",
+      "items": [
+        "i001",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"it is hot\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"Saturday\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "cumartesi",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + it is hot + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Hava sıcak. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i177",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Hava sıcak",
+      "items": [
+        "i004",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"it is cold\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"it is hot\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"it is cold\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"Sunday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "pazar",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"the weekend\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "hafta sonu",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + it is cold + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Hava soğuk. Evet",
+      "items": [
+        "i005",
+        "i178",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Hava sıcak",
+      "items": [
+        "i007",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"the sun\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"it is cold\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"the sun\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"Monday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "pazartesi",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"the sun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"Tuesday\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "salı",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + the sun + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Güneş. Su",
+      "items": [
+        "i008",
+        "i179",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: how much is it? + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ne kadar? Hava sıcak",
+      "items": [
+        "i010",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Turkish phrase for \"the rain\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"the sun\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the rain\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"Wednesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "çarşamba",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Turkish word for \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: one + the rain + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Bir. Yağmur. Ve",
+      "items": [
+        "i011",
+        "i180",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"Thursday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "perşembe",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Bir çay. Hava sıcak",
+      "items": [
+        "i013",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the sea\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the rain\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the sea\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Turkish: how do you say \"Friday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "cuma",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the sea\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the sea + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Sizin için. Deniz. Biraz",
+      "items": [
+        "i014",
+        "i181",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"a lift\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Bir tane daha. Hava sıcak",
+      "items": [
+        "i016",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Turkish: \"the wind\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the sea\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"the wind\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"the bathroom\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Turkish phrase for \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + the wind + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Adınız ne? Rüzgar. Benim adım...",
+      "items": [
+        "i017",
+        "i182",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"available / free (masculine)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"it is cold\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Turkish, to say \"it is raining\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"the wind\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Turkish word for \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"it is raining\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Build a phrase: nice to meet you + the wind.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Memnun oldum. Rüzgar",
+      "items": [
+        "i019",
+        "i182"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Combine these ideas: I / me + it is raining + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Ben. Yağmur yağıyor. Siz",
+      "items": [
+        "i020",
+        "i183",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"the sun\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the weather is nice\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"it is raining\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Turkish, how do you say \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"the key\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"the weather is nice\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Refresh your memory: \"in Turkish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Turkish: a friend (male) + it is raining.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Bir arkadaş. Yağmur yağıyor",
+      "items": [
+        "i022",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Make a new sentence with: here is + the weather is nice + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Buyurun. Hava güzel. Hanımefendi",
+      "items": [
+        "i023",
+        "i184",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"the rain\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"I understand\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Turkish phrase for \"the weather is nice\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: where are you from? (informal) + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nerelisin? Hava sıcak",
+      "items": [
+        "i025",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: I am from... + it is cold + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Ben ...lıyım... Hava soğuk. Ben ...yım...",
+      "items": [
+        "i026",
+        "i178",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons in Turkish: how do you say \"a word\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: Turkish (male) + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Türk. Güneş",
+      "items": [
+        "i028",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Try to say: English + the rain + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "İngilizce. Yağmur. ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i180",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the sea\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Istanbul + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "İstanbul. Deniz",
+      "items": [
+        "i031",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Do you still remember how to say \"do you speak Turkish? (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: London + the wind + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Rüzgar. Iki",
+      "items": [
+        "i032",
+        "i182",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: three + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Üç. Yağmur yağıyor",
+      "items": [
+        "i034",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Combine these ideas: four + the weather is nice + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Dört. Hava güzel. Beş",
+      "items": [
+        "i035",
+        "i184",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "A quick Turkish review. Say \"zero\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "sıfır",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Turkish: one euro + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Bir euro. Hava sıcak",
+      "items": [
+        "i037",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"the wind\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a newspaper + it is cold + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Bir gazete. Hava soğuk. Bir pul",
+      "items": [
+        "i038",
+        "i178",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"my phone number\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "telefon numaram",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: that's all + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Hepsi bu. Güneş",
+      "items": [
+        "i040",
+        "i179"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + the rain + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bir simit. Yağmur. Bir kruvasan",
+      "items": [
+        "i041",
+        "i180",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ekmek. Deniz",
+      "items": [
+        "i043",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Let's look back at Turkish. How do you say \"what is your number? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Numaranız ne?",
+      "items": [
+        "i104"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Turkish word for \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + the wind + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Alıyorum... Rüzgar. Bir adet",
+      "items": [
+        "i044",
+        "i182",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + it is raining.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Bir hamur işi. Yağmur yağıyor",
+      "items": [
+        "i046",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + the weather is nice + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Çok lezzetli. Hava güzel. Çok iyi",
+      "items": [
+        "i047",
+        "i184",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Build a phrase: good evening + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "İyi akşamlar. Hava sıcak",
+      "items": [
+        "i049",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is hot\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"it is cold\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the sun\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the rain\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the wind\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"it is raining\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the weather is nice\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Saturday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cumartesi",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"Sunday\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pazar",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the weekend\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hafta sonu",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Monday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pazartesi",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Tuesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "salı",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Wednesday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "çarşamba",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Thursday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "perşembe",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Friday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cuma",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a lift\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the bathroom\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"available / free (masculine)\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"a room\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the key\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"in Turkish\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"I understand\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"do you speak Turkish? (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"zero\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sıfır",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my phone number\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "telefon numaram",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 23. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1612 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Air",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Satu teh. Untuk Anda",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "For \"some water\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Air",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"some water\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"some water\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Try to say: a coffee, please + some water + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b007",
+      "target": "Satu kopi, tolong. Air. Terima kasih",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Earlier you learned \"no\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Saya ingin... Air",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"how much is it?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"some water\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Indonesian, how do you say \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Now a new sentence: you're welcome / here you are + how much is it? + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "target": "Sama-sama. Berapa harganya? Ya",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"how much is it?\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Build a phrase: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Selamat tinggal. Air",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Selamat pagi. Berapa harganya? Satu kopi, tolong",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "In Indonesian, to say \"one\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What is \"how much is it?\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Give me the Indonesian phrase for \"one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Refresh your memory: \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"one\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Say it in Indonesian: thank you + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Terima kasih. Air",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Saya ingin... Berapa harganya? Sama-sama",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Here is how to say \"and\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ya. Air",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"one\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Indonesian word for \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you remember how to say \"and\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From the previous lessons: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try this combination: no + how much is it? + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b030",
+      "target": "Tidak. Berapa harganya? Satu kopi, tolong",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Listen, then repeat in Indonesian: \"a tea\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Satu teh. Air",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say \"and\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Tell me \"a tea\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Indonesian, how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try to say: thank you + how much is it? + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b036",
+      "target": "Terima kasih. Berapa harganya? Saya ingin...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Put it together: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Sama-sama. Satu",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "This is how you say \"for you (polite)\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"a tea\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What is \"some water\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Indonesian phrase for \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"for you (polite)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "From earlier lessons in Indonesian: how do you say \"a coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Now a new sentence: yes + how much is it? + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Ya. Berapa harganya? Tidak",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Build a phrase: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Selamat tinggal. Satu",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "To express \"a little\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How do you say \"for you (polite)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "What's the Indonesian word for \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"a little\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"a little\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you still remember how to say \"thank you\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Combine these ideas: hello / good morning + how much is it? + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b052",
+      "target": "Selamat pagi. Berapa harganya? Saya ingin...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Say it in Indonesian: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Sama-sama. Satu",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "The Indonesian phrase for \"one more\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Tell me \"a little\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "In Indonesian, how do you say \"one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"one more\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"one more\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "A quick Indonesian review. Say \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Make a new sentence with: yes + how much is it? + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Ya. Berapa harganya? Tidak",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now put these together: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Selamat tinggal. Satu",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Try this combination: one more + and + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Satu lagi. Dan. Selamat pagi",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Give me the Indonesian phrase for \"and\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "How would you express \"one more\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a coffee, please + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Satu kopi, tolong. Satu teh",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Terima kasih. Untuk Anda. Sama-sama",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Ya. Sedikit",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"you're welcome / here you are\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: no + one more + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Tidak. Satu lagi. Selamat tinggal",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"a tea\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Selamat pagi. Air",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: a coffee, please + how much is it? + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Satu kopi, tolong. Berapa harganya? Terima kasih",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Indonesian: I would like... + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Saya ingin... Satu",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Ya. Dan. Tidak",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: goodbye + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Selamat tinggal. Satu teh",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: for you (polite) + a little + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Untuk Anda. Sedikit. Selamat pagi",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "What's the Indonesian word for \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Let's look back at Indonesian. How do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: a coffee, please + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Satu kopi, tolong. Sedikit",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: thank you + one more + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Terima kasih. Satu lagi. Saya ingin...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: you're welcome / here you are + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Sama-sama. Air",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: no + how much is it? + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Tidak. Berapa harganya? Selamat tinggal",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Selamat pagi. Satu",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Do you remember how to say \"a little\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: a coffee, please + and + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "target": "Satu kopi, tolong. Dan. Terima kasih",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Indonesian: I would like... + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Saya ingin... Satu teh",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Sama-sama. Untuk Anda. Ya",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Tidak. Sedikit",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Try this combination: goodbye + one more + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Selamat tinggal. Satu lagi. Selamat pagi",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: a coffee, please + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Satu kopi, tolong. Air",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Say \"one more\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "air",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"how much is it?\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Berapa harganya?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"one\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "satu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"and\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "dan",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"a tea\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"for you (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"a little\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"one more\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "satu lagi",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"goodbye\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"hello / good morning\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a coffee, please\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"thank you\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"I would like...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"you're welcome / here you are\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"yes\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Very good. Lesson 2 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

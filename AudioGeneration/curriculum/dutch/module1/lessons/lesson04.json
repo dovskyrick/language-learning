@@ -1,0 +1,1691 @@
+{
+  "lesson": 4,
+  "title": "Where are you from? Cities and countries, I live in…",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Where are you from? Cities and countries, I live in…. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Ik kom uit... Amsterdam",
+      "items": [
+        "i026",
+        "i031"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Ik ben... Nederlands",
+      "items": [
+        "i027",
+        "i028"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ik woon in... Amsterdam",
+      "items": [
+        "i030",
+        "i031"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"where are you from? (informal)\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Waar komt u vandaan?",
+      "items": [
+        "i001",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"where are you from? (informal)\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"where are you from? (informal)\" in Dutch.",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"you (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "u",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + where are you from? (informal) + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Waar komt u vandaan? Dank u wel",
+      "items": [
+        "i002",
+        "i025",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + where are you from? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Waar komt u vandaan?",
+      "items": [
+        "i004",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"I am from...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"where are you from? (informal)\" in Dutch.",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"I am from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"a friend (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "een vriend",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I am from...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + I am from... + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b015",
+      "target": "Graag gedaan. Ik kom uit... Ja",
+      "items": [
+        "i005",
+        "i026",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Build a phrase: no + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Nee. Waar komt u vandaan?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "This is how you say \"I am...\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"here is\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "alstublieft",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I am from...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"I am...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"I am...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Combine these ideas: goodbye + I am... + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b022",
+      "target": "Tot ziens. Ik ben... Water",
+      "items": [
+        "i008",
+        "i027",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Say it in Dutch: how much is it? + where are you from? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "Hoeveel kost het? Waar komt u vandaan?",
+      "items": [
+        "i010",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "To express \"Dutch (male)\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "lands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "derlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "How do you say \"I am...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "What's the Dutch word for \"Dutch (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Let's look back at Dutch. How do you say \"madam / Mrs\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "mevrouw",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you remember how to say \"Dutch (male)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Make a new sentence with: one + Dutch (male) + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Één. Nederlands. En",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now put these together: a tea + where are you from? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b030",
+      "target": "Een thee. Waar komt u vandaan?",
+      "items": [
+        "i013",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "The Dutch phrase for \"English\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Earlier you learned \"what is your name? (polite)\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Hoe heet u?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say \"Dutch (male)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Tell me \"English\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Dutch, how do you say \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try this combination: for you (polite) + English + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "Voor u. Engels. Een beetje",
+      "items": [
+        "i014",
+        "i029",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: one more + where are you from? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b037",
+      "target": "Nog één. Waar komt u vandaan?",
+      "items": [
+        "i016",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "You say \"I live in...\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"where are you from? (informal)\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "What is \"English\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Dutch phrase for \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"I live in...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Refresh your memory: \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Ik heet...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "From the previous lessons: \"nice to meet you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Aangenaam",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Try to say: I / me + I live in... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b045",
+      "target": "Ik. Ik woon in... Goedemorgen",
+      "items": [
+        "i020",
+        "i030",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Here is the Dutch phrase for \"Amsterdam\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "dam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "terdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How do you say \"I am from...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "What's the Dutch word for \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"Amsterdam\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"Amsterdam\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "From earlier lessons in Dutch: how do you say \"I / me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "ik",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Put it together: a coffee, please + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b052",
+      "target": "Een koffie, alstublieft. Ik woon in...",
+      "items": [
+        "i002",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Now a new sentence: thank you + Amsterdam + I would like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b053",
+      "target": "Dank u wel. Amsterdam. Ik wil graag...",
+      "items": [
+        "i003",
+        "i031",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Tell me \"I am...\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "For \"London\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b055",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b055",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "In Dutch, how do you say \"Amsterdam\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"London\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Do you still remember how to say \"a tea\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is \"London\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Build a phrase: you're welcome / here you are + Amsterdam.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Graag gedaan. Amsterdam",
+      "items": [
+        "i005",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Combine these ideas: yes + London + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Ja. Londen. Nee",
+      "items": [
+        "i006",
+        "i032",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Say it in Dutch: goodbye + where are you from? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b062",
+      "target": "Tot ziens. Waar komt u vandaan?",
+      "items": [
+        "i008",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Give me the Dutch phrase for \"Dutch (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "A quick Dutch review. Say \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "How would you express \"London\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Make a new sentence with: some water + I am from... + how much is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b066",
+      "target": "Water. Ik kom uit... Hoeveel kost het?",
+      "items": [
+        "i009",
+        "i026",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now put these together: one + I am....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Één. Ik ben...",
+      "items": [
+        "i011",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Try this combination: and + Dutch (male) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "En. Nederlands. Een beetje",
+      "items": [
+        "i012",
+        "i028",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: one more + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Nog één. Engels",
+      "items": [
+        "i016",
+        "i029"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"English\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "What was \"a little\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: what is your name? (polite) + I live in... + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b072",
+      "target": "Hoe heet u? Ik woon in... Ik heet...",
+      "items": [
+        "i017",
+        "i030",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: nice to meet you + Amsterdam.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Aangenaam. Amsterdam",
+      "items": [
+        "i019",
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: you (polite) + London + a friend (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "U. Londen. Een vriend",
+      "items": [
+        "i021",
+        "i032",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Build a phrase: here is + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Alstublieft. Waar komt u vandaan?",
+      "items": [
+        "i023",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Let's look back at Dutch. How do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "What's the Dutch word for \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Combine these ideas: madam / Mrs + I am from... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Mevrouw. Ik kom uit... Goedemorgen",
+      "items": [
+        "i024",
+        "i026",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Say it in Dutch: a coffee, please + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Een koffie, alstublieft. Ik ben...",
+      "items": [
+        "i002",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Make a new sentence with: thank you + Dutch (male) + I would like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b080",
+      "target": "Dank u wel. Nederlands. Ik wil graag...",
+      "items": [
+        "i003",
+        "i028",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now put these together: you're welcome / here you are + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Graag gedaan. Engels",
+      "items": [
+        "i005",
+        "i029"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Earlier you learned \"some water\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Try this combination: yes + I live in... + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b083",
+      "target": "Ja. Ik woon in... Nee",
+      "items": [
+        "i006",
+        "i030",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: goodbye + Amsterdam.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Tot ziens. Amsterdam",
+      "items": [
+        "i008",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"Amsterdam\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: how much is it? + London + one.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Hoeveel kost het? Londen. Één",
+      "items": [
+        "i010",
+        "i032",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: and + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "En. Waar komt u vandaan?",
+      "items": [
+        "i012",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: a tea + I am from... + for you (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b088",
+      "target": "Een thee. Ik kom uit... Voor u",
+      "items": [
+        "i013",
+        "i026",
+        "i014"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Build a phrase: what is your name? (polite) + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Hoe heet u? Ik ben...",
+      "items": [
+        "i017",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Combine these ideas: my name is... + Dutch (male) + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Ik heet... Nederlands. Aangenaam",
+      "items": [
+        "i018",
+        "i028",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b091",
+      "say": "Someone asks for this: \"where are you from? (informal)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Waar komt u vandaan?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "You hear: \"I am from...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ik kom uit...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "The other person wants this: \"I am...\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They say: \"Dutch (male)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Listen to the cue: \"English\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Your partner says: \"I live in...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "They ask for \"Amsterdam\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"London\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Londen",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Someone asks for this: \"you (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "u",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "You hear: \"a friend (male)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "een vriend",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person wants this: \"here is\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "alstublieft",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They say: \"madam / Mrs\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "mevrouw",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Listen to the cue: \"what is your name? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Hoe heet u?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Your partner says: \"my name is...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ik heet...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They ask for \"nice to meet you\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Aangenaam",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"I / me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "ik",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Someone asks for this: \"a tea\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "You hear: \"for you (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person wants this: \"a little\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They say: \"one more\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Listen to the cue: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "That is the end of lesson 4. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

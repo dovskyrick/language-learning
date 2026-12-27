@@ -1,0 +1,1784 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Jag gillar... Osten",
+      "items": [
+        "i113",
+        "i116"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jag ogillar... Fisken",
+      "items": [
+        "i114",
+        "i120"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jag gillar... Chokladen",
+      "items": [
+        "i113",
+        "i117"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"I like...\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Jag gillar...",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"I like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"I like...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I like... + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. Jag gillar... Tack",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Jag gillar...",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"I don't like...\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"I like...\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"I don't like...\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it's expensive\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"I don't like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Swedish review. Say \"cheap / inexpensive (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + I don't like... + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Varsågod. Jag ogillar... Ja",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + I like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. Jag gillar...",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"very / a lot\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"I don't like...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"very / a lot\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the market\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"very / a lot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Swedish. How do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + very / a lot + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hej då. Mycket. Vatten",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Swedish: how much is it? + I like....",
+      "pause": 6
+    },
+    {
+      "beat": "b025",
+      "target": "Hur mycket kostar det? Jag gillar...",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Swedish phrase for \"the cheese\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"very / a lot\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the cheese\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"strawberries\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Swedish word for \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + the cheese + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "En. Osten. Och",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Ett te. Jag gillar...",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the chocolate\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the cheese\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the chocolate\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"this one (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the chocolate\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the chocolate + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "För er. Chokladen. Lite",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Swedish: how do you say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "noll",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "En till. Jag gillar...",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Swedish, how do you say \"I like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Swedish: \"the vegetables\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the chocolate\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"the vegetables\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"my phone number\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "mitt telefonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Swedish phrase for \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + the vegetables + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Vad heter ni? Grönsakerna. Jag heter...",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Swedish review. Say \"what is your number? (polite)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "target": "Vad är ert nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"I don't like...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Swedish, to say \"the meat\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"the vegetables\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Swedish word for \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"six\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "sex",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the meat\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + the vegetables.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Trevligt att träffas. Grönsakerna",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the meat + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Jag. Köttet. Ni",
+      "items": [
+        "i020",
+        "i119",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"very / a lot\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the fish\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "fisken",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "fisken",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the meat\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Swedish, how do you say \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "fisken",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Swedish. How do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "sju",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"the fish\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "fisken",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"now\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "En vän. Köttet",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the fish + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Här är. Fisken. Fru",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"the cheese\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "idag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Swedish phrase for \"the fish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "fisken",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Swedish: where are you from? (informal) + I like....",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Var kommer du ifrån? Jag gillar...",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + I don't like... + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jag kommer från... Jag ogillar... Jag är...",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"tomorrow\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "imorgon",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Swedish (male) + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Svensk. Mycket",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + the cheese + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Engelska. Osten. Jag bor i...",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the chocolate\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Stockholm + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Stockholm. Chokladen",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Swedish: how do you say \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Alltså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + the vegetables + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "London. Grönsakerna. Två",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Köttet",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the fish + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Fyra. Fisken. Fem",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"a newspaper\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "en tidning",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "En euro. Jag gillar...",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"the vegetables\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a stamp + I don't like... + that's all.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Ett frimärke. Jag ogillar... Det är allt",
+      "items": [
+        "i039",
+        "i114",
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Swedish review. Say \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "ett frimärke",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Swedish: a cinnamon bun + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "En kanelbulle. Mycket",
+      "items": [
+        "i041",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a croissant + the cheese + bread.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "En croissant. Osten. Bröd",
+      "items": [
+        "i042",
+        "i116",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: I'll take... + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Jag tar... Chokladen",
+      "items": [
+        "i044",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"that's all\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Det är allt",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Swedish word for \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: one / a (neuter) + the vegetables + a pastry.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Ett. Grönsakerna. En bakelse",
+      "items": [
+        "i045",
+        "i118",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: it is very good + the meat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Det är mycket gott. Köttet",
+      "items": [
+        "i047",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: very good + the fish + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Mycket gott. Fisken. God kväll",
+      "items": [
+        "i048",
+        "i120",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good night + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "God natt. Jag gillar...",
+      "items": [
+        "i050",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jag gillar...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"I don't like...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jag ogillar...",
+      "items": [
+        "i114"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"very / a lot\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mycket",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the cheese\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "osten",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the chocolate\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "chokladen",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "grönsakerna",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the meat\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "köttet",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the fish\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fisken",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it's expensive\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"cheap / inexpensive (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the market\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"apples\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"strawberries\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a kilo of...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"this one (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "noll",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"my phone number\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mitt telefonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"what is your number? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vad är ert nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"six\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sex",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"seven\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sju",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"today\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "idag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"tomorrow\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "imorgon",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Alltså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a newspaper\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en tidning",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a stamp\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ett frimärke",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 15. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

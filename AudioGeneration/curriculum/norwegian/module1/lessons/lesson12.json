@@ -1,0 +1,1699 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "En time. To timer",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "I kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "I morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "På kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"what time is it?\" in Norwegian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgen. Hva er klokka?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Norwegian word for \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"what time is it?\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Let's look back at Norwegian. How do you say \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Jeg går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + what time is it? + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, takk. Hva er klokka? Takk",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + what time is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gjerne... Hva er klokka?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Norwegian phrase for \"noon\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"what time is it?\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"noon\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Earlier you learned \"I get off\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Jeg går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Norwegian, how do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Refresh your memory: \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "neste holdeplass",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + noon + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Vær så god. Midt på dagen. Ja",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Nei. Hva er klokka?",
+      "items": [
+        "i007",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"later\" in Norwegian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"noon\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"later\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From the previous lessons: \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Er det langt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Norwegian phrase for \"later\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons in Norwegian: how do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + later + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Ha det. Senere. Vann",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Norwegian: how much is it? + what time is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hvor mye koster det? Hva er klokka?",
+      "items": [
+        "i010",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Norwegian phrase for \"this evening / tonight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"later\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"this evening / tonight\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"the town centre\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "sentrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Norwegian word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + this evening / tonight + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "En. I kveld. Og",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick Norwegian review. Say \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "en billett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "En te. Hva er klokka?",
+      "items": [
+        "i013",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"this morning\" in Norwegian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"this evening / tonight\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"this morning\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"which stop?\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Hvilken holdeplass?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"this morning\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + this morning + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "For deg. I morges. Litt",
+      "items": [
+        "i014",
+        "i093",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Let's look back at Norwegian. How do you say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "god",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "En til. Hva er klokka?",
+      "items": [
+        "i016",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Norwegian, how do you say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Norwegian: \"in the evening\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"this morning\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"in the evening\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Earlier you learned \"now\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "nå",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Norwegian phrase for \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + in the evening + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Hva heter du? På kvelden. Jeg heter...",
+      "items": [
+        "i017",
+        "i094",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Refresh your memory: \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "i dag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"noon\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "In Norwegian, to say \"one o'clock / an hour\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"in the evening\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Norwegian word for \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "From the previous lessons: \"tomorrow\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "i morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + in the evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Hyggelig å møte deg. På kvelden",
+      "items": [
+        "i019",
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + one o'clock / an hour + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg. En time. Du",
+      "items": [
+        "i020",
+        "i095",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"later\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"two o'clock / two hours\" in Norwegian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "to timer",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "to timer",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"one o'clock / an hour\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Norwegian, how do you say \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "to timer",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons in Norwegian: how do you say \"so / well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Altså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"two o'clock / two hours\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "to timer",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"so-so\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Sånn passe",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "En venn. En time",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + two o'clock / two hours + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Her er. To timer. Fru",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"this evening / tonight\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick Norwegian review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Og du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Norwegian phrase for \"two o'clock / two hours\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "to timer",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Norwegian: where are you from? (informal) + what time is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Hvor kommer du fra? Hva er klokka?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + noon + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jeg kommer fra... Midt på dagen. Jeg er...",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"thank you very much\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Tusen takk",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Norwegian (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Nordmann. Senere",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + this evening / tonight + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Engelsk. I kveld. Jeg bor i...",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"this morning\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Oslo + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Oslo. I morges",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Let's look back at Norwegian. How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + in the evening + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "London. På kvelden. To",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. En time",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + two o'clock / two hours + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Fire. To timer. Fem",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Earlier you learned \"a tea\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "En euro. Hva er klokka?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"in the evening\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + noon + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "En avis. Midt på dagen. Et frimerke",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Refresh your memory: \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Norwegian: that's all + later.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Det er alt. Senere",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a cinnamon bun + this evening / tonight + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "En skillingsbolle. I kveld. En croissant",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: bread + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Brød. I morges",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "From the previous lessons: \"a little\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Norwegian word for \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + in the evening + one / a (neuter).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Jeg tar... På kvelden. Et",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Et bakverk. En time",
+      "items": [
+        "i046",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + two o'clock / two hours + very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b093",
+      "target": "Det er veldig godt. To timer. Veldig godt",
+      "items": [
+        "i047",
+        "i096",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good evening + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b094",
+      "target": "God kveld. Hva er klokka?",
+      "items": [
+        "i049",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"what time is it?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hva er klokka?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"noon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "midt på dagen",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"later\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "senere",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"this evening / tonight\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "i kveld",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "i morges",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"in the evening\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "på kvelden",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"one o'clock / an hour\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en time",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"two o'clock / two hours\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "to timer",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"I get on\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jeg går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the next stop\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "neste holdeplass",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"is it far?\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Er det langt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the town centre\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sentrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a ticket\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en billett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"which stop?\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hvilken holdeplass?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"good (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "god",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nå",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"today\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "i dag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"tomorrow\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "i morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Excellent. Lesson 12 is done. Ready for the next one?",
+      "pause": 1.6
+    }
+  ]
+}

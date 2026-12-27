@@ -1,0 +1,1583 @@
+{
+  "lesson": 1,
+  "title": "Arriving at a café in Jakarta",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: Arriving at a café in Jakarta: greeting the waiter and asking for a coffee. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Satu kopi, tolong. Terima kasih",
+      "items": [
+        "i002",
+        "i003"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Saya ingin... Satu kopi, tolong",
+      "items": [
+        "i004",
+        "i002"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Sama-sama. Ya",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "For \"hello / good morning\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Listen in Indonesian: \"a coffee, please\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b004",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b004",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"hello / good morning\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"hello / good morning\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Tell me \"a coffee, please\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "In Indonesian, how do you say \"a coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: hello / good morning + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Selamat pagi. Satu kopi, tolong",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Try to say: hello / good morning + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b010",
+      "target": "Selamat pagi. Satu kopi, tolong",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "In Indonesian, to say \"thank you\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b011",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b011",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Can you say \"hello / good morning\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What is \"thank you\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Indonesian phrase for \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "How would you express \"thank you\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: thank you + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Terima kasih. Selamat pagi",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: thank you + hello / good morning + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b017",
+      "target": "Terima kasih. Selamat pagi. Satu kopi, tolong",
+      "items": [
+        "i003",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"I would like...\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Build a phrase: I would like... + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b019",
+      "target": "Saya ingin... Selamat pagi",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"I would like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What's the Indonesian word for \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you remember how to say \"I would like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: I would like... + a coffee, please + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "Saya ingin... Satu kopi, tolong. Terima kasih",
+      "items": [
+        "i004",
+        "i002",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Indonesian: I would like... + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Saya ingin... Terima kasih",
+      "items": [
+        "i004",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Indonesian: \"you're welcome / here you are\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"I would like...\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Tell me \"you're welcome / here you are\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Make a new sentence with: you're welcome / here you are + thank you + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b028",
+      "target": "Sama-sama. Terima kasih. Saya ingin...",
+      "items": [
+        "i005",
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "In Indonesian, how do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now put these together: you're welcome / here you are + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Sama-sama. Saya ingin...",
+      "items": [
+        "i005",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: you're welcome / here you are + a coffee, please + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "target": "Sama-sama. Satu kopi, tolong. Selamat pagi",
+      "items": [
+        "i005",
+        "i002",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "This is how you say \"yes\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b032",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b032",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Can you say \"you're welcome / here you are\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "What is \"yes\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Now build a new sentence: yes + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Ya. Sama-sama",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Give me the Indonesian phrase for \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Try to say: yes + you're welcome / here you are + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b037",
+      "target": "Ya. Sama-sama. Satu kopi, tolong",
+      "items": [
+        "i006",
+        "i005",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Put it together: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Ya. Selamat pagi",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "To express \"no\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b039",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b039",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "How would you express \"hello / good morning\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "How do you say \"yes\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Indonesian word for \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Do you remember how to say \"a coffee, please\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"no\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Now a new sentence: no + yes + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "Tidak. Ya. Terima kasih",
+      "items": [
+        "i007",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Build a phrase: no + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Tidak. Selamat pagi",
+      "items": [
+        "i007",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "The Indonesian phrase for \"goodbye\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b047",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b047",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Tell me \"no\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "In Indonesian, how do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"goodbye\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What is \"goodbye\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Combine these ideas: goodbye + no + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "Selamat tinggal. Tidak. Ya",
+      "items": [
+        "i008",
+        "i007",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Say it in Indonesian: goodbye + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "target": "Selamat tinggal. Selamat pagi",
+      "items": [
+        "i008",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Make a new sentence with: goodbye + a coffee, please + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b054",
+      "target": "Selamat tinggal. Satu kopi, tolong. Tidak",
+      "items": [
+        "i008",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now put these together: goodbye + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Selamat tinggal. Terima kasih",
+      "items": [
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Give me the Indonesian phrase for \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "How would you express \"goodbye\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Try this combination: no + I would like... + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b058",
+      "target": "Tidak. Saya ingin... Selamat tinggal",
+      "items": [
+        "i007",
+        "i004",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Now build a new sentence: you're welcome / here you are + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Sama-sama. Ya",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Try to say: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Tidak. Ya. Selamat tinggal",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Put it together: you're welcome / here you are + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Sama-sama. Tidak",
+      "items": [
+        "i005",
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now a new sentence: goodbye + I would like... + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Selamat tinggal. Saya ingin... Sama-sama",
+      "items": [
+        "i008",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"you're welcome / here you are\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Build a phrase: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Ya. Selamat pagi",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Combine these ideas: no + a coffee, please + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Tidak. Satu kopi, tolong. Selamat tinggal",
+      "items": [
+        "i007",
+        "i002",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Say it in Indonesian: thank you + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Terima kasih. Saya ingin...",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Make a new sentence with: yes + I would like... + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Ya. Saya ingin... Tidak",
+      "items": [
+        "i006",
+        "i004",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now put these together: goodbye + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Selamat tinggal. Sama-sama",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Try this combination: a coffee, please + yes + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b069",
+      "target": "Satu kopi, tolong. Ya. Terima kasih",
+      "items": [
+        "i002",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "What's the Indonesian word for \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: no + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Tidak. Selamat tinggal",
+      "items": [
+        "i007",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: a coffee, please + goodbye + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Satu kopi, tolong. Selamat tinggal. Terima kasih",
+      "items": [
+        "i002",
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: I would like... + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Saya ingin... Selamat pagi",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: you're welcome / here you are + a coffee, please + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Sama-sama. Satu kopi, tolong. Tidak",
+      "items": [
+        "i005",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Build a phrase: thank you + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Terima kasih. Saya ingin...",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Do you remember how to say \"no\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Combine these ideas: you're welcome / here you are + I would like... + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Sama-sama. Saya ingin... Ya",
+      "items": [
+        "i005",
+        "i004",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Say it in Indonesian: goodbye + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Selamat tinggal. Sama-sama",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Make a new sentence with: hello / good morning + yes + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b079",
+      "target": "Selamat pagi. Ya. Satu kopi, tolong",
+      "items": [
+        "i001",
+        "i006",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now put these together: thank you + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Terima kasih. Tidak",
+      "items": [
+        "i003",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Try this combination: goodbye + hello / good morning + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b081",
+      "target": "Selamat tinggal. Selamat pagi. Satu kopi, tolong",
+      "items": [
+        "i008",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: thank you + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Terima kasih. Selamat pagi",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Say \"goodbye\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: I would like... + a coffee, please + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Saya ingin... Satu kopi, tolong. Sama-sama",
+      "items": [
+        "i004",
+        "i002",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Put it together: yes + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Ya. Terima kasih",
+      "items": [
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: no + I would like... + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Tidak. Saya ingin... Sama-sama",
+      "items": [
+        "i007",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: yes + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Ya. Sama-sama",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Tidak. Ya. Selamat tinggal",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Say it in Indonesian: hello / good morning + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Selamat pagi. Tidak",
+      "items": [
+        "i001",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b090",
+      "say": "Listen to the cue: \"hello / good morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Your partner says: \"a coffee, please\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "They ask for \"thank you\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Someone asks for this: \"you're welcome / here you are\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "You hear: \"yes\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person wants this: \"no\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "They say: \"goodbye\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Say it once more: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Selamat pagi",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again with the voice: \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Satu kopi, tolong",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "One more repetition: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again, please: \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "One more time: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Let's hear it again: \"no\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Very good. Lesson 1 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

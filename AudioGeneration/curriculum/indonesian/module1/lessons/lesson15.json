@@ -1,0 +1,1784 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Saya suka... Keju",
+      "items": [
+        "i113",
+        "i116"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Saya tidak suka... Ikan",
+      "items": [
+        "i114",
+        "i120"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Saya suka... Cokelat",
+      "items": [
+        "i113",
+        "i117"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "For \"I like...\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Saya suka...",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"I like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"I like...\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Earlier you learned \"that one (masculine)\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "itu",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I like... + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong. Saya suka... Terima kasih",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Saya ingin... Saya suka...",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"I don't like...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"I like...\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Indonesian, how do you say \"I don't like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Refresh your memory: \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "itu mahal",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I don't like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "From the previous lessons: \"cheap / inexpensive (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "murah",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + I don't like... + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Sama-sama. Saya tidak suka... Ya",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + I like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Tidak. Saya suka...",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "In Indonesian, to say \"very / a lot\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I don't like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Indonesian phrase for \"very / a lot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons in Indonesian: how do you say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "pasar",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"very / a lot\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Do you still remember how to say \"apples\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "apel",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + very / a lot + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Selamat tinggal. Sangat. Air",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Indonesian: how much is it? + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Berapa harganya? Saya suka...",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is how to say \"the cheese\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"very / a lot\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Indonesian word for \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick Indonesian review. Say \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "stroberi",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the cheese\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + the cheese + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Satu. Keju. Dan",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "What was \"a kilo of...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "satu kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Satu teh. Saya suka...",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Listen, then repeat in Indonesian: \"the chocolate\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the cheese\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the chocolate\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Let's look back at Indonesian. How do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "ini",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Indonesian, how do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the chocolate + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Untuk Anda. Cokelat. Sedikit",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Earlier you learned \"zero\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "nol",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Satu lagi. Saya suka...",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"I like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "This is how you say \"the vegetables\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the chocolate\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Indonesian phrase for \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Refresh your memory: \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "nomor telepon saya",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"the vegetables\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + the vegetables + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Siapa nama Anda? Sayuran. Nama saya...",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "From the previous lessons: \"what is your number? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Berapa nomor Anda?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"I don't like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "To express \"the meat\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Indonesian word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"the meat\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "From earlier lessons in Indonesian: how do you say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "enam",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"the meat\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + the vegetables.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Senang berkenalan. Sayuran",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the meat + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Saya. Daging. Anda",
+      "items": [
+        "i020",
+        "i119",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"very / a lot\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "The Indonesian phrase for \"the fish\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "ikan",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "ikan",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Indonesian, how do you say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"the fish\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "ikan",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"seven\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "tujuh",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the fish\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "ikan",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "A quick Indonesian review. Say \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "sekarang",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Seorang teman. Daging",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the fish + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Ini dia. Ikan. Bu",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Indonesian phrase for \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"today\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "hari ini",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"the fish\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "ikan",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Indonesian: where are you from? (informal) + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Anda dari mana? Saya suka...",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + I don't like... + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Saya dari... Saya tidak suka... Saya adalah...",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Let's look back at Indonesian. How do you say \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "besok",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Indonesian (male) + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Orang Indonesia. Sangat",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + the cheese + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Bahasa Inggris. Keju. Saya tinggal di...",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the chocolate\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Jakarta + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Jakarta. Cokelat",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Earlier you learned \"so / well\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Jadi",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + the vegetables + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "London. Sayuran. Dua",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tiga. Daging",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the fish + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Empat. Ikan. Lima",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Refresh your memory: \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "sebuah koran",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Satu euro. Saya suka...",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Indonesian word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a stamp + I don't like... + that's all.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Sebuah perangko. Saya tidak suka... Itu saja",
+      "items": [
+        "i039",
+        "i114",
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "From the previous lessons: \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "sebuah perangko",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Indonesian: a local cake or pastry + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Kue. Sangat",
+      "items": [
+        "i041",
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a croissant + the cheese + bread.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Sebuah croissant. Keju. Roti",
+      "items": [
+        "i042",
+        "i116",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: I'll take... + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Saya ambil... Cokelat",
+      "items": [
+        "i044",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "From earlier lessons in Indonesian: how do you say \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Itu saja",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the meat\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: one / a (feminine) + the vegetables + a pastry.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Sebuah. Sayuran. Kue kecil",
+      "items": [
+        "i045",
+        "i118",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: it is very good + the meat.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Ini sangat enak. Daging",
+      "items": [
+        "i047",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: very good + the fish + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Sangat enak. Ikan. Selamat malam",
+      "items": [
+        "i048",
+        "i120",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good night + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Selamat tidur. Saya suka...",
+      "items": [
+        "i050",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya suka...",
+      "items": [
+        "i113"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"I don't like...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya tidak suka...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"very / a lot\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sangat",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the cheese\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "keju",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the chocolate\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cokelat",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the vegetables\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sayuran",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the meat\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "daging",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the fish\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ikan",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "itu",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"it's expensive\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "itu mahal",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"cheap / inexpensive (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "murah",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pasar",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"apples\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "apel",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"strawberries\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stroberi",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a kilo of...\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "satu kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"this one (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ini",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nol",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"my phone number\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nomor telepon saya",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"what is your number? (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Berapa nomor Anda?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "enam",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"seven\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tujuh",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"now\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sekarang",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"today\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hari ini",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"tomorrow\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "besok",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jadi",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a newspaper\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sebuah koran",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a stamp\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sebuah perangko",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Very good. Lesson 15 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1788 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Grande. Pequeno",
+      "items": [
+        "i193",
+        "i194"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "O tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "O provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"big\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. Grande",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"big\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "A que horas?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + big + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. Grande. Obrigado",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... Grande",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"small (masculine)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "no",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "eno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "queno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"big\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"small (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"the port\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "o porto",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"small (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Portuguese review. Say \"a return ticket\".",
+      "pause": 6
+    },
+    {
+      "beat": "b015",
+      "target": "um bilhete de ida e volta",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Try this combination: you're welcome / here you are + small (masculine) + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. Pequeno. Sim",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "What was \"the beach\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "a praia",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"red (masculine)\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "ho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "melho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"small (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"red (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Portuguese. How do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "o cais",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Portuguese word for \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: no + small (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Não. Pequeno",
+      "items": [
+        "i007",
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + red (masculine) + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Adeus. Vermelho. Água",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Portuguese: \"too expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"the boat\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "o barco",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Do you remember how to say \"red (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Say \"too expensive\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Tell me \"too expensive\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Refresh your memory: \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "a ilha",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: how much is it? + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Quanto custa? Vermelho",
+      "items": [
+        "i010",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + too expensive + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Um. Demasiado caro. E",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"I'll take it\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "In Portuguese, how do you say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Can you say \"I'll take it\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Vamos lá!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What is \"I'll take it\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons in Portuguese: how do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "a chuva",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Build a phrase: a tea + too expensive.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Um chá. Demasiado caro",
+      "items": [
+        "i013",
+        "i196"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Give me the Portuguese phrase for \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "To express \"the size\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"I'll take it\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"the size\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you still remember how to say \"the sea\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "o mar",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What's the Portuguese word for \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Combine these ideas: for you (polite) + too expensive + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Para si. Demasiado caro. Um pouco",
+      "items": [
+        "i014",
+        "i196",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "A quick Portuguese review. Say \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "o vento",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say it in Portuguese: one more + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Mais um. Levo-o",
+      "items": [
+        "i016",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"small (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "The Portuguese phrase for \"the fitting room\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"the size\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me \"the fitting room\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"it is raining\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Está a chover",
+      "items": [
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "In Portuguese, how do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Make a new sentence with: what is your name? (polite) + I'll take it + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Como se chama? Levo-o. Chamo-me...",
+      "items": [
+        "i017",
+        "i197",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now put these together: nice to meet you + the size.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Muito prazer. O tamanho",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "You say \"a gift\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Can you say \"red (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is \"the fitting room\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Give me the Portuguese phrase for \"a gift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "How would you express \"a gift\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Portuguese. How do you say \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Está bom tempo",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"shall we go?\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Vamos embora?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try this combination: I / me + the size + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Eu. O tamanho. O senhor",
+      "items": [
+        "i020",
+        "i198",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a friend (male) + the fitting room.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Um amigo. O provador",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "How do you say \"too expensive\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "What's the Portuguese word for \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"have a good evening\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Tenha uma boa noite",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: here is + a gift + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Aqui está. Um presente. Senhora",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "From the previous lessons: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "São duas horas",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Put it together: where are you from? (informal) + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "De onde és? Grande",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now a new sentence: I am from... + small (masculine) + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Sou de... Pequeno. Sou...",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Build a phrase: Portuguese (male) + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Português. Vermelho",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you remember how to say \"I'll take it\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "From earlier lessons in Portuguese: how do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "já",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Combine these ideas: English + too expensive + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Inglês. Demasiado caro. Moro em...",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Say it in Portuguese: Lisbon + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Lisboa. Levo-o",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Make a new sentence with: London + the size + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. O tamanho. Dois",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Do you still remember how to say \"the cheese\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "o queijo",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now put these together: three + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Três. O provador",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Say \"the size\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try this combination: four + a gift + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Quatro. Um presente. Cinco",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "A quick Portuguese review. Say \"the chocolate\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "o chocolate",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Um euro. Grande",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + small (masculine) + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Um jornal. Pequeno. Um selo",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "É tudo. Vermelho",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What was \"the vegetables\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "os legumes",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: a pastel de nata (Portuguese custard tart) + too expensive + a croissant.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b088",
+      "target": "Um pastel de nata. Demasiado caro. Um croissant",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Tell me \"the fitting room\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Build a phrase: bread + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "O pão. Levo-o",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Combine these ideas: I'll take... + the size + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Levo... O tamanho. Uma",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Say it in Portuguese: a pastry + the fitting room.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Um pastel. O provador",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"big\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "grande",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"small (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "pequeno",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"red (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "vermelho",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"too expensive\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "demasiado caro",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"I'll take it\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Levo-o",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o tamanho",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"the fitting room\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o provador",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"a gift\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "um presente",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"at what time?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "A que horas?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"the port\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o porto",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"a return ticket\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "um bilhete de ida e volta",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"the beach\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "a praia",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"the pier / quay\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o cais",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o barco",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"the island\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "a ilha",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"let's go!\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Vamos lá!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "a chuva",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"the sea\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o mar",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"the wind\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o vento",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"it is raining\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Está a chover",
+      "items": [
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"the weather is nice\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Está bom tempo",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Vamos embora?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"have a good evening\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Tenha uma boa noite",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"it is two o'clock\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "São duas horas",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "já",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"the cheese\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "o queijo",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Well done. You have finished lesson 25. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

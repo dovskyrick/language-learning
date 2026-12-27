@@ -1,0 +1,1741 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Dichtbij. Ver",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "De metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "De straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"to the left\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Naar links",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"to the left\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"to the left\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"the square\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + to the left + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Naar links. Dank u wel",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Naar links",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"to the right\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"to the left\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"here\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"to the right\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + to the right + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Graag gedaan. Naar rechts. Ja",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"there\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nee. Naar links",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"near\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"to the right\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Dutch. How do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"near\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + near + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Tot ziens. Dichtbij. Water",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Dutch: how much is it? + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoeveel kost het? Naar links",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"far\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"excuse me (polite)\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"near\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Dutch word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"far\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Één. Ver. En",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Een thee. Naar links",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Dutch phrase for \"the metro\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"far\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"the metro\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Dutch, how do you say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + the metro + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b038",
+      "target": "Voor u. De metro. Een beetje",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Nog één. Naar links",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "You say \"the street\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"to the left\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"the metro\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Dutch phrase for \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"the street\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From earlier lessons in Dutch: how do you say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + the street + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Hoe heet u? De straat. Ik heet...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Do you still remember how to say \"I'm well\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Here is the Dutch phrase for \"at the corner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"to the right\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Dutch word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"at the corner\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"at the corner\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "A quick Dutch review. Say \"so-so\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + the street.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Aangenaam. De straat",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + at the corner + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Ik. Op de hoek. U",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "For \"turn right (polite command)\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"near\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Dutch, how do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"turn right (polite command)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"turn right (polite command)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"and you? (informal)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + at the corner.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Een vriend. Op de hoek",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Let's look back at Dutch. How do you say \"thank you very much\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Alstublieft. Sla rechtsaf. Mevrouw",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Dutch phrase for \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"turn right (polite command)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Dutch: where are you from? (informal) + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Waar komt u vandaan? Naar links",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Earlier you learned \"see you soon\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + to the right + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Ik kom uit... Naar rechts. Ik ben...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Dutch (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nederlands. Dichtbij",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + far + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Engels. Ver. Ik woon in...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Amsterdam + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Amsterdam. De metro",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"the metro\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Refresh your memory: \"Dutch (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + the street + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Londen. De straat. Twee",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Drie. Op de hoek",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + turn right (polite command) + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Vier. Sla rechtsaf. Vijf",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Één euro. Naar links",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Dutch word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: a newspaper + to the right + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Een krant. Naar rechts. Een postzegel",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Dutch: that's all + near.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Dat is alles. Dichtbij",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From earlier lessons in Dutch: how do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a stroopwafel (Dutch waffle biscuit) + far + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Een stroopwafel. Ver. Een croissant",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: bread + the metro.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Het brood. De metro",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: I'll take... + the street + the (common gender).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Ik neem... De straat. De",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"at the corner\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Do you still remember how to say \"Amsterdam\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: a pastry + at the corner.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Een gebakje. Op de hoek",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: it is very good + turn right (polite command) + very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b090",
+      "target": "Het is heel lekker. Sla rechtsaf. Heel lekker",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: good evening + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Goedenavond. Naar links",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: good night + to the right + how are you? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Goedenacht. Naar rechts. Hoe gaat het?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Goedemorgen. Dichtbij",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"to the left\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "naar links",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"to the right\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "naar rechts",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"near\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dichtbij",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"far\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ver",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the street\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de straat",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"at the corner\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "op de hoek",
+      "items": [
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"turn right (polite command)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sla rechtsaf",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the square\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"here\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"there\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"straight ahead\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"where is...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the hotel\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I'm well\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"so-so\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"and you? (informal)\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"thank you very much\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"Dutch (male)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"English\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 9. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1797 @@
+{
+  "lesson": 21,
+  "title": "At the hotel",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the hotel: a room, the key, for three nights, breakfast. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"a room\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Bir oda",
+      "items": [
+        "i001",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"a room\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"late\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "geç",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + a room + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Bir oda. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i161",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Bir oda",
+      "items": [
+        "i004",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"the key\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"a room\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the key\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"together\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "birlikte",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"of course\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "elbette",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + the key + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Anahtar. Evet",
+      "items": [
+        "i005",
+        "i162",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Bir oda",
+      "items": [
+        "i007",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"for three nights\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the key\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"for three nights\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bir bardak",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"for three nights\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"shall we go?\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Gidelim mi?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + for three nights + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Üç gece için. Su",
+      "items": [
+        "i008",
+        "i163",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: how much is it? + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ne kadar? Bir oda",
+      "items": [
+        "i010",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Turkish phrase for \"breakfast\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"for three nights\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"breakfast\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Akşamınız iyi olsun",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Turkish word for \"breakfast\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: one + breakfast + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Bir. Kahvaltı. Ve",
+      "items": [
+        "i011",
+        "i164",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "saat iki",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Bir çay. Bir oda",
+      "items": [
+        "i013",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the reception\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"breakfast\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the reception\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Turkish: how do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "zaten",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the reception\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the reception + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Sizin için. Resepsiyon. Biraz",
+      "items": [
+        "i014",
+        "i165",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"the family\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "aile",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + a room.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Bir tane daha. Bir oda",
+      "items": [
+        "i016",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Turkish: \"a lift\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the reception\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"a lift\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "karım",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Turkish phrase for \"a lift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + a lift + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Adınız ne? Bir asansör. Benim adım...",
+      "items": [
+        "i017",
+        "i166",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"my husband\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "kocam",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"the key\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Turkish, to say \"the bathroom\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"a lift\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Turkish word for \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "çocuklarım",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the bathroom\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Build a phrase: nice to meet you + a lift.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Memnun oldum. Bir asansör",
+      "items": [
+        "i019",
+        "i166"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Combine these ideas: I / me + the bathroom + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Ben. Banyo. Siz",
+      "items": [
+        "i020",
+        "i167",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"for three nights\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"available / free (masculine)\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the bathroom\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Turkish, how do you say \"available / free (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"my brother\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "erkek kardeşim",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"available / free (masculine)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Refresh your memory: \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Turkish: a friend (male) + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Bir arkadaş. Banyo",
+      "items": [
+        "i022",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Make a new sentence with: here is + available / free (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Buyurun. Müsait. Hanımefendi",
+      "items": [
+        "i023",
+        "i168",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"breakfast\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"a table for two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Turkish phrase for \"available / free (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: where are you from? (informal) + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nerelisin? Bir oda",
+      "items": [
+        "i025",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: I am from... + the key + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Ben ...lıyım... Anahtar. Ben ...yım...",
+      "items": [
+        "i026",
+        "i162",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons in Turkish: how do you say \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "menü",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: Turkish (male) + for three nights.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Türk. Üç gece için",
+      "items": [
+        "i028",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try to say: English + breakfast + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "İngilizce. Kahvaltı. ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i164",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the reception\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Istanbul + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "İstanbul. Resepsiyon",
+      "items": [
+        "i031",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Do you still remember how to say \"the bill\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "hesap",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: London + a lift + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Bir asansör. Iki",
+      "items": [
+        "i032",
+        "i166",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: three + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Üç. Banyo",
+      "items": [
+        "i034",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Combine these ideas: four + available / free (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Dört. Müsait. Beş",
+      "items": [
+        "i035",
+        "i168",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "A quick Turkish review. Say \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Uzak mı?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Turkish: one euro + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Bir euro. Bir oda",
+      "items": [
+        "i037",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"a lift\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a newspaper + the key + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Bir gazete. Anahtar. Bir pul",
+      "items": [
+        "i038",
+        "i162",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"the bus\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "otobüs",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: that's all + for three nights.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Hepsi bu. Üç gece için",
+      "items": [
+        "i040",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + breakfast + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bir simit. Kahvaltı. Bir kruvasan",
+      "items": [
+        "i041",
+        "i164",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ekmek. Resepsiyon",
+      "items": [
+        "i043",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Let's look back at Turkish. How do you say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "şehir merkezi",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Turkish word for \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + a lift + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Alıyorum... Bir asansör. Bir adet",
+      "items": [
+        "i044",
+        "i166",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + the bathroom.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Bir hamur işi. Banyo",
+      "items": [
+        "i046",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + available / free (masculine) + very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Çok lezzetli. Müsait. Çok iyi",
+      "items": [
+        "i047",
+        "i168",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Build a phrase: good evening + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "İyi akşamlar. Bir oda",
+      "items": [
+        "i049",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a room\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the key\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"for three nights\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "üç gece için",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"breakfast\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kahvaltı",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the reception\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "resepsiyon",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a lift\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir asansör",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the bathroom\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"available / free (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"late\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "geç",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"together\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "birlikte",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"of course\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "elbette",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"a glass\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir bardak",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Gidelim mi?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"have a good evening\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Akşamınız iyi olsun",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"it is two o'clock\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "saat iki",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zaten",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the family\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "aile",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"my wife\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "karım",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my husband\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kocam",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my children\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "çocuklarım",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "erkek kardeşim",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a reservation\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a table for two\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the menu\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "menü",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the bill\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hesap",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"is it far?\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Uzak mı?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the bus\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "otobüs",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 21. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

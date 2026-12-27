@@ -1,0 +1,1744 @@
+{
+  "lesson": 29,
+  "title": "On the phone",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: On the phone: call me, my number, later, see you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"call me (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + call me (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Proszę do mnie zadzwonić",
+      "items": [
+        "i001",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"call me (polite)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"call me (polite)\" in Polish.",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"maybe\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "może",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + call me (polite) + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Proszę do mnie zadzwonić. Dziękuję",
+      "items": [
+        "i002",
+        "i225",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"I will go\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Pójdę",
+      "items": [
+        "i217"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"my number\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Now build a new sentence: I would like... + call me (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b011",
+      "target": "Chciałbym... Proszę do mnie zadzwonić",
+      "items": [
+        "i004",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"call me (polite)\" in Polish.",
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "In Polish, how do you say \"my number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"my number\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"I want to see...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Chcę zobaczyć...",
+      "items": [
+        "i218"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + my number + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Mój numer. Tak",
+      "items": [
+        "i005",
+        "i226",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Here is how to say \"I'll call you back (polite)\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"I have to go\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Muszę iść",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"my number\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"I'll call you back (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"I'll call you back (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Let's look back at Polish. How do you say \"the museum\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "muzeum",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: no + my number.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Nie. Mój numer",
+      "items": [
+        "i007",
+        "i226"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + I'll call you back (polite) + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Oddzwonię. Woda",
+      "items": [
+        "i008",
+        "i227",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Polish: \"in an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"I'll call you back (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Polish word for \"in an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Earlier you learned \"the park\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "park",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"in an hour\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Refresh your memory: \"an exhibition\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "wystawa",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: how much is it? + I'll call you back (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Ile to kosztuje? Oddzwonię",
+      "items": [
+        "i010",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: one + in an hour + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Za godzinę. I",
+      "items": [
+        "i011",
+        "i228",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"see you later\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"in an hour\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"see you later\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "wkrótce",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Polish, how do you say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons in Polish: how do you say \"gladly\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Polish: a tea + in an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Herbata. Za godzinę",
+      "items": [
+        "i013",
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Make a new sentence with: for you (polite) + see you later + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b040",
+      "target": "Dla pana. Do zobaczenia później. Trochę",
+      "items": [
+        "i014",
+        "i229",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "To express \"hello (on the phone)\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"call me (polite)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"see you later\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Polish phrase for \"hello (on the phone)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"hello (on the phone)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"do you want...? (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick Polish review. Say \"with pleasure\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: one more + see you later.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jeszcze jeden. Do zobaczenia później",
+      "items": [
+        "i016",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "The Polish phrase for \"who is speaking?\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"my number\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Polish word for \"hello (on the phone)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"who is speaking?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Say \"who is speaking?\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"at my place\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Let's look back at Polish. How do you say \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: what is your name? (polite) + see you later + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b056",
+      "target": "Jak się pan nazywa? Do zobaczenia później. Nazywam się...",
+      "items": [
+        "i017",
+        "i229",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b057",
+      "say": "You say \"a message\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"I'll call you back (polite)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Polish, how do you say \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"a message\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What is \"a message\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"the pier / quay\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "pomost",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Refresh your memory: \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "łódź",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + see you later.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Miło mi. Do zobaczenia później",
+      "items": [
+        "i019",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: I / me + hello (on the phone) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Ja. Halo? Pan",
+      "items": [
+        "i020",
+        "i230",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Polish phrase for \"in an hour\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "How would you express \"a message\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"the island\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "wyspa",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend (male) + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Przyjaciel. Kto mówi?",
+      "items": [
+        "i022",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here is + a message + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Oto. Wiadomość. Pani",
+      "items": [
+        "i023",
+        "i232",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons in Polish: how do you say \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Chodźmy!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Build a phrase: where are you from? (informal) + call me (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "target": "Skąd jesteś? Proszę do mnie zadzwonić",
+      "items": [
+        "i025",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: I am from... + my number + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Jestem z... Mój numer. Jestem...",
+      "items": [
+        "i026",
+        "i226",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "How do you say \"see you later\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Do you still remember how to say \"the family\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Say it in Polish: Polish (male) + I'll call you back (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Polak. Oddzwonię",
+      "items": [
+        "i028",
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Make a new sentence with: English + in an hour + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Angielski. Za godzinę. Mieszkam w...",
+      "items": [
+        "i029",
+        "i228",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: Warsaw + see you later.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Warszawa. Do zobaczenia później",
+      "items": [
+        "i031",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "A quick Polish review. Say \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try this combination: London + hello (on the phone) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londyn. Halo? Dwa",
+      "items": [
+        "i032",
+        "i230",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: three + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Trzy. Kto mówi?",
+      "items": [
+        "i034",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Polish word for \"hello (on the phone)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"my husband\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: four + a message + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Cztery. Wiadomość. Pięć",
+      "items": [
+        "i035",
+        "i232",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Put it together: one euro + call me (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "target": "Jedno euro. Proszę do mnie zadzwonić",
+      "items": [
+        "i037",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: a newspaper + my number + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Gazeta. Mój numer. Znaczek",
+      "items": [
+        "i038",
+        "i226",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Let's look back at Polish. How do you say \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Build a phrase: that's all + I'll call you back (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "To wszystko. Oddzwonię",
+      "items": [
+        "i040",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"who is speaking?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + in an hour + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Pączek. Za godzinę. Rogalik",
+      "items": [
+        "i041",
+        "i228",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Earlier you learned \"where are you from? (informal)\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Say it in Polish: bread + see you later.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Chleb. Do zobaczenia później",
+      "items": [
+        "i043",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Make a new sentence with: I'll take... + hello (on the phone) + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Biorę... Halo? Jedna",
+      "items": [
+        "i044",
+        "i230",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now put these together: a pastry + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ciastko. Kto mówi?",
+      "items": [
+        "i046",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Try this combination: it is very good + a message + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b095",
+      "target": "To jest bardzo dobre. Wiadomość. Bardzo dobre",
+      "items": [
+        "i047",
+        "i232",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"call me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Proszę do mnie zadzwonić",
+      "items": [
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"my number\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "mój numer",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"I'll call you back (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Oddzwonię",
+      "items": [
+        "i227"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"in an hour\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "za godzinę",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"see you later\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Do zobaczenia później",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"hello (on the phone)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Halo?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"who is speaking?\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Kto mówi?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"a message\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "wiadomość",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"maybe\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "może",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"I will go\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Pójdę",
+      "items": [
+        "i217"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"I want to see...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chcę zobaczyć...",
+      "items": [
+        "i218"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"I have to go\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Muszę iść",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"the museum\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "muzeum",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"the park\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "park",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"an exhibition\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "wystawa",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"soon\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "wkrótce",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"gladly\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"do you want...? (informal)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"with pleasure\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"at my place\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"to have dinner\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"the pier / quay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "pomost",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "That is the end of lesson 29. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

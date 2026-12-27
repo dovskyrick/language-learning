@@ -54,6 +54,16 @@ const ROBOT_VOICE: Record<string, string> = {
   spanish: 'mb-es1',
   finnish: 'fi',
   danish: 'da',
+  portuguese: 'pt',
+  dutch: 'nl',
+  turkish: 'tr',
+  polish: 'pl',
+  vietnamese: 'vi',
+  indonesian: 'id',
+  swedish: 'sv',
+  czech: 'cs',
+  norwegian: 'nb',
+  romanian: 'ro',
 };
 const ROBOT: RobotVoice = { voice: ROBOT_VOICE[language] ?? 'mb-gr2', speed: 140, pitch: 50 };
 const PREVIEW_LANG: Record<string, string> = {
@@ -63,6 +73,16 @@ const PREVIEW_LANG: Record<string, string> = {
   spanish: 'es',
   finnish: 'fi',
   danish: 'da',
+  portuguese: 'pt',
+  dutch: 'nl',
+  turkish: 'tr',
+  polish: 'pl',
+  vietnamese: 'vi',
+  indonesian: 'id',
+  swedish: 'sv',
+  czech: 'cs',
+  norwegian: 'nb',
+  romanian: 'ro',
 };
 const PREVIEW_VOICE = { narrator: 'en', target: PREVIEW_LANG[language] ?? 'el' };
 const LEAD_IN = 0.5; // seconds of silence at the very start

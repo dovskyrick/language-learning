@@ -1,0 +1,1746 @@
+{
+  "lesson": 11,
+  "title": "Taking the bus",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Taking the bus: a ticket, to the centre, which stop. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "En biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bussen. Centrum",
+      "items": [
+        "i081",
+        "i082"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the bus\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Bussen",
+      "items": [
+        "i001",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"the bus\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "okej",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the bus + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. Bussen. Tack",
+      "items": [
+        "i002",
+        "i081",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Bussen",
+      "items": [
+        "i004",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"the town centre\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"the bus\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the town centre\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"okay / agreed\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "överens",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Swedish review. Say \"sorry (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Förlåt",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + the town centre + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Varsågod. Centrum. Ja",
+      "items": [
+        "i005",
+        "i082",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. Bussen",
+      "items": [
+        "i007",
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"a ticket\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the town centre\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"a ticket\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"good (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bra",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Swedish. How do you say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + a ticket + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Hej då. En biljett. Vatten",
+      "items": [
+        "i008",
+        "i083",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Swedish: how much is it? + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hur mycket kostar det? Bussen",
+      "items": [
+        "i010",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Swedish phrase for \"which stop?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"a ticket\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"which stop?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"today\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "idag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Swedish word for \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + which stop? + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "En. Vilken hållplats? Och",
+      "items": [
+        "i011",
+        "i084",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "imorgon",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Ett te. Bussen",
+      "items": [
+        "i013",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"I get on\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"which stop?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"I get on\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"so / well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Alltså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"I get on\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + I get on + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "För er. Jag går på. Lite",
+      "items": [
+        "i014",
+        "i085",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Swedish: how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "En till. Bussen",
+      "items": [
+        "i016",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Swedish, how do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Swedish: \"I get off\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"I get on\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"I get off\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"near\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Swedish phrase for \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + I get off + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Vad heter ni? Jag går av. Jag heter...",
+      "items": [
+        "i017",
+        "i086",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Swedish review. Say \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"the town centre\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Swedish, to say \"the next stop\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"I get off\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Swedish word for \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the metro\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the next stop\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + I get off.",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Trevligt att träffas. Jag går av",
+      "items": [
+        "i019",
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the next stop + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Jag. Nästa hållplats. Ni",
+      "items": [
+        "i020",
+        "i087",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"a ticket\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"is it far?\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the next stop\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Swedish, how do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Swedish. How do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"is it far?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"a croissant\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "en croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the next stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "En vän. Nästa hållplats",
+      "items": [
+        "i022",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + is it far? + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Här är. Är det långt? Fru",
+      "items": [
+        "i023",
+        "i088",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"which stop?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "bröd",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Swedish phrase for \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Swedish: where are you from? (informal) + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Var kommer du ifrån? Bussen",
+      "items": [
+        "i025",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + the town centre + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Jag kommer från... Centrum. Jag är...",
+      "items": [
+        "i026",
+        "i082",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Jag tar...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Swedish (male) + a ticket.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Svensk. En biljett",
+      "items": [
+        "i028",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + which stop? + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Engelska. Vilken hållplats? Jag bor i...",
+      "items": [
+        "i029",
+        "i084",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"I get on\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Stockholm + I get on.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Stockholm. Jag går på",
+      "items": [
+        "i031",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Swedish: how do you say \"one / a (neuter)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "ett",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + I get off + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "London. Jag går av. Två",
+      "items": [
+        "i032",
+        "i086",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the next stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Nästa hållplats",
+      "items": [
+        "i034",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + is it far? + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Fyra. Är det långt? Fem",
+      "items": [
+        "i035",
+        "i088",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"a coffee, please\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "En kaffe, tack",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "En euro. Bussen",
+      "items": [
+        "i037",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"I get off\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + the town centre + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "En tidning. Centrum. Ett frimärke",
+      "items": [
+        "i038",
+        "i082",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Swedish review. Say \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Tack",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Swedish: that's all + a ticket.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Det är allt. En biljett",
+      "items": [
+        "i040",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a cinnamon bun + which stop? + a pastry.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "En kanelbulle. Vilken hållplats? En bakelse",
+      "items": [
+        "i041",
+        "i084",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: it is very good + I get on.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b088",
+      "target": "Det är mycket gott. Jag går på",
+      "items": [
+        "i047",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"I would like...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Jag skulle vilja...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Swedish word for \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: very good + I get off + good evening.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b091",
+      "target": "Mycket gott. Jag går av. God kväll",
+      "items": [
+        "i048",
+        "i086",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: good night + the next stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "God natt. Nästa hållplats",
+      "items": [
+        "i050",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: how are you? (informal) + is it far? + I'm well.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "Hur mår du? Är det långt? Jag mår bra",
+      "items": [
+        "i051",
+        "i088",
+        "i052"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: so-so + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sådär. Bussen",
+      "items": [
+        "i053",
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bussen",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the town centre\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a ticket\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en biljett",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"which stop?\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vilken hållplats?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"I get on\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jag går på",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jag går av",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the next stop\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nästa hållplats",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"is it far?\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Är det långt?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "okej",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"okay / agreed\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "överens",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"sorry (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Förlåt",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"good (masculine)\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bra",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"now\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "idag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"tomorrow\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "imorgon",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"so / well\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Alltså",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"near\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"far\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the metro\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the street\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"bread\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bröd",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 11. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

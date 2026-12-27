@@ -1,0 +1,1797 @@
+{
+  "lesson": 14,
+  "title": "At the market",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the market: fruit, a kilo of, this one, that one, how much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "O mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Um quilo de... Maçãs",
+      "items": [
+        "i108",
+        "i106"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Um quilo de... Morangos",
+      "items": [
+        "i108",
+        "i107"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Este. Aquele",
+      "items": [
+        "i109",
+        "i110"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "É caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"the market\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + the market.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. O mercado",
+      "items": [
+        "i001",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"the market\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "oito",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + the market + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. O mercado. Obrigado",
+      "items": [
+        "i002",
+        "i105",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... O mercado",
+      "items": [
+        "i004",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"apples\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"the market\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"apples\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"nine\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"apples\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Portuguese review. Say \"ten\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "dez",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try this combination: you're welcome / here you are + apples + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. Maçãs. Sim",
+      "items": [
+        "i005",
+        "i106",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Não. O mercado",
+      "items": [
+        "i007",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"strawberries\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "gos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "rangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"apples\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"strawberries\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"zero\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Portuguese word for \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Portuguese. How do you say \"my phone number\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "o meu número de telefone",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + strawberries + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Adeus. Morangos. Água",
+      "items": [
+        "i008",
+        "i107",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + the market.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Quanto custa? O mercado",
+      "items": [
+        "i010",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Portuguese: \"a kilo of...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Do you remember how to say \"strawberries\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Say \"a kilo of...\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"what is your number? (polite)\" in Portuguese. Say it again.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b029",
+      "target": "Qual é o seu número?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Tell me \"a kilo of...\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "seis",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: one + a kilo of... + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b032",
+      "target": "Um. Um quilo de... E",
+      "items": [
+        "i011",
+        "i108",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Build a phrase: a tea + the market.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Um chá. O mercado",
+      "items": [
+        "i013",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"this one (masculine)\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Portuguese, how do you say \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Can you say \"this one (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "sete",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "What is \"this one (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons in Portuguese: how do you say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "mais tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Combine these ideas: for you (polite) + this one (masculine) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "target": "Para si. Este. Um pouco",
+      "items": [
+        "i014",
+        "i109",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Portuguese phrase for \"the market\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "To express \"that one (masculine)\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "le",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "ele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "quele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How would you express \"this one (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How do you say \"that one (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"this evening / tonight\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "esta noite",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What's the Portuguese word for \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick Portuguese review. Say \"this morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "esta manhã",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Do you remember how to say \"apples\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say it in Portuguese: one more + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Mais um. Este",
+      "items": [
+        "i016",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "The Portuguese phrase for \"it's expensive\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say \"that one (masculine)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Tell me \"it's expensive\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"in the evening\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "à noite",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "In Portuguese, how do you say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Make a new sentence with: what is your name? (polite) + this one (masculine) + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Como se chama? Este. Chamo-me...",
+      "items": [
+        "i017",
+        "i109",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now put these together: nice to meet you + that one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Muito prazer. Aquele",
+      "items": [
+        "i019",
+        "i110"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"strawberries\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "You say \"cheap / inexpensive (masculine)\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "to",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is \"it's expensive\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Give me the Portuguese phrase for \"cheap / inexpensive (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Let's look back at Portuguese. How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "uma hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "How would you express \"cheap / inexpensive (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"near\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try this combination: I / me + that one (masculine) + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Eu. Aquele. O senhor",
+      "items": [
+        "i020",
+        "i110",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "How do you say \"a kilo of...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Refresh your memory: \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: a friend (male) + it's expensive.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Um amigo. É caro",
+      "items": [
+        "i022",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "What's the Portuguese word for \"cheap / inexpensive (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "From the previous lessons: \"the metro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Try to say: here is + cheap / inexpensive (masculine) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Aqui está. Barato. Senhora",
+      "items": [
+        "i023",
+        "i112",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Put it together: where are you from? (informal) + the market.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "De onde és? O mercado",
+      "items": [
+        "i025",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now a new sentence: I am from... + apples + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Sou de... Maçãs. Sou...",
+      "items": [
+        "i026",
+        "i106",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Do you remember how to say \"this one (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "From earlier lessons in Portuguese: how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Build a phrase: Portuguese (male) + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Português. Morangos",
+      "items": [
+        "i028",
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Combine these ideas: English + a kilo of... + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Inglês. Um quilo de... Moro em...",
+      "items": [
+        "i029",
+        "i108",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Say it in Portuguese: Lisbon + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Lisboa. Este",
+      "items": [
+        "i031",
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Do you still remember how to say \"I am...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Make a new sentence with: London + that one (masculine) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Londres. Aquele. Dois",
+      "items": [
+        "i032",
+        "i110",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now put these together: three + it's expensive.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Três. É caro",
+      "items": [
+        "i034",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Say \"that one (masculine)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "A quick Portuguese review. Say \"Portuguese (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Try this combination: four + cheap / inexpensive (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Quatro. Barato. Cinco",
+      "items": [
+        "i035",
+        "i112",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: one euro + the market.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Um euro. O mercado",
+      "items": [
+        "i037",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a newspaper + apples + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Um jornal. Maçãs. Um selo",
+      "items": [
+        "i038",
+        "i106",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "What was \"English\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: that's all + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "É tudo. Morangos",
+      "items": [
+        "i040",
+        "i107"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Tell me \"it's expensive\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: a pastel de nata (Portuguese custard tart) + a kilo of... + a croissant.",
+      "pause": 8
+    },
+    {
+      "beat": "b089",
+      "target": "Um pastel de nata. Um quilo de... Um croissant",
+      "items": [
+        "i041",
+        "i108",
+        "i042"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "say": "Build a phrase: bread + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "O pão. Este",
+      "items": [
+        "i043",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Combine these ideas: I'll take... + that one (masculine) + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Levo... Aquele. Uma",
+      "items": [
+        "i044",
+        "i110",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "o mercado",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"apples\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "maçãs",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"strawberries\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "morangos",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"a kilo of...\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "um quilo de...",
+      "items": [
+        "i108"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"this one (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "este",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "aquele",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"it's expensive\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "é caro",
+      "items": [
+        "i111"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"cheap / inexpensive (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "barato",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"eight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "oito",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"nine\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "nove",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"ten\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "dez",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"zero\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"my phone number\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "o meu número de telefone",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"what is your number? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Qual é o seu número?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"six\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "seis",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"seven\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "sete",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "mais tarde",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"this evening / tonight\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "esta noite",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"this morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "esta manhã",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"in the evening\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "à noite",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"one o'clock / an hour\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "uma hora",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"far\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"the metro\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"I am...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"Portuguese (male)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 14. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

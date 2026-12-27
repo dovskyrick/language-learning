@@ -1,0 +1,1612 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Un ceai. Pentru dumneavoastră",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"some water\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Combine these ideas: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bună dimineața. Apă",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"some water\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"some water\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Say it in Romanian: a coffee, please + some water + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b007",
+      "target": "O cafea, vă rog. Apă. Mulțumesc",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "What was \"no\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Nu",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Make a new sentence with: I would like... + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Aș dori... Apă",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Romanian: \"how much is it?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"some water\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Romanian, how do you say \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Now put these together: you're welcome / here you are + how much is it? + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b013",
+      "target": "Cu plăcere. Cât costă? Da",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"how much is it?\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try this combination: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "La revedere. Apă",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b016",
+      "target": "Bună dimineața. Cât costă? O cafea, vă rog",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "This is how you say \"one\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What is \"how much is it?\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Give me the Romanian phrase for \"one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Let's look back at Romanian. How do you say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "La revedere",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"one\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Try to say: thank you + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Mulțumesc. Apă",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "Aș dori... Cât costă? Cu plăcere",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "To express \"and\" in Romanian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Da. Apă",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"one\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Romanian word for \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you remember how to say \"and\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"hello / good morning\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Bună dimineața",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Build a phrase: no + how much is it? + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b030",
+      "target": "Nu. Cât costă? O cafea, vă rog",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "The Romanian phrase for \"a tea\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Un ceai. Apă",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say \"and\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Tell me \"a tea\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Romanian, how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say it in Romanian: thank you + how much is it? + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "Mulțumesc. Cât costă? Aș dori...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Make a new sentence with: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Cu plăcere. Unu",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "You say \"for you (polite)\" in Romanian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"a tea\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What is \"some water\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Romanian phrase for \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"for you (polite)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Refresh your memory: \"a coffee, please\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b043",
+      "target": "O cafea, vă rog",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Now put these together: yes + how much is it? + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Da. Cât costă? Nu",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Try this combination: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "La revedere. Unu",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Here is the Romanian phrase for \"a little\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How do you say \"for you (polite)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "What's the Romanian word for \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"a little\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"a little\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "From the previous lessons: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Mulțumesc",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Now build a new sentence: hello / good morning + how much is it? + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b052",
+      "target": "Bună dimineața. Cât costă? Aș dori...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Try to say: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Cu plăcere. Unu",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "For \"one more\" in Romanian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Tell me \"a little\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "In Romanian, how do you say \"one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"one more\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"one more\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "From earlier lessons in Romanian: how do you say \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Aș dori...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Put it together: yes + how much is it? + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Da. Cât costă? Nu",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now a new sentence: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "La revedere. Unu",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: one more + and + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Încă unul. Și. Bună dimineața",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Give me the Romanian phrase for \"and\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "How would you express \"one more\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Combine these ideas: a coffee, please + a tea.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "O cafea, vă rog. Un ceai",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Say it in Romanian: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Mulțumesc. Pentru dumneavoastră. Cu plăcere",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Make a new sentence with: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Da. Puțin",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Do you still remember how to say \"you're welcome / here you are\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Cu plăcere",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now put these together: no + one more + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Nu. Încă unul. La revedere",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"a tea\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Bună dimineața. Apă",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: a coffee, please + how much is it? + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "O cafea, vă rog. Cât costă? Mulțumesc",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: I would like... + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Aș dori... Unu",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Put it together: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Da. Și. Nu",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: goodbye + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "La revedere. Un ceai",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Build a phrase: for you (polite) + a little + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Pentru dumneavoastră. Puțin. Bună dimineața",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "What's the Romanian word for \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "A quick Romanian review. Say \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Da",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Combine these ideas: a coffee, please + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "O cafea, vă rog. Puțin",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Say it in Romanian: thank you + one more + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Mulțumesc. Încă unul. Aș dori...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Make a new sentence with: you're welcome / here you are + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Cu plăcere. Apă",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now put these together: no + how much is it? + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Nu. Cât costă? La revedere",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Try this combination: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Bună dimineața. Unu",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Do you remember how to say \"a little\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: a coffee, please + and + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "target": "O cafea, vă rog. Și. Mulțumesc",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: I would like... + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Aș dori... Un ceai",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Cu plăcere. Pentru dumneavoastră. Da",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Nu. Puțin",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Build a phrase: goodbye + one more + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "La revedere. Încă unul. Bună dimineața",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Combine these ideas: a coffee, please + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "O cafea, vă rog. Apă",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Say \"one more\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Time for a short conversation. Respond aloud, then repeat the model.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"some water\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "apă",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"how much is it?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Cât costă?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "unu",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"and\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "și",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"a tea\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"a little\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"one more\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "încă unul",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"no\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nu",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"goodbye\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "La revedere",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"hello / good morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Bună dimineața",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"a coffee, please\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "O cafea, vă rog",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"thank you\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mulțumesc",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Aș dori...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"you're welcome / here you are\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Cu plăcere",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"yes\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Da",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Great work. That is the end of lesson 2. See you next time.",
+      "pause": 1.6
+    }
+  ]
+}

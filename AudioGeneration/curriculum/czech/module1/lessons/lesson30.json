@@ -1,0 +1,1763 @@
+{
+  "lesson": 30,
+  "title": "Grand review",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Grand review: a whole day in Prague from breakfast to goodnight. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"have a good trip\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + have a good trip.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Šťastnou cestu",
+      "items": [
+        "i001",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"have a good trip\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"have a good trip\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"I'll call you back (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + have a good trip + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Šťastnou cestu. Děkuji",
+      "items": [
+        "i002",
+        "i233",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "What was \"in an hour\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"good luck\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Try to say: I would like... + have a good trip.",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Chtěl bych... Šťastnou cestu",
+      "items": [
+        "i004",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "How would you express \"have a good trip\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"good luck\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + good luck + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Hodně štěstí. Ano",
+      "items": [
+        "i005",
+        "i234",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat in Czech: \"cheers! / bless you!\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Earlier you learned \"hello (on the phone)\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"good luck\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"cheers! / bless you!\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Tell me \"cheers! / bless you!\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Refresh your memory: \"who is speaking?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: no + good luck.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Ne. Hodně štěstí",
+      "items": [
+        "i007",
+        "i234"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + cheers! / bless you! + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Na zdraví! Voda",
+      "items": [
+        "i008",
+        "i235",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"enjoy your meal\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "In Czech, how do you say \"cheers! / bless you!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"enjoy your meal\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "From the previous lessons: \"a message\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is \"enjoy your meal\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "From earlier lessons in Czech: how do you say \"call me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: how much is it? + cheers! / bless you!.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Kolik to stojí? Na zdraví!",
+      "items": [
+        "i010",
+        "i235"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Czech: one + enjoy your meal + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Dobrou chuť. A",
+      "items": [
+        "i011",
+        "i236",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To express \"have a good day\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Give me the Czech phrase for \"enjoy your meal\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"have a good day\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you still remember how to say \"my number\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "How do you say \"have a good day\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "A quick Czech review. Say \"I have to go\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Musím jít",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: a tea + enjoy your meal.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Čaj. Dobrou chuť",
+      "items": [
+        "i013",
+        "i236"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Now put these together: for you (polite) + have a good day + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "target": "Pro vás. Hezký den. Trochu",
+      "items": [
+        "i014",
+        "i237",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "The Czech phrase for \"welcome (masculine)\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "te",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Czech word for \"have a good trip\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Do you remember how to say \"have a good day\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"welcome (masculine)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"welcome (masculine)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What was \"the museum\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "muzeum",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Let's look back at Czech. How do you say \"the park\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "park",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: one more + have a good day.",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Ještě jeden. Hezký den",
+      "items": [
+        "i016",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "In Czech, how do you say \"good luck\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "You say \"until next time\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Can you say \"welcome (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"until next time\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Earlier you learned \"an exhibition\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "výstava",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Give me the Czech phrase for \"until next time\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Refresh your memory: \"soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "brzy",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: what is your name? (polite) + have a good day + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Jak se jmenujete? Hezký den. Jmenuji se...",
+      "items": [
+        "i017",
+        "i237",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "How would you express \"cheers! / bless you!\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Here is the Czech phrase for \"thank you very much indeed\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "How do you say \"until next time\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Czech word for \"thank you very much indeed\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "From the previous lessons: \"red (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you remember how to say \"thank you very much indeed\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "From earlier lessons in Czech: how do you say \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: nice to meet you + have a good day.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Těší mě. Hezký den",
+      "items": [
+        "i019",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Say \"enjoy your meal\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you still remember how to say \"I'll take it\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: I / me + welcome (masculine) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Já. Vítejte. Vy",
+      "items": [
+        "i020",
+        "i238",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Tell me \"thank you very much indeed\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: a friend (male) + until next time.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Přítel. Do příště",
+      "items": [
+        "i022",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "A quick Czech review. Say \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: here is + thank you very much indeed + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Tady je. Děkuji mockrát. Paní",
+      "items": [
+        "i023",
+        "i240",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: where are you from? (informal) + have a good trip.",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Odkud jsi? Šťastnou cestu",
+      "items": [
+        "i025",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "In Czech, how do you say \"have a good day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "What was \"a glass\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "sklenice",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Say it in Czech: I am from... + good luck + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Jsem z... Hodně štěstí. Jsem...",
+      "items": [
+        "i026",
+        "i234",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Czech (male) + cheers! / bless you!.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Čech. Na zdraví!",
+      "items": [
+        "i028",
+        "i235"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now put these together: English + enjoy your meal + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Angličtina. Dobrou chuť. Bydlím v...",
+      "items": [
+        "i029",
+        "i236",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Let's look back at Czech. How do you say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Půjdeme?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: Prague + have a good day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Praha. Hezký den",
+      "items": [
+        "i031",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: London + welcome (masculine) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londýn. Vítejte. Dva",
+      "items": [
+        "i032",
+        "i238",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: three + until next time.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tři. Do příště",
+      "items": [
+        "i034",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Can you say \"welcome (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Earlier you learned \"have a good evening\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Hezký večer",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: four + thank you very much indeed + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Čtyři. Děkuji mockrát. Pět",
+      "items": [
+        "i035",
+        "i240",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: one euro + have a good trip.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Jedno euro. Šťastnou cestu",
+      "items": [
+        "i037",
+        "i233"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Refresh your memory: \"four\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "čtyři",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a newspaper + good luck + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Noviny. Hodně štěstí. Známka",
+      "items": [
+        "i038",
+        "i234",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: that's all + cheers! / bless you!.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "To je vše. Na zdraví!",
+      "items": [
+        "i040",
+        "i235"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "From the previous lessons: \"five\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "pět",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What is \"until next time\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + enjoy your meal + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Koláč. Dobrou chuť. Croissant",
+      "items": [
+        "i041",
+        "i236",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: bread + have a good day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Chléb. Hezký den",
+      "items": [
+        "i043",
+        "i237"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: I'll take... + welcome (masculine) + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Vezmu si... Vítejte. Jedna",
+      "items": [
+        "i044",
+        "i238",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: a pastry + until next time.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Zákusek. Do příště",
+      "items": [
+        "i046",
+        "i239"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"have a good trip\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Šťastnou cestu",
+      "items": [
+        "i233"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"good luck\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hodně štěstí",
+      "items": [
+        "i234"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"cheers! / bless you!\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Na zdraví!",
+      "items": [
+        "i235"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"enjoy your meal\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Dobrou chuť",
+      "items": [
+        "i236"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"have a good day\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hezký den",
+      "items": [
+        "i237"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"welcome (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vítejte",
+      "items": [
+        "i238"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"until next time\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Do příště",
+      "items": [
+        "i239"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"thank you very much indeed\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Děkuji mockrát",
+      "items": [
+        "i240"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I'll call you back (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"in an hour\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"see you later\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"hello (on the phone)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"who is speaking?\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a message\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"call me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"my number\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I have to go\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Musím jít",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the museum\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "muzeum",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the park\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "park",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"an exhibition\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "výstava",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"soon\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "brzy",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"red (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Nice work. You have finished lesson 30. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

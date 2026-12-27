@@ -1,0 +1,1625 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Herbata. Dla pana",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"some water\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Woda",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"some water\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"some water\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Try this combination: a coffee, please + some water + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b007",
+      "target": "Kawa, proszę. Woda. Dziękuję",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "From earlier lessons in Polish: how do you say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Nie",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Woda",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"how much is it?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"some water\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Try to say: you're welcome / here you are + how much is it? + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b013",
+      "target": "Proszę. Ile to kosztuje? Tak",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"how much is it?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Put it together: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Do widzenia. Woda",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Dzień dobry. Ile to kosztuje? Kawa, proszę",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Here is how to say \"one\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What is \"how much is it?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Give me the Polish phrase for \"one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you still remember how to say \"goodbye\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Do widzenia",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"one\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Build a phrase: thank you + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Dziękuję. Woda",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Chciałbym... Ile to kosztuje? Proszę",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Listen, then repeat in Polish: \"and\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Polish: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Tak. Woda",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"one\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Polish word for \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you remember how to say \"and\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick Polish review. Say \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Dzień dobry",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: no + how much is it? + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b030",
+      "target": "Nie. Ile to kosztuje? Kawa, proszę",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "This is how you say \"a tea\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Herbata. Woda",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say \"and\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Tell me \"a tea\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Polish, how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try this combination: thank you + how much is it? + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "Dziękuję. Ile to kosztuje? Chciałbym...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Proszę. Jeden",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "To express \"for you (polite)\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"a tea\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What is \"some water\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Polish phrase for \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"for you (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What was \"a coffee, please\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Kawa, proszę",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Try to say: yes + how much is it? + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b044",
+      "target": "Tak. Ile to kosztuje? Nie",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Put it together: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Do widzenia. Jeden",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "The Polish phrase for \"a little\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How do you say \"for you (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "What's the Polish word for \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"a little\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"a little\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Let's look back at Polish. How do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Dziękuję",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Now a new sentence: hello / good morning + how much is it? + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b052",
+      "target": "Dzień dobry. Ile to kosztuje? Chciałbym...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Build a phrase: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Proszę. Jeden",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "You say \"one more\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Tell me \"a little\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "In Polish, how do you say \"one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"one more\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"one more\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Earlier you learned \"I would like...\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Chciałbym...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Combine these ideas: yes + how much is it? + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "Tak. Ile to kosztuje? Nie",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Say it in Polish: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Do widzenia. Jeden",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Make a new sentence with: one more + and + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Jeszcze jeden. I. Dzień dobry",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Give me the Polish phrase for \"and\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "How would you express \"one more\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now put these together: a coffee, please + a tea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Kawa, proszę. Herbata",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try this combination: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Dziękuję. Dla pana. Proszę",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now build a new sentence: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Tak. Trochę",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Proszę",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: no + one more + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Nie. Jeszcze jeden. Do widzenia",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"a tea\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Put it together: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Dzień dobry. Woda",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now a new sentence: a coffee, please + how much is it? + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "target": "Kawa, proszę. Ile to kosztuje? Dziękuję",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Build a phrase: I would like... + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Chciałbym... Jeden",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Combine these ideas: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Tak. I. Nie",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say it in Polish: goodbye + a tea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Do widzenia. Herbata",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: for you (polite) + a little + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Dla pana. Trochę. Dzień dobry",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "What's the Polish word for \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Tak",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now put these together: a coffee, please + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Kawa, proszę. Trochę",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try this combination: thank you + one more + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Dziękuję. Jeszcze jeden. Chciałbym...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: you're welcome / here you are + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Proszę. Woda",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: no + how much is it? + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "target": "Nie. Ile to kosztuje? Do widzenia",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Dzień dobry. Jeden",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Do you remember how to say \"a little\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: a coffee, please + and + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Kawa, proszę. I. Dziękuję",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: I would like... + a tea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Chciałbym... Herbata",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Proszę. Dla pana. Tak",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Polish: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Nie. Trochę",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Make a new sentence with: goodbye + one more + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Do widzenia. Jeszcze jeden. Dzień dobry",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now put these together: a coffee, please + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Kawa, proszę. Woda",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Say \"one more\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"how much is it?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"one\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"and\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "i",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"a tea\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"a little\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"one more\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nie",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"goodbye\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Do widzenia",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"hello / good morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Dzień dobry",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"a coffee, please\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Kawa, proszę",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"thank you\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Dziękuję",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Chciałbym...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"you're welcome / here you are\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Proszę",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"yes\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tak",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "One more time: \"some water\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "That is the end of lesson 2. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

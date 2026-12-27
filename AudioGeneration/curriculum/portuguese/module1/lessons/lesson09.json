@@ -1,0 +1,1741 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "À esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "À direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Perto. Longe",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "O metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "A rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"to the left\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. À esquerda",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"to the left\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + to the left + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. À esquerda. Obrigado",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... À esquerda",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"to the right\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"to the left\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"to the right\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"here\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"to the right\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try this combination: you're welcome / here you are + to the right + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "De nada. À direita. Sim",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Portuguese review. Say \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Não. À esquerda",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"near\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"to the right\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"near\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"straight ahead\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Portuguese word for \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + near + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Adeus. Perto. Água",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Quanto custa? À esquerda",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Portuguese: \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Portuguese. How do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Do you remember how to say \"near\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Say \"far\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Tell me \"far\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Um. Longe. E",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"where is...\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Build a phrase: a tea + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Um chá. À esquerda",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"the metro\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "In Portuguese, how do you say \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Can you say \"the metro\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What is \"the metro\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Combine these ideas: for you (polite) + the metro + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b038",
+      "target": "Para si. O metro. Um pouco",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Portuguese: one more + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Mais um. À esquerda",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "To express \"the street\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Portuguese phrase for \"to the left\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"the metro\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"the street\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the Portuguese word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"the bus stop\".",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Make a new sentence with: what is your name? (polite) + the street + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Como se chama? A rua. Chamo-me...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Portuguese: how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "The Portuguese phrase for \"at the corner\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"to the right\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"the street\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me \"at the corner\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "In Portuguese, how do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"so-so\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Now put these together: nice to meet you + the street.",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Muito prazer. A rua",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try this combination: I / me + at the corner + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Eu. Na esquina. O senhor",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "You say \"turn right (polite command)\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"near\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"at the corner\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Give me the Portuguese phrase for \"turn right (polite command)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "How would you express \"turn right (polite command)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Portuguese review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: a friend (male) + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Um amigo. Na esquina",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"thank you very much\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b064",
+      "target": "Aqui está. Vire à direita. Senhora",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "How do you say \"far\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What's the Portuguese word for \"turn right (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: where are you from? (informal) + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "De onde és? À esquerda",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Portuguese. How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: I am from... + to the right + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Sou de... À direita. Sou...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: Portuguese (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Português. Perto",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: English + far + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Inglês. Longe. Moro em...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Portuguese: Lisbon + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Lisboa. O metro",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Do you remember how to say \"the metro\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"Portuguese (male)\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Make a new sentence with: London + the street + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Londres. A rua. Dois",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Três. Na esquina",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: four + turn right (polite command) + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Quatro. Vire à direita. Cinco",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Um euro. À esquerda",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Say \"the street\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: a newspaper + to the right + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Um jornal. À direita. Um selo",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: that's all + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "É tudo. Perto",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a pastel de nata (Portuguese custard tart) + far + a croissant.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Um pastel de nata. Longe. Um croissant",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: bread + the metro.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "O pão. O metro",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: I'll take... + the street + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Levo... A rua. Uma",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Tell me \"at the corner\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Portuguese: how do you say \"Lisbon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Say it in Portuguese: a pastry + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Um pastel. Na esquina",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Make a new sentence with: it is very good + turn right (polite command) + very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b090",
+      "target": "É muito bom. Vire à direita. Muito bom",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: good evening + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Boa tarde. À esquerda",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: good night + to the right + how are you? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Boa noite. À direita. Como estás?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Bom dia. Perto",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "à esquerda",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"to the right\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"near\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"far\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the metro\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"at the corner\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "na esquina",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"turn right (polite command)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vire à direita",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"here\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"there\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"straight ahead\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"excuse me (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the hotel\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the bus stop\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"so-so\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"and you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"thank you very much\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"see you soon\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"Portuguese (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"English\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"I live in...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 9. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

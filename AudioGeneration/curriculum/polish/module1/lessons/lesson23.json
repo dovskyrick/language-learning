@@ -1,0 +1,1770 @@
+{
+  "lesson": 23,
+  "title": "Weather",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Weather: hot, cold, sun, rain, the sea. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Słońce. Deszcz",
+      "items": [
+        "i179",
+        "i180"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Morze. Wiatr",
+      "items": [
+        "i181",
+        "i182"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"it is hot\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Jest gorąco",
+      "items": [
+        "i001",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"it is hot\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"it is hot\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"Saturday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "sobota",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + it is hot + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Jest gorąco. Dziękuję",
+      "items": [
+        "i002",
+        "i177",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Jest gorąco",
+      "items": [
+        "i004",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"it is cold\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"it is hot\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"Sunday\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "niedziela",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"it is cold\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"the weekend\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "weekend",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + it is cold + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Jest zimno. Tak",
+      "items": [
+        "i005",
+        "i178",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Jest gorąco",
+      "items": [
+        "i007",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"the sun\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"it is cold\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"the sun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"Monday\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "poniedziałek",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"the sun\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"Tuesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "wtorek",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + the sun + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Słońce. Woda",
+      "items": [
+        "i008",
+        "i179",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Jest gorąco",
+      "items": [
+        "i010",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"the rain\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"the sun\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"Wednesday\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "środa",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the rain\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: one + the rain + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Deszcz. I",
+      "items": [
+        "i011",
+        "i180",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"Thursday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "czwartek",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Jest gorąco",
+      "items": [
+        "i013",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"the sea\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the rain\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the sea\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"Friday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "piątek",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: for you (polite) + the sea + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Dla pana. Morze. Trochę",
+      "items": [
+        "i014",
+        "i181",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Polish: how do you say \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now put these together: one more + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Jeszcze jeden. Jest gorąco",
+      "items": [
+        "i016",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"it is hot\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To express \"the wind\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the sea\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Polish phrase for \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the bathroom\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"the wind\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: what is your name? (polite) + the wind + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jak się pan nazywa? Wiatr. Nazywam się...",
+      "items": [
+        "i017",
+        "i182",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Polish review. Say \"available / free (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"it is cold\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "The Polish phrase for \"it is raining\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Polish word for \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"it is raining\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a room\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"it is raining\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the wind.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Wiatr",
+      "items": [
+        "i019",
+        "i182"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + it is raining + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Ja. Pada deszcz. Pan",
+      "items": [
+        "i020",
+        "i183",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"the sun\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "You say \"the weather is nice\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "In Polish, how do you say \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"the weather is nice\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Polish. How do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the weather is nice\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"in Polish\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. Pada deszcz",
+      "items": [
+        "i022",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + the weather is nice + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Oto. Jest ładna pogoda. Pani",
+      "items": [
+        "i023",
+        "i184",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Polish phrase for \"the rain\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"the weather is nice\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Jest gorąco",
+      "items": [
+        "i025",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: I am from... + it is cold + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jestem z... Jest zimno. Jestem...",
+      "items": [
+        "i026",
+        "i178",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"a word\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Słońce",
+      "items": [
+        "i028",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: English + the rain + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Angielski. Deszcz. Mieszkam w...",
+      "items": [
+        "i029",
+        "i180",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the sea\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: Warsaw + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Warszawa. Morze",
+      "items": [
+        "i031",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Polish: how do you say \"do you speak Polish? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + the wind + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Wiatr. Dwa",
+      "items": [
+        "i032",
+        "i182",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. Pada deszcz",
+      "items": [
+        "i034",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: four + the weather is nice + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Cztery. Jest ładna pogoda. Pięć",
+      "items": [
+        "i035",
+        "i184",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"zero\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: one euro + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Jedno euro. Jest gorąco",
+      "items": [
+        "i037",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Polish word for \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a newspaper + it is cold + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Gazeta. Jest zimno. Znaczek",
+      "items": [
+        "i038",
+        "i178",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Polish review. Say \"my phone number\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Słońce",
+      "items": [
+        "i040",
+        "i179"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + the rain + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Deszcz. Rogalik",
+      "items": [
+        "i041",
+        "i180",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Polish: bread + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Chleb. Morze",
+      "items": [
+        "i043",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"what is your number? (polite)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"it is raining\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + the wind + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Wiatr. Jedna",
+      "items": [
+        "i044",
+        "i182",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. Pada deszcz",
+      "items": [
+        "i046",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + the weather is nice + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Jest ładna pogoda. Bardzo dobre",
+      "items": [
+        "i047",
+        "i184",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Dobry wieczór. Jest gorąco",
+      "items": [
+        "i049",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is hot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jest gorąco",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is cold\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jest zimno",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the sun\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "słońce",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the rain\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the sea\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"it is raining\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the weather is nice\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Saturday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sobota",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Sunday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "niedziela",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the weekend\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "weekend",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"Monday\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "poniedziałek",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Tuesday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "wtorek",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Wednesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "środa",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Thursday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "czwartek",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Friday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "piątek",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the bathroom\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"available / free (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a room\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the key\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"in Polish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"I understand\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a word\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"do you speak Polish? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"zero\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 23. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

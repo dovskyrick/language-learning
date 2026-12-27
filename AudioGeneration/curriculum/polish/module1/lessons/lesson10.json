@@ -1,0 +1,1754 @@
+{
+  "lesson": 10,
+  "title": "Review lesson",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Review lesson: a full morning in the city, mixing everything so far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Dobrze. Zgoda",
+      "items": [
+        "i074",
+        "i075"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"so / well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + so / well.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. A więc",
+      "items": [
+        "i001",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"so / well\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"so / well\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + so / well + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. A więc. Dziękuję",
+      "items": [
+        "i002",
+        "i073",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... A więc",
+      "items": [
+        "i004",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"okay\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"so / well\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"turn right (polite command)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"okay\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try to say: you're welcome / here you are + okay + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Proszę. Dobrze. Tak",
+      "items": [
+        "i005",
+        "i074",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Polish review. Say \"to the left\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. A więc",
+      "items": [
+        "i007",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"okay / agreed\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"okay\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"okay / agreed\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"to the right\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"okay / agreed\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: goodbye + okay / agreed + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Do widzenia. Zgoda. Woda",
+      "items": [
+        "i008",
+        "i075",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: how much is it? + so / well.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Ile to kosztuje? A więc",
+      "items": [
+        "i010",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Polish: \"sorry (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Polish. How do you say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"okay / agreed\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"sorry (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"sorry (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Combine these ideas: one + sorry (informal) + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Jeden. Wybacz. I",
+      "items": [
+        "i011",
+        "i076",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"far\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Polish: a tea + so / well.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Herbata. A więc",
+      "items": [
+        "i013",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"good (masculine)\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"sorry (informal)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"good (masculine)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Polish, how do you say \"good (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Make a new sentence with: for you (polite) + good (masculine) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Dla pana. Dobry. Trochę",
+      "items": [
+        "i014",
+        "i077",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: one more + so / well.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Jeszcze jeden. A więc",
+      "items": [
+        "i016",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "To express \"now\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"so / well\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"good (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Polish phrase for \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"now\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try this combination: what is your name? (polite) + now + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Jak się pan nazywa? Teraz. Nazywam się...",
+      "items": [
+        "i017",
+        "i078",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Polish: how do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "The Polish phrase for \"today\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"okay\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Polish word for \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"today\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"today\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"excuse me (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Miło mi. Teraz",
+      "items": [
+        "i019",
+        "i078"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + today + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Ja. Dzisiaj. Pan",
+      "items": [
+        "i020",
+        "i079",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "You say \"tomorrow\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"okay / agreed\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Polish, how do you say \"today\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"tomorrow\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"tomorrow\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Polish review. Say \"where is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend (male) + today.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Przyjaciel. Dzisiaj",
+      "items": [
+        "i022",
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"the hotel\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + tomorrow + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Oto. Jutro. Pani",
+      "items": [
+        "i023",
+        "i080",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Polish phrase for \"sorry (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"tomorrow\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Build a phrase: where are you from? (informal) + so / well.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Skąd jesteś? A więc",
+      "items": [
+        "i025",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Polish. How do you say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Combine these ideas: I am from... + okay + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Jestem z... Dobrze. Jestem...",
+      "items": [
+        "i026",
+        "i074",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Polish: Polish (male) + okay / agreed.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Polak. Zgoda",
+      "items": [
+        "i028",
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: English + sorry (informal) + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Angielski. Wybacz. Mieszkam w...",
+      "items": [
+        "i029",
+        "i076",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now put these together: Warsaw + good (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Warszawa. Dobry",
+      "items": [
+        "i031",
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"good (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"a stamp\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "znaczek",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try this combination: London + now + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londyn. Teraz. Dwa",
+      "items": [
+        "i032",
+        "i078",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: three + today.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Trzy. Dzisiaj",
+      "items": [
+        "i034",
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Try to say: four + tomorrow + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Cztery. Jutro. Pięć",
+      "items": [
+        "i035",
+        "i080",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "To wszystko",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: one euro + so / well.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Jedno euro. A więc",
+      "items": [
+        "i037",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Polish word for \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: a newspaper + okay + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Gazeta. Dobrze. Pączek",
+      "items": [
+        "i038",
+        "i074",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: a croissant + okay / agreed.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Rogalik. Zgoda",
+      "items": [
+        "i042",
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "dwa",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: bread + sorry (informal) + I'll take....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Chleb. Wybacz. Biorę...",
+      "items": [
+        "i043",
+        "i076",
+        "i044"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Say it in Polish: one / a (feminine) + good (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Jedna. Dobry",
+      "items": [
+        "i045",
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Make a new sentence with: a pastry + now + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Ciastko. Teraz. To jest bardzo dobre",
+      "items": [
+        "i046",
+        "i078",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"today\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Polish: how do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "trzy",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now put these together: very good + today.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Bardzo dobre. Dzisiaj",
+      "items": [
+        "i048",
+        "i079"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try this combination: good evening + tomorrow + good night.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Dobry wieczór. Jutro. Dobranoc",
+      "items": [
+        "i049",
+        "i080",
+        "i050"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: how are you? (informal) + so / well.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Jak się masz? A więc",
+      "items": [
+        "i051",
+        "i073"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: I'm well + okay + so-so.",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Mam się dobrze. Dobrze. Tak sobie",
+      "items": [
+        "i052",
+        "i074",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: and you? (informal) + okay / agreed.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "A ty? Zgoda",
+      "items": [
+        "i054",
+        "i075"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "A więc",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"okay\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dobrze",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"okay / agreed\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zgoda",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"sorry (informal)\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Wybacz",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"good (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dobry",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"now\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "teraz",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"today\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dzisiaj",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"tomorrow\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jutro",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"at the corner\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"turn right (polite command)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"to the left\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"to the right\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"near\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"far\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the metro\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the street\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"excuse me (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"where is...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the hotel\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the bus stop\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "znaczek",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"that's all\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "To wszystko",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"two\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dwa",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "trzy",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 10. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

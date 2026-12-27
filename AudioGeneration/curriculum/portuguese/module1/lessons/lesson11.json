@@ -1,0 +1,1759 @@
+{
+  "lesson": 11,
+  "title": "Taking the bus",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Taking the bus: a ticket, to the centre, which stop. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "O autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "O autocarro. O centro",
+      "items": [
+        "i081",
+        "i082"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "A próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"the bus\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. O autocarro",
+      "items": [
+        "i001",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"the bus\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "está bem",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + the bus + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. O autocarro. Obrigado",
+      "items": [
+        "i002",
+        "i081",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... O autocarro",
+      "items": [
+        "i004",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"the town centre\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"the bus\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"the town centre\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"okay / agreed\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "de acordo",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Portuguese review. Say \"sorry (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Desculpa",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try this combination: you're welcome / here you are + the town centre + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "De nada. O centro. Sim",
+      "items": [
+        "i005",
+        "i082",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Não. O autocarro",
+      "items": [
+        "i007",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"a ticket\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"the town centre\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"a ticket\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"good (masculine)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bom",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Portuguese word for \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Portuguese. How do you say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "agora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: goodbye + a ticket + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Adeus. Um bilhete. Água",
+      "items": [
+        "i008",
+        "i083",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Put it together: how much is it? + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Quanto custa? O autocarro",
+      "items": [
+        "i010",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Portuguese: \"which stop?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Do you remember how to say \"a ticket\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Say \"which stop?\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"today\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "hoje",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Tell me \"which stop?\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now a new sentence: one + which stop? + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Um. Qual paragem? E",
+      "items": [
+        "i011",
+        "i084",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "amanhã",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Build a phrase: a tea + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Um chá. O autocarro",
+      "items": [
+        "i013",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"I get on\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Portuguese, how do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Can you say \"I get on\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"so / well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Então",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "What is \"I get on\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Combine these ideas: for you (polite) + I get on + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Para si. Subo. Um pouco",
+      "items": [
+        "i014",
+        "i085",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Portuguese: how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Say it in Portuguese: one more + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Mais um. O autocarro",
+      "items": [
+        "i016",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Give me the Portuguese phrase for \"the bus\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To express \"I get off\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"I get on\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "How do you say \"I get off\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"near\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "What's the Portuguese word for \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Make a new sentence with: what is your name? (polite) + I get off + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Como se chama? Desço. Chamo-me...",
+      "items": [
+        "i017",
+        "i086",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Portuguese review. Say \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"the town centre\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "The Portuguese phrase for \"the next stop\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"I get off\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Tell me \"the next stop\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the metro\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "In Portuguese, how do you say \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now put these together: nice to meet you + I get off.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Muito prazer. Desço",
+      "items": [
+        "i019",
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try this combination: I / me + the next stop + you (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b057",
+      "target": "Eu. A próxima paragem. O senhor",
+      "items": [
+        "i020",
+        "i087",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Can you say \"a ticket\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "You say \"is it far?\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"the next stop\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Give me the Portuguese phrase for \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Portuguese. How do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "How would you express \"is it far?\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"a croissant\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "um croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a friend (male) + the next stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Um amigo. A próxima paragem",
+      "items": [
+        "i022",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: here is + is it far? + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Aqui está. É longe? Senhora",
+      "items": [
+        "i023",
+        "i088",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "How do you say \"which stop?\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "o pão",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "What's the Portuguese word for \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Put it together: where are you from? (informal) + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "De onde és? O autocarro",
+      "items": [
+        "i025",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now a new sentence: I am from... + the town centre + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Sou de... O centro. Sou...",
+      "items": [
+        "i026",
+        "i082",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Levo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Build a phrase: Portuguese (male) + a ticket.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Português. Um bilhete",
+      "items": [
+        "i028",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Combine these ideas: English + which stop? + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Inglês. Qual paragem? Moro em...",
+      "items": [
+        "i029",
+        "i084",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Do you remember how to say \"I get on\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Say it in Portuguese: Lisbon + I get on.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Lisboa. Subo",
+      "items": [
+        "i031",
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Portuguese: how do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "uma",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Make a new sentence with: London + I get off + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londres. Desço. Dois",
+      "items": [
+        "i032",
+        "i086",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now put these together: three + the next stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Três. A próxima paragem",
+      "items": [
+        "i034",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try this combination: four + is it far? + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Quatro. É longe? Cinco",
+      "items": [
+        "i035",
+        "i088",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"a coffee, please\" in Portuguese?",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Um café, por favor",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: one euro + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Um euro. O autocarro",
+      "items": [
+        "i037",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Say \"I get off\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: a newspaper + the town centre + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Um jornal. O centro. Um selo",
+      "items": [
+        "i038",
+        "i082",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Portuguese review. Say \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Obrigado",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: that's all + a ticket.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "É tudo. Um bilhete",
+      "items": [
+        "i040",
+        "i083"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: a pastel de nata (Portuguese custard tart) + which stop? + a pastry.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b087",
+      "target": "Um pastel de nata. Qual paragem? Um pastel",
+      "items": [
+        "i041",
+        "i084",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Build a phrase: it is very good + I get on.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "É muito bom. Subo",
+      "items": [
+        "i047",
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"I would like...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Gostaria...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Tell me \"the next stop\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Combine these ideas: very good + I get off + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Muito bom. Desço. Boa tarde",
+      "items": [
+        "i048",
+        "i086",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Say it in Portuguese: good night + the next stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Boa noite. A próxima paragem",
+      "items": [
+        "i050",
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Make a new sentence with: how are you? (informal) + is it far? + I'm well.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Como estás? É longe? Estou bem",
+      "items": [
+        "i051",
+        "i088",
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now put these together: so-so + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b094",
+      "target": "Mais ou menos. O autocarro",
+      "items": [
+        "i053",
+        "i081"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o autocarro",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the town centre\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o centro",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a ticket\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "um bilhete",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"which stop?\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Qual paragem?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"I get on\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Subo",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I get off\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Desço",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the next stop\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "a próxima paragem",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"is it far?\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "É longe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"okay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "está bem",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"okay / agreed\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "de acordo",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"sorry (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Desculpa",
+      "items": [
+        "i076"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"good (masculine)\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bom",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"now\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "agora",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hoje",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"tomorrow\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "amanhã",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"so / well\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Então",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "à direita",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"near\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "perto",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"far\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "longe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the metro\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the street\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "a rua",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "um croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"bread\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o pão",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"I'll take...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Levo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Well done. You have finished lesson 11. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

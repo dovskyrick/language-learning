@@ -1,0 +1,1756 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Di mana...? Hotel",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Di mana...? Halte bus",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Di mana...? Alun-alun",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "For \"where is...\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Di mana...?",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"where is...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"where is...\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Earlier you learned \"good evening\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Selamat malam",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + where is... + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong. Di mana...? Terima kasih",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Saya ingin... Di mana...?",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"the hotel\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"where is...\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Indonesian, how do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Refresh your memory: \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Selamat tidur",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the hotel\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + the hotel + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Sama-sama. Hotel. Ya",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "From the previous lessons: \"how are you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Apa kabar?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Tidak. Di mana...?",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "In Indonesian, to say \"the bus stop\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the hotel\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Indonesian phrase for \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons in Indonesian: how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Saya baik",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"the bus stop\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + the bus stop + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Selamat tinggal. Halte bus. Air",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Indonesian: how much is it? + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Berapa harganya? Di mana...?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is how to say \"the square\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you still remember how to say \"so-so\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Biasa saja",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"the bus stop\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Indonesian word for \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"the square\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + the square + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Satu. Alun-alun. Dan",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "A quick Indonesian review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Bagaimana denganmu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Satu teh. Di mana...?",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat in Indonesian: \"here\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"the square\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"here\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"thank you very much\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Terima kasih banyak",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "In Indonesian, how do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + here + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Untuk Anda. Di sini. Sedikit",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Satu lagi. Di mana...?",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "This is how you say \"there\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"where is...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"here\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Indonesian phrase for \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"there\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Let's look back at Indonesian. How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Sampai jumpa lagi",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + there + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Siapa nama Anda? Di sana. Nama saya...",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Earlier you learned \"a local cake or pastry\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "To express \"straight ahead\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"the hotel\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Indonesian word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"straight ahead\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"straight ahead\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Refresh your memory: \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + there.",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Senang berkenalan. Di sana",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + straight ahead + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Saya. Lurus terus. Anda",
+      "items": [
+        "i020",
+        "i063",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "The Indonesian phrase for \"excuse me (polite)\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"the bus stop\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Indonesian, how do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"excuse me (polite)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"excuse me (polite)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "From the previous lessons: \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + straight ahead.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Seorang teman. Lurus terus",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "From earlier lessons in Indonesian: how do you say \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Ini dia. Permisi. Bu",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Indonesian phrase for \"the square\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"excuse me (polite)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Indonesian: where are you from? (informal) + where is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Anda dari mana? Di mana...?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Do you still remember how to say \"one / a (feminine)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + the hotel + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Saya dari... Hotel. Saya adalah...",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Indonesian (male) + the bus stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Orang Indonesia. Halte bus",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + the square + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Bahasa Inggris. Alun-alun. Saya tinggal di...",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Jakarta + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Jakarta. Di sini",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"here\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "A quick Indonesian review. Say \"what is your name? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Siapa nama Anda?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + there + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "London. Di sana. Dua",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Tiga. Lurus terus",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + excuse me (polite) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Empat. Permisi. Lima",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "What was \"my name is...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Nama saya...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: one euro + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Satu euro. Di mana...?",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Indonesian word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: a newspaper + the hotel + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b081",
+      "target": "Sebuah koran. Hotel. Sebuah perangko",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Indonesian: that's all + the bus stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Itu saja. Halte bus",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Let's look back at Indonesian. How do you say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Senang berkenalan",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a pastry + the square + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Kue kecil. Alun-alun. Ini sangat enak",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: very good + here.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Sangat enak. Di sini",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: hello / good morning + there + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Selamat pagi. Di sana. Satu kopi, tolong",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"straight ahead\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Earlier you learned \"I / me\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "saya",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: thank you + straight ahead.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Terima kasih. Lurus terus",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Saya ingin... Permisi. Sama-sama",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ya. Di mana...?",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: no + the hotel + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Tidak. Hotel. Selamat tinggal",
+      "items": [
+        "i007",
+        "i058",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: some water + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Air. Halte bus",
+      "items": [
+        "i009",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Di mana...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the hotel\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the bus stop\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "halte bus",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "alun-alun",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"here\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "di sini",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"there\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "di sana",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"straight ahead\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "lurus terus",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"excuse me (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Permisi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Selamat malam",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"good night\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Selamat tidur",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"how are you? (informal)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Apa kabar?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Saya baik",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"so-so\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Biasa saja",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"and you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bagaimana denganmu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"thank you very much\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Terima kasih banyak",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"see you soon\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sampai jumpa lagi",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a local cake or pastry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a croissant\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"bread\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"one / a (feminine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"what is your name? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Siapa nama Anda?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"my name is...\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nama saya...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"nice to meet you\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Senang berkenalan",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I / me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "saya",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Very good. Lesson 8 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1699 @@
+{
+  "lesson": 4,
+  "title": "Where are you from? Cities and countries, I live in…",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Where are you from? Cities and countries, I live in…. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Jestem z... Warszawa",
+      "items": [
+        "i026",
+        "i031"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jestem... Polak",
+      "items": [
+        "i027",
+        "i028"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Mieszkam w... Warszawa",
+      "items": [
+        "i030",
+        "i031"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"where are you from? (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Skąd jesteś?",
+      "items": [
+        "i001",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"where are you from? (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"where are you from? (informal)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "pan",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + where are you from? (informal) + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Skąd jesteś? Dziękuję",
+      "items": [
+        "i002",
+        "i025",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + where are you from? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Skąd jesteś?",
+      "items": [
+        "i004",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"I am from...\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"where are you from? (informal)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"I am from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"a friend (male)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "przyjaciel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I am from...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try to say: you're welcome / here you are + I am from... + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Proszę. Jestem z... Tak",
+      "items": [
+        "i005",
+        "i026",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: no + where are you from? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Nie. Skąd jesteś?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Here is how to say \"I am...\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "A quick Polish review. Say \"here is\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "oto",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I am from...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"I am...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"I am...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Now a new sentence: goodbye + I am... + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "Do widzenia. Jestem... Woda",
+      "items": [
+        "i008",
+        "i027",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Build a phrase: how much is it? + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Ile to kosztuje? Skąd jesteś?",
+      "items": [
+        "i010",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Listen, then repeat in Polish: \"Polish (male)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "What was \"madam / Mrs\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "pani",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"I am...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Polish word for \"Polish (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you remember how to say \"Polish (male)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Combine these ideas: one + Polish (male) + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Jeden. Polak. I",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Say it in Polish: a tea + where are you from? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Herbata. Skąd jesteś?",
+      "items": [
+        "i013",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "This is how you say \"English\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "ki",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "elski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "gielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Say \"Polish (male)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Tell me \"English\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Let's look back at Polish. How do you say \"what is your name? (polite)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "target": "Jak się pan nazywa?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "In Polish, how do you say \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Make a new sentence with: for you (polite) + English + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "target": "Dla pana. Angielski. Trochę",
+      "items": [
+        "i014",
+        "i029",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now put these together: one more + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Jeszcze jeden. Skąd jesteś?",
+      "items": [
+        "i016",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "To express \"I live in...\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"where are you from? (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What is \"English\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Polish phrase for \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"I live in...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Earlier you learned \"my name is...\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Nazywam się...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Refresh your memory: \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Miło mi",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Try this combination: I / me + I live in... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b045",
+      "target": "Ja. Mieszkam w... Dzień dobry",
+      "items": [
+        "i020",
+        "i030",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "The Polish phrase for \"Warsaw\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "wa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "zawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How do you say \"I am from...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "What's the Polish word for \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"Warsaw\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"Warsaw\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "From the previous lessons: \"I / me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "ja",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Now build a new sentence: a coffee, please + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "Kawa, proszę. Mieszkam w...",
+      "items": [
+        "i002",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Try to say: thank you + Warsaw + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Dziękuję. Warszawa. Chciałbym...",
+      "items": [
+        "i003",
+        "i031",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Tell me \"I am...\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "You say \"London\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b055",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b055",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "In Polish, how do you say \"Warsaw\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"London\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "From earlier lessons in Polish: how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What is \"London\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Put it together: you're welcome / here you are + Warsaw.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Proszę. Warszawa",
+      "items": [
+        "i005",
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Now a new sentence: yes + London + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Tak. Londyn. Nie",
+      "items": [
+        "i006",
+        "i032",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Give me the Polish phrase for \"Polish (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Build a phrase: goodbye + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Do widzenia. Skąd jesteś?",
+      "items": [
+        "i008",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"for you (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "How would you express \"London\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: some water + I am from... + how much is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Woda. Jestem z... Ile to kosztuje?",
+      "items": [
+        "i009",
+        "i026",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Polish: one + I am....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Jeden. Jestem...",
+      "items": [
+        "i011",
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Make a new sentence with: and + Polish (male) + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "I. Polak. Trochę",
+      "items": [
+        "i012",
+        "i028",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now put these together: one more + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Jeszcze jeden. Angielski",
+      "items": [
+        "i016",
+        "i029"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"English\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "A quick Polish review. Say \"a little\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try this combination: what is your name? (polite) + I live in... + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b072",
+      "target": "Jak się pan nazywa? Mieszkam w... Nazywam się...",
+      "items": [
+        "i017",
+        "i030",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: nice to meet you + Warsaw.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Miło mi. Warszawa",
+      "items": [
+        "i019",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try to say: you (polite) + London + a friend (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Pan. Londyn. Przyjaciel",
+      "items": [
+        "i021",
+        "i032",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Put it together: here is + where are you from? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Oto. Skąd jesteś?",
+      "items": [
+        "i023",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "What was \"one more\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "What's the Polish word for \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: madam / Mrs + I am from... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Pani. Jestem z... Dzień dobry",
+      "items": [
+        "i024",
+        "i026",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: a coffee, please + I am....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Kawa, proszę. Jestem...",
+      "items": [
+        "i002",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Combine these ideas: thank you + Polish (male) + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Dziękuję. Polak. Chciałbym...",
+      "items": [
+        "i003",
+        "i028",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Say it in Polish: you're welcome / here you are + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Proszę. Angielski",
+      "items": [
+        "i005",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Let's look back at Polish. How do you say \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Make a new sentence with: yes + I live in... + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Tak. Mieszkam w... Nie",
+      "items": [
+        "i006",
+        "i030",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now put these together: goodbye + Warsaw.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Do widzenia. Warszawa",
+      "items": [
+        "i008",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you remember how to say \"Warsaw\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: how much is it? + London + one.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Ile to kosztuje? Londyn. Jeden",
+      "items": [
+        "i010",
+        "i032",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now build a new sentence: and + where are you from? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "I. Skąd jesteś?",
+      "items": [
+        "i012",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Try to say: a tea + I am from... + for you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Herbata. Jestem z... Dla pana",
+      "items": [
+        "i013",
+        "i026",
+        "i014"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: what is your name? (polite) + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Jak się pan nazywa? Jestem...",
+      "items": [
+        "i017",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: my name is... + Polish (male) + nice to meet you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "Nazywam się... Polak. Miło mi",
+      "items": [
+        "i018",
+        "i028",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"where are you from? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Skąd jesteś?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Someone asks for this: \"I am from...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Jestem z...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "You hear: \"I am...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person wants this: \"Polish (male)\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They say: \"English\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Listen to the cue: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Your partner says: \"Warsaw\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They ask for \"London\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Londyn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "pan",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Someone asks for this: \"a friend (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "przyjaciel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "You hear: \"here is\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "oto",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person wants this: \"madam / Mrs\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "pani",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They say: \"what is your name? (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Jak się pan nazywa?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Listen to the cue: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Nazywam się...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Your partner says: \"nice to meet you\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Miło mi",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They ask for \"I / me\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "ja",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person says: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Herbata",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Someone asks for this: \"for you (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "dla pana",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "You hear: \"a little\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "trochę",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "The other person wants this: \"one more\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "jeszcze jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "They say: \"some water\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "woda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "That is the end of lesson 4. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

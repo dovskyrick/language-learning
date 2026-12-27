@@ -1,0 +1,1696 @@
+{
+  "lesson": 18,
+  "title": "Learning the language",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Learning the language: do you speak, slowly please, say it again, I don't understand. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jak się mówi...? Rozumiem",
+      "items": [
+        "i141",
+        "i143"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"do you speak Polish? (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + do you speak Polish? (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Czy mówi pan po polsku?",
+      "items": [
+        "i001",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"do you speak Polish? (polite)\" in Polish?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b005",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"do you speak Polish? (polite)\" in Polish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b006",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"the dish of the day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "danie dnia",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + do you speak Polish? (polite) + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Czy mówi pan po polsku? Dziękuję",
+      "items": [
+        "i002",
+        "i137",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + do you speak Polish? (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Czy mówi pan po polsku?",
+      "items": [
+        "i004",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"I don't understand\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"do you speak Polish? (polite)\" in Polish.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b011",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"I don't understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"delicious (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "pyszne",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I don't understand\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"the wine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "wino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + I don't understand + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Nie rozumiem. Tak",
+      "items": [
+        "i005",
+        "i138",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + do you speak Polish? (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Czy mówi pan po polsku?",
+      "items": [
+        "i007",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"more slowly, please\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I don't understand\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"more slowly, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the beer\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "piwo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"more slowly, please\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"the salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "sałatka",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + more slowly, please + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Wolniej, proszę. Woda",
+      "items": [
+        "i008",
+        "i139",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + do you speak Polish? (polite).",
+      "pause": 7.5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Czy mówi pan po polsku?",
+      "items": [
+        "i010",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"can you repeat? (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"more slowly, please\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"can you repeat? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"the dessert\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "deser",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"can you repeat? (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: one + can you repeat? (polite) + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Czy można powtórzyć? I",
+      "items": [
+        "i011",
+        "i140",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"the chicken\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "kurczak",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + do you speak Polish? (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Czy mówi pan po polsku?",
+      "items": [
+        "i013",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"how do you say...?\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"can you repeat? (polite)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"how do you say...?\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"a carafe of water\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "dzbanek wody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"how do you say...?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: for you (polite) + how do you say...? + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "Dla pana. Jak się mówi...? Trochę",
+      "items": [
+        "i014",
+        "i141",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Polish: how do you say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Czy mają państwo...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Now put these together: one more + do you speak Polish? (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b041",
+      "target": "Jeszcze jeden. Czy mówi pan po polsku?",
+      "items": [
+        "i016",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"do you speak Polish? (polite)\" in Polish?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b042",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "To express \"in Polish\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"how do you say...?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Polish phrase for \"in Polish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"a reservation\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "rezerwacja",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"in Polish\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: what is your name? (polite) + in Polish + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jak się pan nazywa? Po polsku. Nazywam się...",
+      "items": [
+        "i017",
+        "i142",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Polish review. Say \"a table for two\".",
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "target": "stolik dla dwóch osób",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"I don't understand\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "The Polish phrase for \"I understand\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "em",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "miem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "zumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Polish word for \"in Polish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"I understand\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the menu\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"I understand\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + in Polish.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Po polsku",
+      "items": [
+        "i019",
+        "i142"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"more slowly, please\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Let's look back at Polish. How do you say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rachunek",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "You say \"a word\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Polish, how do you say \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"a word\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"my phone number\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"a word\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I / me + in Polish + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Ja. Po polsku. Pan",
+      "items": [
+        "i020",
+        "i142",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + I understand.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. Rozumiem",
+      "items": [
+        "i022",
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Polish phrase for \"can you repeat? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Refresh your memory: \"what is your number? (polite)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now a new sentence: here is + a word + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Oto. Słowo. Pani",
+      "items": [
+        "i023",
+        "i144",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"a word\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + do you speak Polish? (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Czy mówi pan po polsku?",
+      "items": [
+        "i025",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From the previous lessons: \"six\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: I am from... + I don't understand + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Jestem z... Nie rozumiem. Jestem...",
+      "items": [
+        "i026",
+        "i138",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + more slowly, please.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Wolniej, proszę",
+      "items": [
+        "i028",
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "How do you say \"how do you say...?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Make a new sentence with: English + can you repeat? (polite) + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "Angielski. Czy można powtórzyć? Mieszkam w...",
+      "items": [
+        "i029",
+        "i140",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons in Polish: how do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now put these together: Warsaw + how do you say...?.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Warszawa. Jak się mówi...?",
+      "items": [
+        "i031",
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + in Polish + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Po polsku. Dwa",
+      "items": [
+        "i032",
+        "i142",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + I understand.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. Rozumiem",
+      "items": [
+        "i034",
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"straight ahead\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: four + a word + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Cztery. Słowo. Pięć",
+      "items": [
+        "i035",
+        "i144",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Polish word for \"in Polish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: one euro + do you speak Polish? (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b083",
+      "target": "Jedno euro. Czy mówi pan po polsku?",
+      "items": [
+        "i037",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick Polish review. Say \"excuse me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: a newspaper + I don't understand + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Gazeta. Nie rozumiem. Znaczek",
+      "items": [
+        "i038",
+        "i138",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + more slowly, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Wolniej, proszę",
+      "items": [
+        "i040",
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + can you repeat? (polite) + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Czy można powtórzyć? Rogalik",
+      "items": [
+        "i041",
+        "i140",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"where is...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Say it in Polish: bread + how do you say...?.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Chleb. Jak się mówi...?",
+      "items": [
+        "i043",
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"I understand\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + in Polish + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Po polsku. Jedna",
+      "items": [
+        "i044",
+        "i142",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + I understand.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. Rozumiem",
+      "items": [
+        "i046",
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + a word + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Słowo. Bardzo dobre",
+      "items": [
+        "i047",
+        "i144",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"do you speak Polish? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I don't understand\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"more slowly, please\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"can you repeat? (polite)\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"how do you say...?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"in Polish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"I understand\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a word\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the dish of the day\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "danie dnia",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"delicious (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pyszne",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the wine\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "wino",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the beer\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "piwo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the salad\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sałatka",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the dessert\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "deser",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the chicken\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "kurczak",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a carafe of water\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dzbanek wody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"do you have...? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Czy mają państwo...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a reservation\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rezerwacja",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a table for two\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "stolik dla dwóch osób",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 18. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

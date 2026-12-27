@@ -1,0 +1,1811 @@
+{
+  "lesson": 11,
+  "title": "Taking the bus",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Taking the bus: a ticket, to the centre, which stop. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Xe buýt. Trung tâm thành phố",
+      "items": [
+        "i081",
+        "i082"
+      ],
+      "pause": 0.73
+    },
+    {
+      "beat": "b002",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the bus\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Xe buýt",
+      "items": [
+        "i001",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"the bus\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"the bus\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"okay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "được rồi",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + the bus + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Xe buýt. Cảm ơn",
+      "items": [
+        "i002",
+        "i081",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Xe buýt",
+      "items": [
+        "i004",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"the town centre\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"the bus\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"the town centre\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"okay / agreed\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "đồng ý",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"the town centre\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "say": "From earlier lessons in Vietnamese: how do you say \"sorry (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Xin lỗi nhé",
+      "items": [
+        "i076"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: you're welcome / here you are + the town centre + yes.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b016",
+      "target": "Không có gì. Trung tâm thành phố. Vâng",
+      "items": [
+        "i005",
+        "i082",
+        "i006"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + the bus.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Xe buýt",
+      "items": [
+        "i007",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"a ticket\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"the town centre\" in Vietnamese.",
+      "pause": 5
+    },
+    {
+      "beat": "b019",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"a ticket\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"good (masculine)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "tốt",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"a ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "A quick Vietnamese review. Say \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "bây giờ",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: goodbye + a ticket + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Tạm biệt. Một vé. Nước",
+      "items": [
+        "i008",
+        "i083",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: how much is it? + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Bao nhiêu tiền? Xe buýt",
+      "items": [
+        "i010",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Vietnamese phrase for \"which stop?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"a ticket\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"which stop?\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"today\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "hôm nay",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Give me the Vietnamese phrase for \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: one + which stop? + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Một. Trạm nào? Và",
+      "items": [
+        "i011",
+        "i084",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Vietnamese. How do you say \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "ngày mai",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b033",
+      "say": "Combine these ideas: a tea + the bus.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "Một ly trà. Xe buýt",
+      "items": [
+        "i013",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "For \"I get on\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"which stop?\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "How do you say \"I get on\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "say": "Earlier you learned \"so / well\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Vậy thì",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "What's the Vietnamese word for \"I get on\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Vietnamese: for you (polite) + I get on + a little.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b039",
+      "target": "Cho quý khách. Tôi lên xe. Một chút",
+      "items": [
+        "i014",
+        "i085",
+        "i015"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "say": "Refresh your memory: \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Make a new sentence with: one more + the bus.",
+      "pause": 6
+    },
+    {
+      "beat": "b041",
+      "target": "Thêm một cái nữa. Xe buýt",
+      "items": [
+        "i016",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"the bus\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Vietnamese: \"I get off\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"I get on\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"I get off\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b046",
+      "say": "From the previous lessons: \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b047",
+      "say": "In Vietnamese, how do you say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: what is your name? (polite) + I get off + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Ông tên là gì? Tôi xuống xe. Tôi tên là...",
+      "items": [
+        "i017",
+        "i086",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "From earlier lessons in Vietnamese: how do you say \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"the town centre\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b050",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "say": "In Vietnamese, to say \"the next stop\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"I get off\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Vietnamese phrase for \"the next stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "say": "Do you still remember how to say \"the metro\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"the next stop\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: nice to meet you + I get off.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rất vui được gặp bạn. Tôi xuống xe",
+      "items": [
+        "i019",
+        "i086"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: I / me + the next stop + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi. Trạm tiếp theo. Ông",
+      "items": [
+        "i020",
+        "i087",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"a ticket\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"is it far?\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Vietnamese word for \"the next stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"is it far?\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "say": "A quick Vietnamese review. Say \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b063",
+      "say": "Say \"is it far?\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"a croissant\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "bánh sừng bò",
+      "items": [
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: a friend (male) + the next stop.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Một người bạn. Trạm tiếp theo",
+      "items": [
+        "i022",
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: here is + is it far? + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b066",
+      "target": "Đây là. Có xa không? Quý bà",
+      "items": [
+        "i023",
+        "i088",
+        "i024"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"which stop?\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Vietnamese. How do you say \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "bánh mì",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b069",
+      "say": "In Vietnamese, how do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: where are you from? (informal) + the bus.",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Bạn đến từ đâu? Xe buýt",
+      "items": [
+        "i025",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: I am from... + the town centre + I am....",
+      "pause": 8
+    },
+    {
+      "beat": "b071",
+      "target": "Tôi đến từ... Trung tâm thành phố. Tôi là...",
+      "items": [
+        "i026",
+        "i082",
+        "i027"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"I'll take...\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Tôi lấy...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: Vietnamese (male) + a ticket.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Người Việt Nam. Một vé",
+      "items": [
+        "i028",
+        "i083"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Say it in Vietnamese: English + which stop? + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Tiếng Anh. Trạm nào? Tôi sống ở...",
+      "items": [
+        "i029",
+        "i084",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Can you say \"I get on\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Hanoi + I get on.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Hà Nội. Tôi lên xe",
+      "items": [
+        "i031",
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "một cái",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: London + I get off + two.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "Luân Đôn. Tôi xuống xe. Hai",
+      "items": [
+        "i032",
+        "i086",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: three + the next stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Ba. Trạm tiếp theo",
+      "items": [
+        "i034",
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + is it far? + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Bốn. Có xa không? Năm",
+      "items": [
+        "i035",
+        "i088",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "From the previous lessons: \"a coffee, please\".",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Một ly cà phê, làm ơn",
+      "items": [
+        "i002"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: one euro + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Một euro. Xe buýt",
+      "items": [
+        "i037",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "What is \"I get off\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a newspaper + the town centre + a stamp.",
+      "pause": 8
+    },
+    {
+      "beat": "b084",
+      "target": "Một tờ báo. Trung tâm thành phố. Một con tem",
+      "items": [
+        "i038",
+        "i082",
+        "i039"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons in Vietnamese: how do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Cảm ơn",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: that's all + a ticket.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hết rồi. Một vé",
+      "items": [
+        "i040",
+        "i083"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a pastry + which stop? + a pastry.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bánh ngọt. Trạm nào? Một cái bánh ngọt",
+      "items": [
+        "i041",
+        "i084",
+        "i046"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: it is very good + I get on.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Rất ngon. Tôi lên xe",
+      "items": [
+        "i047",
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"I would like...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Tôi muốn...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b090",
+      "say": "Give me the Vietnamese phrase for \"the next stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Vietnamese: very good + I get off + good evening.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b091",
+      "target": "Rất tốt. Tôi xuống xe. Chào buổi tối",
+      "items": [
+        "i048",
+        "i086",
+        "i049"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: good night + the next stop.",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Chúc ngủ ngon. Trạm tiếp theo",
+      "items": [
+        "i050",
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: how are you? (informal) + is it far? + I'm well.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "Bạn có khỏe không? Có xa không? Tôi khỏe",
+      "items": [
+        "i051",
+        "i088",
+        "i052"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: so-so + the bus.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Tàm tạm. Xe buýt",
+      "items": [
+        "i053",
+        "i081"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"the bus\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the town centre\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"a ticket\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"which stop?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"I get on\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi lên xe",
+      "items": [
+        "i085"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"I get off\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi xuống xe",
+      "items": [
+        "i086"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"the next stop\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "trạm tiếp theo",
+      "items": [
+        "i087"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"is it far?\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"okay\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "được rồi",
+      "items": [
+        "i074"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"okay / agreed\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "đồng ý",
+      "items": [
+        "i075"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"sorry (informal)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Xin lỗi nhé",
+      "items": [
+        "i076"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"good (masculine)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "tốt",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"now\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bây giờ",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"today\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "hôm nay",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"tomorrow\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "ngày mai",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"so / well\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Vậy thì",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"to the right\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"near\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"far\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the metro\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the street\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"a croissant\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bánh sừng bò",
+      "items": [
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"bread\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bánh mì",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"I'll take...\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi lấy...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"one / a (feminine)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một cái",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"a coffee, please\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Một ly cà phê, làm ơn",
+      "items": [
+        "i002"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"thank you\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Cảm ơn",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"I would like...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi muốn...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b096",
+      "say": "You have reached the end of lesson 11. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

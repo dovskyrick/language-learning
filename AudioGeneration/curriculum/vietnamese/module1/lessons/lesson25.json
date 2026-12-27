@@ -1,0 +1,1803 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Lớn. Nhỏ",
+      "items": [
+        "i193",
+        "i194"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"big\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Lớn",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"big\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + big + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Lớn. Cảm ơn",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Lớn",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"small (masculine)\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"big\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"the port\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"small (masculine)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b015",
+      "say": "From earlier lessons in Vietnamese: how do you say \"a return ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: you're welcome / here you are + small (masculine) + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Không có gì. Nhỏ. Vâng",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Lớn",
+      "items": [
+        "i007",
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"red (masculine)\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"small (masculine)\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"red (masculine)\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"the beach\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "A quick Vietnamese review. Say \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: goodbye + red (masculine) + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Tạm biệt. Màu đỏ. Nước",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: how much is it? + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Bao nhiêu tiền? Lớn",
+      "items": [
+        "i010",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Vietnamese phrase for \"too expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"red (masculine)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"too expensive\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"the boat\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Give me the Vietnamese phrase for \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: one + too expensive + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Một. Quá đắt. Và",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Vietnamese. How do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b033",
+      "say": "Combine these ideas: a tea + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Một ly trà. Lớn",
+      "items": [
+        "i013",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "For \"I'll take it\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"too expensive\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "How do you say \"I'll take it\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "say": "Earlier you learned \"let's go!\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "What's the Vietnamese word for \"I'll take it\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Vietnamese: for you (polite) + I'll take it + a little.",
+      "pause": 8
+    },
+    {
+      "beat": "b039",
+      "target": "Cho quý khách. Tôi lấy cái này. Một chút",
+      "items": [
+        "i014",
+        "i197",
+        "i015"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b040",
+      "say": "Refresh your memory: \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "mưa",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Make a new sentence with: one more + big.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Thêm một cái nữa. Lớn",
+      "items": [
+        "i016",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"big\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Vietnamese: \"the size\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"I'll take it\" in Vietnamese.",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"the size\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b046",
+      "say": "From the previous lessons: \"the sea\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "biển",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b047",
+      "say": "In Vietnamese, how do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: what is your name? (polite) + the size + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Ông tên là gì? Kích cỡ. Tôi tên là...",
+      "items": [
+        "i017",
+        "i198",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "From earlier lessons in Vietnamese: how do you say \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "gió",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"small (masculine)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "In Vietnamese, to say \"the fitting room\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"the size\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Vietnamese phrase for \"the fitting room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "say": "Do you still remember how to say \"it is raining\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Trời đang mưa",
+      "items": [
+        "i183"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"the fitting room\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: nice to meet you + the size.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rất vui được gặp bạn. Kích cỡ",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: I / me + the fitting room + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi. Phòng thử đồ. Ông",
+      "items": [
+        "i020",
+        "i199",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"red (masculine)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"a gift\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Vietnamese word for \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"a gift\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "say": "A quick Vietnamese review. Say \"the weather is nice\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Trời đẹp",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b063",
+      "say": "Say \"a gift\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"shall we go?\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Chúng ta đi nhé?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: a friend (male) + the fitting room.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Một người bạn. Phòng thử đồ",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: here is + a gift + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b066",
+      "target": "Đây là. Một món quà. Quý bà",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"too expensive\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Vietnamese. How do you say \"have a good evening\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b068",
+      "target": "Chúc buổi tối vui vẻ",
+      "items": [
+        "i157"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "say": "In Vietnamese, how do you say \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: where are you from? (informal) + big.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Bạn đến từ đâu? Lớn",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: I am from... + small (masculine) + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Tôi đến từ... Nhỏ. Tôi là...",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"it is two o'clock\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "là hai giờ",
+      "items": [
+        "i158"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: Vietnamese (male) + red (masculine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Người Việt Nam. Màu đỏ",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Say it in Vietnamese: English + too expensive + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Tiếng Anh. Quá đắt. Tôi sống ở...",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Can you say \"I'll take it\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Hanoi + I'll take it.",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Hà Nội. Tôi lấy cái này",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "rồi",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: London + the size + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Luân Đôn. Kích cỡ. Hai",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: three + the fitting room.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Ba. Phòng thử đồ",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + a gift + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Bốn. Một món quà. Năm",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "From the previous lessons: \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: one euro + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Một euro. Lớn",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "What is \"the size\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a newspaper + small (masculine) + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Một tờ báo. Nhỏ. Một con tem",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons in Vietnamese: how do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: that's all + red (masculine).",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hết rồi. Màu đỏ",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a pastry + too expensive + a croissant.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bánh ngọt. Quá đắt. Bánh sừng bò",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: bread + I'll take it.",
+      "pause": 6
+    },
+    {
+      "beat": "b088",
+      "target": "Bánh mì. Tôi lấy cái này",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"the vegetables\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b090",
+      "say": "Give me the Vietnamese phrase for \"the fitting room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Vietnamese: I'll take... + the size + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Tôi lấy... Kích cỡ. Một cái",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: a pastry + the fitting room.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "Một cái bánh ngọt. Phòng thử đồ",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: it is very good + a gift + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Rất ngon. Một món quà. Rất tốt",
+      "items": [
+        "i047",
+        "i200",
+        "i048"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: good evening + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Chào buổi tối. Lớn",
+      "items": [
+        "i049",
+        "i193"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"big\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "lớn",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"small (masculine)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "nhỏ",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"red (masculine)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "màu đỏ",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"too expensive\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "quá đắt",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"I'll take it\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi lấy cái này",
+      "items": [
+        "i197"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"the size\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "kích cỡ",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"the fitting room\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "phòng thử đồ",
+      "items": [
+        "i199"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"a gift\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một món quà",
+      "items": [
+        "i200"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"at what time?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the port\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"a return ticket\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the beach\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the pier / quay\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"the boat\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"the island\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"let's go!\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"the rain\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "mưa",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the sea\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "biển",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"the wind\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "gió",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"it is raining\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trời đang mưa",
+      "items": [
+        "i183"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the weather is nice\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trời đẹp",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"shall we go?\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Chúng ta đi nhé?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"have a good evening\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Chúc buổi tối vui vẻ",
+      "items": [
+        "i157"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"it is two o'clock\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "là hai giờ",
+      "items": [
+        "i158"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"already\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "rồi",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the cheese\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "phô mai",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"the chocolate\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "sô cô la",
+      "items": [
+        "i117"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the vegetables\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "rau",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b096",
+      "say": "You have reached the end of lesson 25. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

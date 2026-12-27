@@ -1,0 +1,1783 @@
+{
+  "lesson": 23,
+  "title": "Weather",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Weather: hot, cold, sun, rain, the sea. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Soarele. Ploaia",
+      "items": [
+        "i179",
+        "i180"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Marea. Vântul",
+      "items": [
+        "i181",
+        "i182"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"it is hot\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Combine these ideas: hello / good morning + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bună dimineața. Este cald",
+      "items": [
+        "i001",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"it is hot\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"it is hot\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "What was \"Saturday\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "sâmbătă",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Say it in Romanian: a coffee, please + it is hot + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "O cafea, vă rog. Este cald. Mulțumesc",
+      "items": [
+        "i002",
+        "i177",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Make a new sentence with: I would like... + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Aș dori... Este cald",
+      "items": [
+        "i004",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Romanian: \"it is cold\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"it is hot\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Romanian, how do you say \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Let's look back at Romanian. How do you say \"Sunday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "duminică",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"it is cold\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Earlier you learned \"the weekend\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "weekendul",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now put these together: you're welcome / here you are + it is cold + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Cu plăcere. Este frig. Da",
+      "items": [
+        "i005",
+        "i178",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Try this combination: no + it is hot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nu. Este cald",
+      "items": [
+        "i007",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"the sun\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"it is cold\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Romanian phrase for \"the sun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Refresh your memory: \"Monday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "luni",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"the sun\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From the previous lessons: \"Tuesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "marți",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + the sun + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "La revedere. Soarele. Apă",
+      "items": [
+        "i008",
+        "i179",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Try to say: how much is it? + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Cât costă? Este cald",
+      "items": [
+        "i010",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "To express \"the rain\" in Romanian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"the sun\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Romanian word for \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From earlier lessons in Romanian: how do you say \"Wednesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "miercuri",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the rain\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one + the rain + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Unu. Ploaia. Și",
+      "items": [
+        "i011",
+        "i180",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Do you still remember how to say \"Thursday\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "joi",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now a new sentence: a tea + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Un ceai. Este cald",
+      "items": [
+        "i013",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "The Romanian phrase for \"the sea\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the rain\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the sea\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "A quick Romanian review. Say \"Friday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "vineri",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Romanian, how do you say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Build a phrase: for you (polite) + the sea + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Pentru dumneavoastră. Marea. Puțin",
+      "items": [
+        "i014",
+        "i181",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "What was \"a lift\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Combine these ideas: one more + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Încă unul. Este cald",
+      "items": [
+        "i016",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"it is hot\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "You say \"the wind\" in Romanian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the sea\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Romanian phrase for \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Let's look back at Romanian. How do you say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"the wind\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say it in Romanian: what is your name? (polite) + the wind + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Cum vă numiți? Vântul. Mă numesc...",
+      "items": [
+        "i017",
+        "i182",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Earlier you learned \"available / free (masculine)\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"it is cold\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Here is the Romanian phrase for \"it is raining\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Romanian word for \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"it is raining\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Refresh your memory: \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"it is raining\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Make a new sentence with: nice to meet you + the wind.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Îmi pare bine. Vântul",
+      "items": [
+        "i019",
+        "i182"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now put these together: I / me + it is raining + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Eu. Plouă. Dumneavoastră",
+      "items": [
+        "i020",
+        "i183",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"the sun\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "For \"the weather is nice\" in Romanian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "In Romanian, how do you say \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"the weather is nice\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "From the previous lessons: \"the key\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the weather is nice\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "From earlier lessons in Romanian: how do you say \"in Romanian\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "în română",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Try this combination: a friend (male) + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Un prieten. Plouă",
+      "items": [
+        "i022",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now build a new sentence: here is + the weather is nice + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Poftim. Este vreme frumoasă. Doamnă",
+      "items": [
+        "i023",
+        "i184",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Romanian phrase for \"the rain\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Do you still remember how to say \"I understand\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Înțeleg",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"the weather is nice\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Try to say: where are you from? (informal) + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "De unde ești? Este cald",
+      "items": [
+        "i025",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Put it together: I am from... + it is cold + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Sunt din... Este frig. Sunt...",
+      "items": [
+        "i026",
+        "i178",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "A quick Romanian review. Say \"a word\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "un cuvânt",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now a new sentence: Romanian (male) + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Român. Soarele",
+      "items": [
+        "i028",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Build a phrase: English + the rain + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Engleză. Ploaia. Locuiesc în...",
+      "items": [
+        "i029",
+        "i180",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the sea\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Combine these ideas: Bucharest + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "București. Marea",
+      "items": [
+        "i031",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "What was \"do you speak Romanian? (polite)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Vorbiți românește?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Say it in Romanian: London + the wind + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Vântul. Doi",
+      "items": [
+        "i032",
+        "i182",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Make a new sentence with: three + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trei. Plouă",
+      "items": [
+        "i034",
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now put these together: four + the weather is nice + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Patru. Este vreme frumoasă. Cinci",
+      "items": [
+        "i035",
+        "i184",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Let's look back at Romanian. How do you say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try this combination: one euro + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. Este cald",
+      "items": [
+        "i037",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Romanian word for \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: a newspaper + it is cold + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Un ziar. Este frig. Un timbru",
+      "items": [
+        "i038",
+        "i178",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Earlier you learned \"my phone number\" in Romanian. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "numărul meu de telefon",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: that's all + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Atât. Soarele",
+      "items": [
+        "i040",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: a covrig (Romanian pretzel) + the rain + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Un covrig. Ploaia. Un croissant",
+      "items": [
+        "i041",
+        "i180",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: bread + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Pâine. Marea",
+      "items": [
+        "i043",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Refresh your memory: \"what is your number? (polite)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Care este numărul dumneavoastră?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"it is raining\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Build a phrase: I'll take... + the wind + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Iau... Vântul. Una",
+      "items": [
+        "i044",
+        "i182",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Combine these ideas: a pastry + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "O prăjitură. Plouă",
+      "items": [
+        "i046",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Say it in Romanian: it is very good + the weather is nice + very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b093",
+      "target": "Este foarte bun. Este vreme frumoasă. Foarte bun",
+      "items": [
+        "i047",
+        "i184",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Make a new sentence with: good evening + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Bună seara. Este cald",
+      "items": [
+        "i049",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short conversation. Respond aloud, then repeat the model.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"it is hot\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Este cald",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"it is cold\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Este frig",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the sun\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "soarele",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the rain\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ploaia",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the sea\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "marea",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "vântul",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is raining\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Plouă",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the weather is nice\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Este vreme frumoasă",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"Saturday\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sâmbătă",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Sunday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "duminică",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the weekend\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "weekendul",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Monday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "luni",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Tuesday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "marți",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Wednesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "miercuri",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Thursday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "joi",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"Friday\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "vineri",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a lift\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the bathroom\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"available / free (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a room\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the key\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"in Romanian\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "în română",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"I understand\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Înțeleg",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a word\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un cuvânt",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"do you speak Romanian? (polite)\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vorbiți românește?",
+      "items": [
+        "i137"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"zero\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my phone number\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "numărul meu de telefon",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Great work. That is the end of lesson 23. See you next time.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "lesson": 21,
+  "title": "At the hotel",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: At the hotel: a room, the key, for three nights, breakfast. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"a room\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Pokoj",
+      "items": [
+        "i001",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"a room\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"a room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"late\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "pozdě",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + a room + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Pokoj. Děkuji",
+      "items": [
+        "i002",
+        "i161",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Pokoj",
+      "items": [
+        "i004",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the key\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"a room\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"the key\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"together\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "spolu",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"of course\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "samozřejmě",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + the key + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Klíč. Ano",
+      "items": [
+        "i005",
+        "i162",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: no + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ne. Pokoj",
+      "items": [
+        "i007",
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat in Czech: \"for three nights\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"the key\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"for three nights\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Earlier you learned \"a glass\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "sklenice",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me \"for three nights\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Refresh your memory: \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Půjdeme?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + for three nights + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Na tři noci. Voda",
+      "items": [
+        "i008",
+        "i163",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Combine these ideas: how much is it? + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Kolik to stojí? Pokoj",
+      "items": [
+        "i010",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"breakfast\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "In Czech, how do you say \"for three nights\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Can you say \"breakfast\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From the previous lessons: \"have a good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Hezký večer",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What is \"breakfast\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it in Czech: one + breakfast + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Snídaně. A",
+      "items": [
+        "i011",
+        "i164",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From earlier lessons in Czech: how do you say \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "jsou dvě hodiny",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Make a new sentence with: a tea + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Čaj. Pokoj",
+      "items": [
+        "i013",
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "To express \"the reception\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Give me the Czech phrase for \"breakfast\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "How would you express \"the reception\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Do you still remember how to say \"already\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "už",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"the reception\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: for you (polite) + the reception + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Pro vás. Recepce. Trochu",
+      "items": [
+        "i014",
+        "i165",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "A quick Czech review. Say \"the family\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "rodina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Try this combination: one more + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ještě jeden. Pokoj",
+      "items": [
+        "i016",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Czech word for \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "The Czech phrase for \"a lift\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"the reception\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Say \"a lift\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What was \"my wife\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "moje žena",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me \"a lift\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: what is your name? (polite) + a lift + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Jak se jmenujete? Výtah. Jmenuji se...",
+      "items": [
+        "i017",
+        "i166",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Let's look back at Czech. How do you say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "můj manžel",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Czech, how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "You say \"the bathroom\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Can you say \"a lift\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What is \"the bathroom\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Earlier you learned \"my children\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "moje děti",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Give me the Czech phrase for \"the bathroom\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: nice to meet you + a lift.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Těší mě. Výtah",
+      "items": [
+        "i019",
+        "i166"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Put it together: I / me + the bathroom + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Já. Koupelna. Vy",
+      "items": [
+        "i020",
+        "i167",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"for three nights\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Here is the Czech phrase for \"available / free (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"the bathroom\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What's the Czech word for \"available / free (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Refresh your memory: \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "můj bratr",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Do you remember how to say \"available / free (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "From the previous lessons: \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "rezervace",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now a new sentence: a friend (male) + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Přítel. Koupelna",
+      "items": [
+        "i022",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Build a phrase: here is + available / free (masculine) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Tady je. Volný. Paní",
+      "items": [
+        "i023",
+        "i168",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say \"breakfast\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons in Czech: how do you say \"a table for two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "stůl pro dva",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Tell me \"available / free (masculine)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: where are you from? (informal) + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Odkud jsi? Pokoj",
+      "items": [
+        "i025",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Say it in Czech: I am from... + the key + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Jsem z... Klíč. Jsem...",
+      "items": [
+        "i026",
+        "i162",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Do you still remember how to say \"the menu\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Make a new sentence with: Czech (male) + for three nights.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Čech. Na tři noci",
+      "items": [
+        "i028",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now put these together: English + breakfast + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Angličtina. Snídaně. Bydlím v...",
+      "items": [
+        "i029",
+        "i164",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "In Czech, how do you say \"the reception\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: Prague + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Praha. Recepce",
+      "items": [
+        "i031",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "A quick Czech review. Say \"the bill\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "účet",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + a lift + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londýn. Výtah. Dva",
+      "items": [
+        "i032",
+        "i166",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: three + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tři. Koupelna",
+      "items": [
+        "i034",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: four + available / free (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Čtyři. Volný. Pět",
+      "items": [
+        "i035",
+        "i168",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "What was \"is it far?\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Je to daleko?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: one euro + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Jedno euro. Pokoj",
+      "items": [
+        "i037",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Can you say \"a lift\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Build a phrase: a newspaper + the key + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Noviny. Klíč. Známka",
+      "items": [
+        "i038",
+        "i162",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Let's look back at Czech. How do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: that's all + for three nights.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "To je vše. Na tři noci",
+      "items": [
+        "i040",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + breakfast + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Koláč. Snídaně. Croissant",
+      "items": [
+        "i041",
+        "i164",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Make a new sentence with: bread + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Chléb. Recepce",
+      "items": [
+        "i043",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Earlier you learned \"the town centre\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What is \"the bathroom\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: I'll take... + a lift + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Vezmu si... Výtah. Jedna",
+      "items": [
+        "i044",
+        "i166",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: a pastry + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Zákusek. Koupelna",
+      "items": [
+        "i046",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: it is very good + available / free (masculine) + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Je to moc dobré. Volný. Moc dobré",
+      "items": [
+        "i047",
+        "i168",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Try to say: good evening + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobrý večer. Pokoj",
+      "items": [
+        "i049",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a room\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the key\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"for three nights\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "na tři noci",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"breakfast\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "snídaně",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the reception\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "recepce",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a lift\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "výtah",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bathroom\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"available / free (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"late\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pozdě",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"together\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "spolu",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"of course\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "samozřejmě",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a glass\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sklenice",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"shall we go?\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Půjdeme?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"have a good evening\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hezký večer",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is two o'clock\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "jsou dvě hodiny",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"already\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "už",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the family\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rodina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my wife\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moje žena",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my husband\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "můj manžel",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moje děti",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"my brother\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "můj bratr",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a reservation\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rezervace",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a table for two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stůl pro dva",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the menu\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the bill\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "účet",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"is it far?\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Je to daleko?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the bus\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Nice work. You have finished lesson 21. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

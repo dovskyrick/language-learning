@@ -1,0 +1,1803 @@
+{
+  "lesson": 24,
+  "title": "A day trip",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: A day trip: the boat, the island, let's go, at what time. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Thuyền. Hòn đảo",
+      "items": [
+        "i185",
+        "i186"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the boat\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Thuyền",
+      "items": [
+        "i001",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"the boat\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Trời nóng",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + the boat + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Thuyền. Cảm ơn",
+      "items": [
+        "i002",
+        "i185",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Thuyền",
+      "items": [
+        "i004",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"the island\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"the boat\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"it is cold\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Trời lạnh",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"the island\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b015",
+      "say": "From earlier lessons in Vietnamese: how do you say \"the sun\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "mặt trời",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: you're welcome / here you are + the island + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b016",
+      "target": "Không có gì. Hòn đảo. Vâng",
+      "items": [
+        "i005",
+        "i186",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Thuyền",
+      "items": [
+        "i007",
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"let's go!\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"the island\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"let's go!\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"the rain\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "mưa",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "A quick Vietnamese review. Say \"the sea\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "biển",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: goodbye + let's go! + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Tạm biệt. Đi thôi! Nước",
+      "items": [
+        "i008",
+        "i187",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: how much is it? + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Bao nhiêu tiền? Thuyền",
+      "items": [
+        "i010",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Vietnamese phrase for \"at what time?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"let's go!\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"at what time?\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"the wind\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "gió",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Give me the Vietnamese phrase for \"at what time?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: one + at what time? + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Một. Lúc mấy giờ? Và",
+      "items": [
+        "i011",
+        "i188",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Vietnamese. How do you say \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Trời đang mưa",
+      "items": [
+        "i183"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "say": "Combine these ideas: a tea + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Một ly trà. Thuyền",
+      "items": [
+        "i013",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the port\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"at what time?\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "say": "How do you say \"the port\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b037",
+      "say": "Earlier you learned \"the weather is nice\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Trời đẹp",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "What's the Vietnamese word for \"the port\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Vietnamese: for you (polite) + the port + a little.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b039",
+      "target": "Cho quý khách. Bến cảng. Một chút",
+      "items": [
+        "i014",
+        "i189",
+        "i015"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "say": "Refresh your memory: \"Monday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "thứ Hai",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Make a new sentence with: one more + the boat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Thêm một cái nữa. Thuyền",
+      "items": [
+        "i016",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"the boat\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Vietnamese: \"a return ticket\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"the port\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"a return ticket\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b046",
+      "say": "From the previous lessons: \"Tuesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "thứ Ba",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b047",
+      "say": "In Vietnamese, how do you say \"a return ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: what is your name? (polite) + a return ticket + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Ông tên là gì? Vé khứ hồi. Tôi tên là...",
+      "items": [
+        "i017",
+        "i190",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "From earlier lessons in Vietnamese: how do you say \"Wednesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "thứ Tư",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"the island\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "In Vietnamese, to say \"the beach\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"a return ticket\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Vietnamese phrase for \"the beach\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b054",
+      "say": "Do you still remember how to say \"Thursday\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "thứ Năm",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"the beach\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: nice to meet you + a return ticket.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rất vui được gặp bạn. Vé khứ hồi",
+      "items": [
+        "i019",
+        "i190"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: I / me + the beach + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi. Bãi biển. Ông",
+      "items": [
+        "i020",
+        "i191",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"let's go!\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the pier / quay\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Vietnamese word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"the pier / quay\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b062",
+      "say": "A quick Vietnamese review. Say \"Friday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "thứ Sáu",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b063",
+      "say": "Say \"the pier / quay\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"my wife\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "vợ tôi",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: a friend (male) + the beach.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Một người bạn. Bãi biển",
+      "items": [
+        "i022",
+        "i191"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: here is + the pier / quay + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Đây là. Cầu tàu. Quý bà",
+      "items": [
+        "i023",
+        "i192",
+        "i024"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"at what time?\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Vietnamese. How do you say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "chồng tôi",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b069",
+      "say": "In Vietnamese, how do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: where are you from? (informal) + the boat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Bạn đến từ đâu? Thuyền",
+      "items": [
+        "i025",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: I am from... + the island + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Tôi đến từ... Hòn đảo. Tôi là...",
+      "items": [
+        "i026",
+        "i186",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"my children\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "con tôi",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: Vietnamese (male) + let's go!.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Người Việt Nam. Đi thôi!",
+      "items": [
+        "i028",
+        "i187"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Say it in Vietnamese: English + at what time? + I live in....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b074",
+      "target": "Tiếng Anh. Lúc mấy giờ? Tôi sống ở...",
+      "items": [
+        "i029",
+        "i188",
+        "i030"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "say": "Can you say \"the port\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Hanoi + the port.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Hà Nội. Bến cảng",
+      "items": [
+        "i031",
+        "i189"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "anh trai tôi",
+      "items": [
+        "i148"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: London + a return ticket + two.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "Luân Đôn. Vé khứ hồi. Hai",
+      "items": [
+        "i032",
+        "i190",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: three + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Ba. Bãi biển",
+      "items": [
+        "i034",
+        "i191"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + the pier / quay + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Bốn. Cầu tàu. Năm",
+      "items": [
+        "i035",
+        "i192",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "From the previous lessons: \"the market\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "chợ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: one euro + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Một euro. Thuyền",
+      "items": [
+        "i037",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "What is \"a return ticket\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a newspaper + the island + a stamp.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b084",
+      "target": "Một tờ báo. Hòn đảo. Một con tem",
+      "items": [
+        "i038",
+        "i186",
+        "i039"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons in Vietnamese: how do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "táo",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: that's all + let's go!.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hết rồi. Đi thôi!",
+      "items": [
+        "i040",
+        "i187"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a pastry + at what time? + a croissant.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bánh ngọt. Lúc mấy giờ? Bánh sừng bò",
+      "items": [
+        "i041",
+        "i188",
+        "i042"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: bread + the port.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Bánh mì. Bến cảng",
+      "items": [
+        "i043",
+        "i189"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"strawberries\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "dâu tây",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b090",
+      "say": "Give me the Vietnamese phrase for \"the beach\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Vietnamese: I'll take... + a return ticket + one / a (feminine).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b091",
+      "target": "Tôi lấy... Vé khứ hồi. Một cái",
+      "items": [
+        "i044",
+        "i190",
+        "i045"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: a pastry + the beach.",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Một cái bánh ngọt. Bãi biển",
+      "items": [
+        "i046",
+        "i191"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: it is very good + the pier / quay + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Rất ngon. Cầu tàu. Rất tốt",
+      "items": [
+        "i047",
+        "i192",
+        "i048"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: good evening + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Chào buổi tối. Thuyền",
+      "items": [
+        "i049",
+        "i185"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"the boat\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thuyền",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the island\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "hòn đảo",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"let's go!\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Đi thôi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"at what time?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Lúc mấy giờ?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the port\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bến cảng",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"a return ticket\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "vé khứ hồi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"the beach\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bãi biển",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"the pier / quay\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "cầu tàu",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"it is hot\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trời nóng",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"it is cold\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trời lạnh",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"the sun\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "mặt trời",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the rain\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "mưa",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the sea\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "biển",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"the wind\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "gió",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"it is raining\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trời đang mưa",
+      "items": [
+        "i183"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"the weather is nice\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trời đẹp",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"Monday\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thứ Hai",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"Tuesday\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thứ Ba",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"Wednesday\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thứ Tư",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"Thursday\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thứ Năm",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"Friday\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thứ Sáu",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"my wife\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "vợ tôi",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"my husband\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "chồng tôi",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"my children\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "con tôi",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"my brother\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "anh trai tôi",
+      "items": [
+        "i148"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the market\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "chợ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"apples\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "táo",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"strawberries\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "dâu tây",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b096",
+      "say": "You have reached the end of lesson 24. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

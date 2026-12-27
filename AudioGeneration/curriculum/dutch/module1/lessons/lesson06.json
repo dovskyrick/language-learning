@@ -1,0 +1,1704 @@
+{
+  "lesson": 6,
+  "title": "At the bakery",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: At the bakery: I want, bread, a a stroopwafel (Dutch waffle biscuit), one or two. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Ik neem... Een stroopwafel",
+      "items": [
+        "i044",
+        "i041"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Ik neem... Een gebakje",
+      "items": [
+        "i044",
+        "i046"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "De",
+      "items": [
+        "i045"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Het is heel lekker. Heel lekker",
+      "items": [
+        "i047",
+        "i048"
+      ],
+      "pause": 0.73
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"a stroopwafel (Dutch waffle biscuit)\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Een stroopwafel",
+      "items": [
+        "i001",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"a stroopwafel (Dutch waffle biscuit)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"a stroopwafel (Dutch waffle biscuit)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"four\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "vier",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + a stroopwafel (Dutch waffle biscuit) + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Een stroopwafel. Dank u wel",
+      "items": [
+        "i002",
+        "i041",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Een stroopwafel",
+      "items": [
+        "i004",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"a croissant\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"a stroopwafel (Dutch waffle biscuit)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"five\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "vijf",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"a croissant\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + a croissant + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Graag gedaan. Een croissant. Ja",
+      "items": [
+        "i005",
+        "i042",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"one euro\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "één euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nee. Een stroopwafel",
+      "items": [
+        "i007",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"bread\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"a croissant\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Dutch. How do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "een krant",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"bread\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + bread + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Tot ziens. Het brood. Water",
+      "items": [
+        "i008",
+        "i043",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Dutch: how much is it? + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoeveel kost het? Een stroopwafel",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"I'll take...\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"a stamp\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "een postzegel",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"bread\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Dutch word for \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"I'll take...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + I'll take... + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Één. Ik neem... En",
+      "items": [
+        "i011",
+        "i044",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Dat is alles",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Een thee. Een stroopwafel",
+      "items": [
+        "i013",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Dutch phrase for \"the (common gender)\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"I'll take...\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"the (common gender)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "twee",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Dutch, how do you say \"the (common gender)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + the (common gender) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Voor u. De. Een beetje",
+      "items": [
+        "i014",
+        "i045",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Nog één. Een stroopwafel",
+      "items": [
+        "i016",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "You say \"a pastry\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"a stroopwafel (Dutch waffle biscuit)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"the (common gender)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Dutch phrase for \"a pastry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"a pastry\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From earlier lessons in Dutch: how do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "drie",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Hoe heet u? Een gebakje. Ik heet...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Do you still remember how to say \"I am...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Here is the Dutch phrase for \"it is very good\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"a croissant\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Dutch word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"it is very good\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"it is very good\" in Dutch.",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "A quick Dutch review. Say \"Dutch (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + a pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Aangenaam. Een gebakje",
+      "items": [
+        "i019",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + it is very good + you (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b055",
+      "target": "Ik. Het is heel lekker. U",
+      "items": [
+        "i020",
+        "i047",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "For \"very good\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"bread\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Dutch, how do you say \"it is very good\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"very good\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"very good\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"English\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b062",
+      "target": "Een vriend. Het is heel lekker",
+      "items": [
+        "i022",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Let's look back at Dutch. How do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + very good + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Alstublieft. Heel lekker. Mevrouw",
+      "items": [
+        "i023",
+        "i048",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Dutch phrase for \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"very good\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Dutch: where are you from? (informal) + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Waar komt u vandaan? Een stroopwafel",
+      "items": [
+        "i025",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Earlier you learned \"Amsterdam\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + a croissant + London.",
+      "pause": 6
+    },
+    {
+      "beat": "b069",
+      "target": "Ik kom uit... Een croissant. Londen",
+      "items": [
+        "i026",
+        "i042",
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: hello / good morning + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Goedemorgen. Het brood",
+      "items": [
+        "i001",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: a coffee, please + I'll take... + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Een koffie, alstublieft. Ik neem... Dank u wel",
+      "items": [
+        "i002",
+        "i044",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: I would like... + the (common gender).",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Ik wil graag... De",
+      "items": [
+        "i004",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"the (common gender)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Refresh your memory: \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Dank u wel",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: you're welcome / here you are + a pastry + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Graag gedaan. Een gebakje. Ja",
+      "items": [
+        "i005",
+        "i046",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: no + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Nee. Het is heel lekker",
+      "items": [
+        "i007",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: goodbye + very good + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Tot ziens. Heel lekker. Water",
+      "items": [
+        "i008",
+        "i048",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ik wil graag...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: how much is it? + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Hoeveel kost het? Een stroopwafel",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Dutch word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: one + a croissant + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Één. Een croissant. En",
+      "items": [
+        "i011",
+        "i042",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Dutch: a tea + bread.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Een thee. Het brood",
+      "items": [
+        "i013",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From earlier lessons in Dutch: how do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Graag gedaan",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: for you (polite) + I'll take... + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Voor u. Ik neem... Een beetje",
+      "items": [
+        "i014",
+        "i044",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: one more + the (common gender).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Nog één. De",
+      "items": [
+        "i016",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Hoe heet u? Een gebakje. Ik heet...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"it is very good\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Do you still remember how to say \"yes\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: nice to meet you + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Aangenaam. Het is heel lekker",
+      "items": [
+        "i019",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: I / me + very good + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Ik. Heel lekker. U",
+      "items": [
+        "i020",
+        "i048",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: a friend (male) + a stroopwafel (Dutch waffle biscuit).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Een vriend. Een stroopwafel",
+      "items": [
+        "i022",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: here is + a croissant + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Alstublieft. Een croissant. Mevrouw",
+      "items": [
+        "i023",
+        "i042",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: where are you from? (informal) + bread.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Waar komt u vandaan? Het brood",
+      "items": [
+        "i025",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a stroopwafel (Dutch waffle biscuit)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a croissant\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"bread\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'll take...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the (common gender)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a pastry\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"it is very good\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"very good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"four\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vier",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"five\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vijf",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"one euro\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "één euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a newspaper\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een krant",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een postzegel",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"that's all\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dat is alles",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"two\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "twee",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "drie",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I am...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik ben...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"Dutch (male)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nederlands",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"English\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Engels",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I live in...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik woon in...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"Amsterdam\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Amsterdam",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 6. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

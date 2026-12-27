@@ -1,0 +1,1803 @@
+{
+  "lesson": 24,
+  "title": "A day trip",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: A day trip: the boat, the island, let's go, at what time. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tekne. Ada",
+      "items": [
+        "i185",
+        "i186"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the boat\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Tekne",
+      "items": [
+        "i001",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"the boat\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"it is hot\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + the boat + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Tekne. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i185",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Tekne",
+      "items": [
+        "i004",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"the island\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"the boat\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the island\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"it is cold\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"the sun\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + the island + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Ada. Evet",
+      "items": [
+        "i005",
+        "i186",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Tekne",
+      "items": [
+        "i007",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"let's go!\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the island\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"let's go!\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"the sea\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + let's go! + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Hadi gidelim! Su",
+      "items": [
+        "i008",
+        "i187",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: how much is it? + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ne kadar? Tekne",
+      "items": [
+        "i010",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Turkish phrase for \"at what time?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"let's go!\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"at what time?\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Turkish word for \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: one + at what time? + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Bir. Saat kaçta? Ve",
+      "items": [
+        "i011",
+        "i188",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"it is raining\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Bir çay. Tekne",
+      "items": [
+        "i013",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the port\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"at what time?\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the port\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Turkish: how do you say \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the port\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the port + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Sizin için. Liman. Biraz",
+      "items": [
+        "i014",
+        "i189",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"Monday\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "pazartesi",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Bir tane daha. Tekne",
+      "items": [
+        "i016",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Turkish: \"a return ticket\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the port\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"a return ticket\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"Tuesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "salı",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Turkish phrase for \"a return ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + a return ticket + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Adınız ne? Gidiş dönüş bileti. Benim adım...",
+      "items": [
+        "i017",
+        "i190",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"Wednesday\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "çarşamba",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"the island\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Turkish, to say \"the beach\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"a return ticket\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Turkish word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"Thursday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "perşembe",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the beach\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Build a phrase: nice to meet you + a return ticket.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Memnun oldum. Gidiş dönüş bileti",
+      "items": [
+        "i019",
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Combine these ideas: I / me + the beach + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Ben. Plaj. Siz",
+      "items": [
+        "i020",
+        "i191",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"let's go!\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the pier / quay\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the beach\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Turkish, how do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"Friday\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "cuma",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"the pier / quay\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Refresh your memory: \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "karım",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Turkish: a friend (male) + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Bir arkadaş. Plaj",
+      "items": [
+        "i022",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Make a new sentence with: here is + the pier / quay + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Buyurun. Iskele. Hanımefendi",
+      "items": [
+        "i023",
+        "i192",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"at what time?\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"my husband\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "kocam",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Turkish phrase for \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: where are you from? (informal) + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nerelisin? Tekne",
+      "items": [
+        "i025",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: I am from... + the island + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Ben ...lıyım... Ada. Ben ...yım...",
+      "items": [
+        "i026",
+        "i186",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons in Turkish: how do you say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "çocuklarım",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: Turkish (male) + let's go!.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Türk. Hadi gidelim!",
+      "items": [
+        "i028",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try to say: English + at what time? + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "İngilizce. Saat kaçta? ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i188",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the port\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Istanbul + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "İstanbul. Liman",
+      "items": [
+        "i031",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Do you still remember how to say \"my brother\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "erkek kardeşim",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: London + a return ticket + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Gidiş dönüş bileti. Iki",
+      "items": [
+        "i032",
+        "i190",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: three + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Üç. Plaj",
+      "items": [
+        "i034",
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Combine these ideas: four + the pier / quay + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Dört. Iskele. Beş",
+      "items": [
+        "i035",
+        "i192",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "A quick Turkish review. Say \"the market\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "pazar yeri",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Turkish: one euro + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Bir euro. Tekne",
+      "items": [
+        "i037",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"a return ticket\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a newspaper + the island + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Bir gazete. Ada. Bir pul",
+      "items": [
+        "i038",
+        "i186",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"apples\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "elmalar",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: that's all + let's go!.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hepsi bu. Hadi gidelim!",
+      "items": [
+        "i040",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + at what time? + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Bir simit. Saat kaçta? Bir kruvasan",
+      "items": [
+        "i041",
+        "i188",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ekmek. Liman",
+      "items": [
+        "i043",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Let's look back at Turkish. How do you say \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "çilekler",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Turkish word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + a return ticket + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Alıyorum... Gidiş dönüş bileti. Bir adet",
+      "items": [
+        "i044",
+        "i190",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + the beach.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Bir hamur işi. Plaj",
+      "items": [
+        "i046",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + the pier / quay + very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Çok lezzetli. Iskele. Çok iyi",
+      "items": [
+        "i047",
+        "i192",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Build a phrase: good evening + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "İyi akşamlar. Tekne",
+      "items": [
+        "i049",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the boat\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the island\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"let's go!\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"at what time?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saat kaçta?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the port\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "liman",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a return ticket\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "gidiş dönüş bileti",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the beach\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the pier / quay\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is hot\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hava sıcak",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"it is cold\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hava soğuk",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the sun\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "güneş",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the rain\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "yağmur",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deniz",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the wind\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rüzgar",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"it is raining\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Yağmur yağıyor",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the weather is nice\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hava güzel",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Monday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pazartesi",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"Tuesday\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "salı",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"Wednesday\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "çarşamba",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Thursday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "perşembe",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Friday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cuma",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"my wife\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "karım",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"my husband\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kocam",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my children\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "çocuklarım",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"my brother\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "erkek kardeşim",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the market\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pazar yeri",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"apples\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "elmalar",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"strawberries\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "çilekler",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 24. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

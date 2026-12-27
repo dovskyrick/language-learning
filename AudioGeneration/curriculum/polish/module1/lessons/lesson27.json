@@ -1,0 +1,1776 @@
+{
+  "lesson": 27,
+  "title": "Invitations",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Invitations: do you want to, together, tonight, with pleasure. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Chcesz...? Jeść kolację",
+      "items": [
+        "i209",
+        "i212"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "U mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"do you want...? (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + do you want...? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Chcesz...?",
+      "items": [
+        "i001",
+        "i209"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"do you want...? (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"do you want...? (informal)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Boli mnie głowa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + do you want...? (informal) + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Chcesz...? Dziękuję",
+      "items": [
+        "i002",
+        "i209",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Do you still remember how to say \"the pharmacy\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "apteka",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"with pleasure\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Now build a new sentence: I would like... + do you want...? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Chciałbym... Chcesz...?",
+      "items": [
+        "i004",
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"do you want...? (informal)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "In Polish, how do you say \"with pleasure\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"with pleasure\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "lekarstwo",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + with pleasure + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Z przyjemnością. Tak",
+      "items": [
+        "i005",
+        "i210",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Here is how to say \"at my place\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What was \"the doctor\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "lekarz",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"with pleasure\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"at my place\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"at my place\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Let's look back at Polish. How do you say \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Potrzebuję...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: no + with pleasure.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Nie. Z przyjemnością",
+      "items": [
+        "i007",
+        "i210"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + at my place + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. U mnie. Woda",
+      "items": [
+        "i008",
+        "i211",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Polish: \"to have dinner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"at my place\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Polish word for \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Earlier you learned \"rest\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "odpoczynek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"to have dinner\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Refresh your memory: \"I'm not well\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Nie czuję się dobrze",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: how much is it? + at my place.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Ile to kosztuje? U mnie",
+      "items": [
+        "i010",
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: one + to have dinner + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Jeść kolację. I",
+      "items": [
+        "i011",
+        "i212",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"a restaurant\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"to have dinner\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"a restaurant\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"I am tired (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jestem zmęczony",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Polish, how do you say \"a restaurant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "From earlier lessons in Polish: how do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Polish: a tea + to have dinner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Herbata. Jeść kolację",
+      "items": [
+        "i013",
+        "i212"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Make a new sentence with: for you (polite) + a restaurant + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Dla pana. Restauracja. Trochę",
+      "items": [
+        "i014",
+        "i213",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "To express \"call me (informal)\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"do you want...? (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"a restaurant\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Polish phrase for \"call me (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"call me (informal)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"red (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "A quick Polish review. Say \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: one more + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Jeszcze jeden. Restauracja",
+      "items": [
+        "i016",
+        "i213"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "The Polish phrase for \"let's meet... / see you...\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"with pleasure\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Polish word for \"call me (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"let's meet... / see you...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Say \"let's meet... / see you...\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"I'll take it\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Let's look back at Polish. How do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: what is your name? (polite) + a restaurant + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Jak się pan nazywa? Restauracja. Nazywam się...",
+      "items": [
+        "i017",
+        "i213",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "You say \"gladly\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"at my place\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Polish, how do you say \"let's meet... / see you...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"gladly\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What is \"gladly\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"Tuesday\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "wtorek",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Refresh your memory: \"Wednesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "środa",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: nice to meet you + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Miło mi. Restauracja",
+      "items": [
+        "i019",
+        "i213"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: I / me + call me (informal) + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Ja. Zadzwoń do mnie. Pan",
+      "items": [
+        "i020",
+        "i214",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Polish phrase for \"to have dinner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "How would you express \"gladly\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"Thursday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "czwartek",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: a friend (male) + let's meet... / see you....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Przyjaciel. Spotkajmy się...",
+      "items": [
+        "i022",
+        "i215"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: here is + gladly + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Oto. Chętnie. Pani",
+      "items": [
+        "i023",
+        "i216",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons in Polish: how do you say \"Friday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "piątek",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Build a phrase: where are you from? (informal) + do you want...? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Skąd jesteś? Chcesz...?",
+      "items": [
+        "i025",
+        "i209"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: I am from... + with pleasure + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Jestem z... Z przyjemnością. Jestem...",
+      "items": [
+        "i026",
+        "i210",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "How do you say \"a restaurant\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Do you still remember how to say \"the beer\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "piwo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Say it in Polish: Polish (male) + at my place.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Polak. U mnie",
+      "items": [
+        "i028",
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Make a new sentence with: English + to have dinner + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Angielski. Jeść kolację. Mieszkam w...",
+      "items": [
+        "i029",
+        "i212",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: Warsaw + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Warszawa. Restauracja",
+      "items": [
+        "i031",
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "A quick Polish review. Say \"the salad\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "sałatka",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try this combination: London + call me (informal) + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Londyn. Zadzwoń do mnie. Dwa",
+      "items": [
+        "i032",
+        "i214",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now build a new sentence: three + let's meet... / see you....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Trzy. Spotkajmy się...",
+      "items": [
+        "i034",
+        "i215"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Polish word for \"call me (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"the dessert\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "deser",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try to say: four + gladly + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Cztery. Chętnie. Pięć",
+      "items": [
+        "i035",
+        "i216",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Put it together: one euro + do you want...? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Jedno euro. Chcesz...?",
+      "items": [
+        "i037",
+        "i209"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: a newspaper + with pleasure + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Gazeta. Z przyjemnością. Znaczek",
+      "items": [
+        "i038",
+        "i210",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Let's look back at Polish. How do you say \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Ile to kosztuje?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Build a phrase: that's all + at my place.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "To wszystko. U mnie",
+      "items": [
+        "i040",
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"let's meet... / see you...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + to have dinner + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Pączek. Jeść kolację. Rogalik",
+      "items": [
+        "i041",
+        "i212",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Earlier you learned \"one\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Say it in Polish: bread + a restaurant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Chleb. Restauracja",
+      "items": [
+        "i043",
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Make a new sentence with: I'll take... + call me (informal) + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Biorę... Zadzwoń do mnie. Jedna",
+      "items": [
+        "i044",
+        "i214",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now put these together: a pastry + let's meet... / see you....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ciastko. Spotkajmy się...",
+      "items": [
+        "i046",
+        "i215"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Try this combination: it is very good + gladly + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b095",
+      "target": "To jest bardzo dobre. Chętnie. Bardzo dobre",
+      "items": [
+        "i047",
+        "i216",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"do you want...? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chcesz...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"with pleasure\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "z przyjemnością",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"at my place\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "u mnie",
+      "items": [
+        "i211"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"to have dinner\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "jeść kolację",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"a restaurant\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "restauracja",
+      "items": [
+        "i213"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"call me (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Zadzwoń do mnie",
+      "items": [
+        "i214"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"let's meet... / see you...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Spotkajmy się...",
+      "items": [
+        "i215"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"gladly\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chętnie",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I have a headache\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Boli mnie głowa",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"the pharmacy\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "apteka",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"a medicine\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "lekarstwo",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"the doctor\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "lekarz",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"I need...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Potrzebuję...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"rest\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "odpoczynek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"I'm not well\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Nie czuję się dobrze",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"I am tired (male)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Jestem zmęczony",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"small (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"red (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"too expensive\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"I'll take it\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"the size\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"Tuesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "wtorek",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"Wednesday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "środa",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"Thursday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "czwartek",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"Friday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "piątek",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "That is the end of lesson 27. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

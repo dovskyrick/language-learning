@@ -1,0 +1,1689 @@
+{
+  "lesson": 7,
+  "title": "Times of day",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Times of day: good morning, good evening, how are you, so-so. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jag mår bra. Och du?",
+      "items": [
+        "i052",
+        "i054"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"good evening\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. God kväll",
+      "items": [
+        "i001",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"good evening\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "en bakelse",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + good evening + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. God kväll. Tack",
+      "items": [
+        "i002",
+        "i049",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... God kväll",
+      "items": [
+        "i004",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"good night\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"good evening\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"good night\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it is very good\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "target": "det är mycket gott",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + good night + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Varsågod. God natt. Ja",
+      "items": [
+        "i005",
+        "i050",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Swedish review. Say \"very good\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Mycket gott",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. God kväll",
+      "items": [
+        "i007",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"how are you? (informal)\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"good night\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"how are you? (informal)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a cinnamon bun\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "en kanelbulle",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"how are you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + how are you? (informal) + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "Hej då. Hur mår du? Vatten",
+      "items": [
+        "i008",
+        "i051",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Swedish: how much is it? + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Hur mycket kostar det? God kväll",
+      "items": [
+        "i010",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Swedish phrase for \"I'm well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Swedish. How do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "en croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"how are you? (informal)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"I'm well\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "What's the Swedish word for \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + I'm well + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "En. Jag mår bra. Och",
+      "items": [
+        "i011",
+        "i052",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"bread\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "bröd",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Ett te. God kväll",
+      "items": [
+        "i013",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "For \"so-so\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"I'm well\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"so-so\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Jag tar...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me \"so-so\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + so-so + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "För er. Sådär. Lite",
+      "items": [
+        "i014",
+        "i053",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "En till. God kväll",
+      "items": [
+        "i016",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Listen in Swedish: \"and you? (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "In Swedish, how do you say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"so-so\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"and you? (informal)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Swedish phrase for \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"one / a (neuter)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "ett",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + and you? (informal) + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Vad heter ni? Och du? Jag heter...",
+      "items": [
+        "i017",
+        "i054",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Swedish: how do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "en tidning",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "In Swedish, to say \"thank you very much\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How would you express \"good night\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"and you? (informal)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Swedish word for \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"thank you very much\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"a stamp\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "ett frimärke",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + and you? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b054",
+      "target": "Trevligt att träffas. Och du?",
+      "items": [
+        "i019",
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + thank you very much + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Jag. Tack så mycket. Ni",
+      "items": [
+        "i020",
+        "i055",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"see you soon\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Say \"how are you? (informal)\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"thank you very much\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "In Swedish, how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"see you soon\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Swedish review. Say \"that's all\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Det är allt",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + thank you very much.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "En vän. Tack så mycket",
+      "items": [
+        "i022",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"two\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "två",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + see you soon + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b064",
+      "target": "Här är. Vi ses snart. Fru",
+      "items": [
+        "i023",
+        "i056",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What is \"I'm well\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Swedish phrase for \"see you soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Swedish: where are you from? (informal) + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Var kommer du ifrån? God kväll",
+      "items": [
+        "i025",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Swedish. How do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "tre",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + good night + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Jag kommer från... God natt. Jag är...",
+      "items": [
+        "i026",
+        "i050",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Swedish (male) + how are you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Svensk. Hur mår du?",
+      "items": [
+        "i028",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + I'm well + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Engelska. Jag mår bra. Jag bor i...",
+      "items": [
+        "i029",
+        "i052",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Stockholm + so-so.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Stockholm. Sådär",
+      "items": [
+        "i031",
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How would you express \"so-so\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"for you (polite)\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + and you? (informal) + four.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "London. Och du? Fyra",
+      "items": [
+        "i032",
+        "i054",
+        "i035"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: five + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Fem. Tack så mycket",
+      "items": [
+        "i036",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: one euro + see you soon + hello / good morning.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b077",
+      "target": "En euro. Vi ses snart. God morgon",
+      "items": [
+        "i037",
+        "i056",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: a coffee, please + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "En kaffe, tack. God kväll",
+      "items": [
+        "i002",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "How do you say \"and you? (informal)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: thank you + good night + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Tack. God natt. Jag skulle vilja...",
+      "items": [
+        "i003",
+        "i050",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Swedish: you're welcome / here you are + how are you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Varsågod. Hur mår du?",
+      "items": [
+        "i005",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: yes + I'm well + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Ja. Jag mår bra. Nej",
+      "items": [
+        "i006",
+        "i052",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: goodbye + so-so.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Hej då. Sådär",
+      "items": [
+        "i008",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: some water + and you? (informal) + how much is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Vatten. Och du? Hur mycket kostar det?",
+      "items": [
+        "i009",
+        "i054",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What's the Swedish word for \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Swedish: how do you say \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: one + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "En. Tack så mycket",
+      "items": [
+        "i011",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: and + see you soon + a tea.",
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "target": "Och. Vi ses snart. Ett te",
+      "items": [
+        "i012",
+        "i056",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: what is your name? (polite) + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Vad heter ni? God kväll",
+      "items": [
+        "i017",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: my name is... + good night + nice to meet you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "Jag heter... God natt. Trevligt att träffas",
+      "items": [
+        "i018",
+        "i050",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: I / me + how are you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Jag. Hur mår du?",
+      "items": [
+        "i020",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "God kväll",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"good night\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "God natt",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"how are you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hur mår du?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'm well\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"so-so\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"thank you very much\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"see you soon\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a pastry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en bakelse",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"it is very good\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "det är mycket gott",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"very good\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mycket gott",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a cinnamon bun\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en kanelbulle",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a croissant\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bröd",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"I'll take...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jag tar...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"one / a (neuter)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ett",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en tidning",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a stamp\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ett frimärke",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"that's all\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Det är allt",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"two\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "två",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 7. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1752 @@
+{
+  "lesson": 26,
+  "title": "Feeling unwell",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: Feeling unwell: I am tired, my head hurts, the pharmacy. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sebuah obat. Dokter",
+      "items": [
+        "i204",
+        "i205"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Saya butuh... Istirahat",
+      "items": [
+        "i206",
+        "i207"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "For \"I am tired (male)\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Saya lelah",
+      "items": [
+        "i001",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"I am tired (male)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"I am tired (male)\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Earlier you learned \"the fitting room\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "kamar ganti",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I am tired (male) + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong. Saya lelah. Terima kasih",
+      "items": [
+        "i002",
+        "i201",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Refresh your memory: \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "sebuah hadiah",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"I have a headache\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like... + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Saya ingin... Saya lelah",
+      "items": [
+        "i004",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"I am tired (male)\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "In Indonesian, how do you say \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I have a headache\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "From the previous lessons: \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "besar",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + I have a headache + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Sama-sama. Kepala saya sakit. Ya",
+      "items": [
+        "i005",
+        "i202",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "In Indonesian, to say \"the pharmacy\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "From earlier lessons in Indonesian: how do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "kecil",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I have a headache\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Indonesian phrase for \"the pharmacy\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"the pharmacy\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Do you still remember how to say \"red (masculine)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "merah",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Build a phrase: no + I have a headache.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Tidak. Kepala saya sakit",
+      "items": [
+        "i007",
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + the pharmacy + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Selamat tinggal. Apotek. Air",
+      "items": [
+        "i008",
+        "i203",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is how to say \"a medicine\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"the pharmacy\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Indonesian word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "A quick Indonesian review. Say \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "terlalu mahal",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"a medicine\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What was \"I'll take it\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Saya ambil ini",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Say it in Indonesian: how much is it? + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Berapa harganya? Apotek",
+      "items": [
+        "i010",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Make a new sentence with: one + a medicine + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Satu. Sebuah obat. Dan",
+      "items": [
+        "i011",
+        "i204",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat in Indonesian: \"the doctor\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"a medicine\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"the doctor\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Let's look back at Indonesian. How do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "ukuran",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Indonesian, how do you say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Earlier you learned \"the beach\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: a tea + a medicine.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Satu teh. Sebuah obat",
+      "items": [
+        "i013",
+        "i204"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try this combination: for you (polite) + the doctor + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Untuk Anda. Dokter. Sedikit",
+      "items": [
+        "i014",
+        "i205",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "This is how you say \"I need...\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"I am tired (male)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"the doctor\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Indonesian phrase for \"I need...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"I need...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Refresh your memory: \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "From the previous lessons: \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: one more + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Satu lagi. Dokter",
+      "items": [
+        "i016",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "To express \"rest\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "hat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "rahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "tirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"I have a headache\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Indonesian word for \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"rest\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Say \"rest\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "From earlier lessons in Indonesian: how do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you still remember how to say \"let's go!\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: what is your name? (polite) + the doctor + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Siapa nama Anda? Dokter. Nama saya...",
+      "items": [
+        "i017",
+        "i205",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"the pharmacy\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "The Indonesian phrase for \"I'm not well\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "In Indonesian, how do you say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"I'm not well\" in Indonesian?",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Indonesian review. Say \"the bathroom\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "kamar mandi",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "What is \"I'm not well\" in Indonesian?",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"available / free (masculine)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "tersedia",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Put it together: nice to meet you + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Senang berkenalan. Dokter",
+      "items": [
+        "i019",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Indonesian phrase for \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Let's look back at Indonesian. How do you say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "sebuah kamar",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now a new sentence: I / me + I need... + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Saya. Saya butuh... Anda",
+      "items": [
+        "i020",
+        "i206",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "How would you express \"I'm not well\" in Indonesian?",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Build a phrase: a friend (male) + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Seorang teman. Istirahat",
+      "items": [
+        "i022",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Earlier you learned \"the key\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "kuncinya",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: here is + I'm not well + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Ini dia. Saya tidak enak badan. Bu",
+      "items": [
+        "i023",
+        "i208",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Indonesian: where are you from? (informal) + I am tired (male).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Anda dari mana? Saya lelah",
+      "items": [
+        "i025",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"the doctor\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Refresh your memory: \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Apakah ada...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Make a new sentence with: I am from... + I have a headache + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b075",
+      "target": "Saya dari... Kepala saya sakit. Saya adalah...",
+      "items": [
+        "i026",
+        "i202",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: Indonesian (male) + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Orang Indonesia. Apotek",
+      "items": [
+        "i028",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: English + a medicine + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b077",
+      "target": "Bahasa Inggris. Sebuah obat. Saya tinggal di...",
+      "items": [
+        "i029",
+        "i204",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "reservasi",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: Jakarta + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Jakarta. Dokter",
+      "items": [
+        "i031",
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: London + I need... + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "London. Saya butuh... Dua",
+      "items": [
+        "i032",
+        "i206",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "What's the Indonesian word for \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "From earlier lessons in Indonesian: how do you say \"a table for two\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "meja untuk dua orang",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: three + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Tiga. Istirahat",
+      "items": [
+        "i034",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + I'm not well + five.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Empat. Saya tidak enak badan. Lima",
+      "items": [
+        "i035",
+        "i208",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: one euro + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Satu euro. Saya lelah",
+      "items": [
+        "i037",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Do you still remember how to say \"no\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Tidak",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a newspaper + I have a headache + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b087",
+      "target": "Sebuah koran. Kepala saya sakit. Sebuah perangko",
+      "items": [
+        "i038",
+        "i202",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Indonesian: that's all + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Itu saja. Apotek",
+      "items": [
+        "i040",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"rest\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "A quick Indonesian review. Say \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Selamat tinggal",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: a local cake or pastry + a medicine + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Kue. Sebuah obat. Sebuah croissant",
+      "items": [
+        "i041",
+        "i204",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: bread + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Roti. Dokter",
+      "items": [
+        "i043",
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: I'll take... + I need... + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Saya ambil... Saya butuh... Sebuah",
+      "items": [
+        "i044",
+        "i206",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: a pastry + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kue kecil. Istirahat",
+      "items": [
+        "i046",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I am tired (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya lelah",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"I have a headache\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kepala saya sakit",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the pharmacy\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "apotek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a medicine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sebuah obat",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the doctor\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I need...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya butuh...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"rest\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "istirahat",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"I'm not well\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya tidak enak badan",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kamar ganti",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a gift\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sebuah hadiah",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"big\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "besar",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"small (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kecil",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"red (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "merah",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"too expensive\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "terlalu mahal",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"I'll take it\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya ambil ini",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the size\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ukuran",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the pier / quay\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the boat\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"let's go!\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the bathroom\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kamar mandi",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"available / free (masculine)\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tersedia",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Very good. Lesson 26 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

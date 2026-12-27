@@ -1,0 +1,1612 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "En te. For deg",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "En",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "En til",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"some water\" in Norwegian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "God morgen. Vann",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Norwegian word for \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"some water\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Try to say: a coffee, please + some water + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b007",
+      "target": "En kaffe, takk. Vann. Takk",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Let's look back at Norwegian. How do you say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Nei",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gjerne... Vann",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Norwegian phrase for \"how much is it?\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"some water\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"how much is it?\" in Norwegian.",
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Now a new sentence: you're welcome / here you are + how much is it? + yes.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b013",
+      "target": "Vær så god. Hvor mye koster det? Ja",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Norwegian, how do you say \"how much is it?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Build a phrase: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Ha det. Vann",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 8
+    },
+    {
+      "beat": "b016",
+      "target": "God morgen. Hvor mye koster det? En kaffe, takk",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b017",
+      "say": "You say \"one\" in Norwegian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Can you say \"how much is it?\" in Norwegian?",
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"one\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Earlier you learned \"goodbye\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Ha det",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Give me the Norwegian phrase for \"one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Say it in Norwegian: thank you + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Takk. Vann",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 8
+    },
+    {
+      "beat": "b023",
+      "target": "Jeg vil gjerne... Hvor mye koster det? Vær så god",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "say": "Here is the Norwegian phrase for \"and\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ja. Vann",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How would you express \"one\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"and\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Norwegian word for \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"hello / good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "God morgen",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try this combination: no + how much is it? + a coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b030",
+      "target": "Nei. Hvor mye koster det? En kaffe, takk",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "For \"a tea\" in Norwegian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "En te. Vann",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Do you remember how to say \"and\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"a tea\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"a tea\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try to say: thank you + how much is it? + I would like....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b036",
+      "target": "Takk. Hvor mye koster det? Jeg vil gjerne...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Put it together: you're welcome / here you are + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Vær så god. En",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Listen in Norwegian: \"for you (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "In Norwegian, how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Can you say \"some water\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "What is \"for you (polite)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Give me the Norwegian phrase for \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "From the previous lessons: \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "En kaffe, takk",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Now a new sentence: yes + how much is it? + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b044",
+      "target": "Ja. Hvor mye koster det? Nei",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Build a phrase: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Ha det. En",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "In Norwegian, to say \"a little\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"for you (polite)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"how much is it?\" in Norwegian?",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What's the Norwegian word for \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"a little\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "From earlier lessons in Norwegian: how do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Takk",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Combine these ideas: hello / good morning + how much is it? + I would like....",
+      "pause": 8
+    },
+    {
+      "beat": "b052",
+      "target": "God morgen. Hvor mye koster det? Jeg vil gjerne...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b053",
+      "say": "Say it in Norwegian: you're welcome / here you are + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "target": "Vær så god. En",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Here is how to say \"one more\" in Norwegian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"a little\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Tell me \"one\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "In Norwegian, how do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Can you say \"one more\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Do you still remember how to say \"I would like...\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Jeg vil gjerne...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Make a new sentence with: yes + how much is it? + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b060",
+      "target": "Ja. Hvor mye koster det? Nei",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now put these together: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Ha det. En",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Try this combination: one more + and + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "En til. Og. God morgen",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"and\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Give me the Norwegian phrase for \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a coffee, please + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "En kaffe, takk. En te",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Takk. For deg. Vær så god",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Ja. Litt",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick Norwegian review. Say \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Vær så god",
+      "items": [
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: no + one more + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Nei. En til. Ha det",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How would you express \"a tea\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "God morgen. Vann",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: a coffee, please + how much is it? + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b072",
+      "target": "En kaffe, takk. Hvor mye koster det? Takk",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Norwegian: I would like... + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Jeg vil gjerne... En",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Ja. Og. Nei",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: goodbye + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Ha det. En te",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: for you (polite) + a little + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "For deg. Litt. God morgen",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "How do you say \"for you (polite)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "What was \"yes\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: a coffee, please + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "En kaffe, takk. Litt",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: thank you + one more + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Takk. En til. Jeg vil gjerne...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: you're welcome / here you are + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Vær så god. Vann",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: no + how much is it? + goodbye.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b082",
+      "target": "Nei. Hvor mye koster det? Ha det",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "God morgen. En",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "What's the Norwegian word for \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: a coffee, please + and + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "En kaffe, takk. Og. Takk",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Norwegian: I would like... + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Jeg vil gjerne... En te",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Vær så god. For deg. Ja",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Nei. Litt",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Try this combination: goodbye + one more + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Ha det. En til. God morgen",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: a coffee, please + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "En kaffe, takk. Vann",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Do you remember how to say \"one more\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"some water\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"how much is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"one\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"and\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"for you (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"a little\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"one more\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"no\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nei",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"goodbye\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ha det",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"hello / good morning\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "God morgen",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"a coffee, please\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En kaffe, takk",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Takk",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"I would like...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Jeg vil gjerne...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"you're welcome / here you are\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Vær så god",
+      "items": [
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"yes\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Excellent. Lesson 2 is done. Ready for the next one?",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1612 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Ett te. För er",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "En",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "En till",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"some water\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Vatten",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"some water\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Try to say: a coffee, please + some water + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b007",
+      "target": "En kaffe, tack. Vatten. Tack",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "From earlier lessons in Swedish: how do you say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Nej",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Vatten",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"how much is it?\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"some water\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"how much is it?\" in Swedish.",
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Now a new sentence: you're welcome / here you are + how much is it? + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b013",
+      "target": "Varsågod. Hur mycket kostar det? Ja",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"how much is it?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Build a phrase: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Hej då. Vatten",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 8
+    },
+    {
+      "beat": "b016",
+      "target": "God morgon. Hur mycket kostar det? En kaffe, tack",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b017",
+      "say": "You say \"one\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Can you say \"how much is it?\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"one\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you still remember how to say \"goodbye\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Hej då",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Give me the Swedish phrase for \"one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Say it in Swedish: thank you + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Tack. Vatten",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b023",
+      "target": "Jag skulle vilja... Hur mycket kostar det? Varsågod",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Here is the Swedish phrase for \"and\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ja. Vatten",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How would you express \"one\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"and\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Swedish word for \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick Swedish review. Say \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "God morgon",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try this combination: no + how much is it? + a coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b030",
+      "target": "Nej. Hur mycket kostar det? En kaffe, tack",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "For \"a tea\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Ett te. Vatten",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Do you remember how to say \"and\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"a tea\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"a tea\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try to say: thank you + how much is it? + I would like....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b036",
+      "target": "Tack. Hur mycket kostar det? Jag skulle vilja...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Put it together: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Varsågod. En",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Listen in Swedish: \"for you (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "In Swedish, how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Can you say \"some water\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "What is \"for you (polite)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Give me the Swedish phrase for \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What was \"a coffee, please\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "En kaffe, tack",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Now a new sentence: yes + how much is it? + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b044",
+      "target": "Ja. Hur mycket kostar det? Nej",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Build a phrase: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Hej då. En",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "In Swedish, to say \"a little\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"for you (polite)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"how much is it?\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What's the Swedish word for \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"a little\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Let's look back at Swedish. How do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Tack",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Combine these ideas: hello / good morning + how much is it? + I would like....",
+      "pause": 8
+    },
+    {
+      "beat": "b052",
+      "target": "God morgon. Hur mycket kostar det? Jag skulle vilja...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b053",
+      "say": "Say it in Swedish: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Varsågod. En",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Here is how to say \"one more\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"a little\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Tell me \"one\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "In Swedish, how do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Can you say \"one more\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Earlier you learned \"I would like...\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Jag skulle vilja...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Make a new sentence with: yes + how much is it? + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b060",
+      "target": "Ja. Hur mycket kostar det? Nej",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now put these together: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Hej då. En",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Try this combination: one more + and + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "En till. Och. God morgon",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"and\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Give me the Swedish phrase for \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a coffee, please + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "En kaffe, tack. Ett te",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Tack. För er. Varsågod",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Ja. Lite",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Varsågod",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: no + one more + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Nej. En till. Hej då",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How would you express \"a tea\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "God morgon. Vatten",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: a coffee, please + how much is it? + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b072",
+      "target": "En kaffe, tack. Hur mycket kostar det? Tack",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Swedish: I would like... + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Jag skulle vilja... En",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Ja. Och. Nej",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: goodbye + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Hej då. Ett te",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: for you (polite) + a little + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "För er. Lite. God morgon",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "How do you say \"for you (polite)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: a coffee, please + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "En kaffe, tack. Lite",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: thank you + one more + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Tack. En till. Jag skulle vilja...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: you're welcome / here you are + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Varsågod. Vatten",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: no + how much is it? + goodbye.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b082",
+      "target": "Nej. Hur mycket kostar det? Hej då",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "God morgon. En",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "What's the Swedish word for \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: a coffee, please + and + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "En kaffe, tack. Och. Tack",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Swedish: I would like... + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Jag skulle vilja... Ett te",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Varsågod. För er. Ja",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Nej. Lite",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Try this combination: goodbye + one more + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Hej då. En till. God morgon",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: a coffee, please + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "En kaffe, tack. Vatten",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Do you remember how to say \"one more\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "vatten",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"how much is it?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hur mycket kostar det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"one\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"and\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "och",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"a tea\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ett te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "för er",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"a little\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "lite",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"one more\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "en till",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nej",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"goodbye\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hej då",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"hello / good morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "God morgon",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"a coffee, please\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En kaffe, tack",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"thank you\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tack",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Jag skulle vilja...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"you're welcome / here you are\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Varsågod",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"yes\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "That is the end of lesson 2. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

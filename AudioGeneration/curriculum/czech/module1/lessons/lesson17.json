@@ -1,0 +1,1817 @@
+{
+  "lesson": 17,
+  "title": "Food and drink",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Food and drink: fish, salad, wine, beer, something sweet. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"the wine\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Víno",
+      "items": [
+        "i001",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"the wine\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"the wine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"the bill, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Účet, prosím",
+      "items": [
+        "i124"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + the wine + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Víno. Děkuji",
+      "items": [
+        "i002",
+        "i129",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Víno",
+      "items": [
+        "i004",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the beer\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"the wine\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"the beer\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"a waiter\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "číšník",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"I would like to order...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Chtěl bych objednat...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + the beer + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Pivo. Ano",
+      "items": [
+        "i005",
+        "i130",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: no + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ne. Víno",
+      "items": [
+        "i007",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat in Czech: \"the salad\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"the beer\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"the salad\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Earlier you learned \"do you have...? (polite)\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Máte...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me \"the salad\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Refresh your memory: \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "rezervace",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + the salad + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Salát. Voda",
+      "items": [
+        "i008",
+        "i131",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Combine these ideas: how much is it? + the wine.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Kolik to stojí? Víno",
+      "items": [
+        "i010",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"the dessert\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "In Czech, how do you say \"the salad\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Can you say \"the dessert\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From the previous lessons: \"a table for two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "stůl pro dva",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "What is \"the dessert\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it in Czech: one + the dessert + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Dezert. A",
+      "items": [
+        "i011",
+        "i132",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From earlier lessons in Czech: how do you say \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Make a new sentence with: a tea + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Čaj. Víno",
+      "items": [
+        "i013",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "To express \"the chicken\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Give me the Czech phrase for \"the dessert\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "How would you express \"the chicken\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Do you still remember how to say \"the bill\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "účet",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"the chicken\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: for you (polite) + the chicken + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Pro vás. Kuře. Trochu",
+      "items": [
+        "i014",
+        "i133",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "A quick Czech review. Say \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "sýr",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Try this combination: one more + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ještě jeden. Víno",
+      "items": [
+        "i016",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Czech word for \"the wine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "The Czech phrase for \"a carafe of water\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"the chicken\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Say \"a carafe of water\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What was \"the chocolate\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "čokoláda",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Tell me \"a carafe of water\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: what is your name? (polite) + a carafe of water + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jak se jmenujete? Džbán vody. Jmenuji se...",
+      "items": [
+        "i017",
+        "i134",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Let's look back at Czech. How do you say \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "zelenina",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Czech, how do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "You say \"the dish of the day\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Can you say \"a carafe of water\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What is \"the dish of the day\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Earlier you learned \"the meat\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "maso",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Give me the Czech phrase for \"the dish of the day\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: nice to meet you + a carafe of water.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Těší mě. Džbán vody",
+      "items": [
+        "i019",
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Put it together: I / me + the dish of the day + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Já. Denní nabídka. Vy",
+      "items": [
+        "i020",
+        "i135",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"the salad\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is the Czech phrase for \"delicious (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "né",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How do you say \"the dish of the day\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What's the Czech word for \"delicious (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Refresh your memory: \"the fish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "ryba",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Do you remember how to say \"delicious (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "From the previous lessons: \"this evening / tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "dnes večer",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now a new sentence: a friend (male) + the dish of the day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Přítel. Denní nabídka",
+      "items": [
+        "i022",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"the dessert\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "From earlier lessons in Czech: how do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "dnes ráno",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Build a phrase: here is + delicious (masculine) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Tady je. Výborné. Paní",
+      "items": [
+        "i023",
+        "i136",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Tell me \"delicious (masculine)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: where are you from? (informal) + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Odkud jsi? Víno",
+      "items": [
+        "i025",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Do you still remember how to say \"in the evening\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "večer",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Czech: I am from... + the beer + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Jsem z... Pivo. Jsem...",
+      "items": [
+        "i026",
+        "i130",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Make a new sentence with: Czech (male) + the salad.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Čech. Salát",
+      "items": [
+        "i028",
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "In Czech, how do you say \"the chicken\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: English + the dessert + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Angličtina. Dezert. Bydlím v...",
+      "items": [
+        "i029",
+        "i132",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "A quick Czech review. Say \"one o'clock / an hour\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "jedna hodina",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: Prague + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Praha. Kuře",
+      "items": [
+        "i031",
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + a carafe of water + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londýn. Džbán vody. Dva",
+      "items": [
+        "i032",
+        "i134",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: three + the dish of the day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tři. Denní nabídka",
+      "items": [
+        "i034",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What was \"I'm well\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Mám se dobře",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: four + delicious (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Čtyři. Výborné. Pět",
+      "items": [
+        "i035",
+        "i136",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Can you say \"a carafe of water\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Now a new sentence: one euro + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jedno euro. Víno",
+      "items": [
+        "i037",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Let's look back at Czech. How do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Tak tak",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: a newspaper + the beer + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Noviny. Pivo. Známka",
+      "items": [
+        "i038",
+        "i130",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: that's all + the salad.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "To je vše. Salát",
+      "items": [
+        "i040",
+        "i131"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + the dessert + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Koláč. Dezert. Croissant",
+      "items": [
+        "i041",
+        "i132",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Earlier you learned \"and you? (informal)\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What is \"the dish of the day\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Make a new sentence with: bread + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chléb. Kuře",
+      "items": [
+        "i043",
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: I'll take... + a carafe of water + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Vezmu si... Džbán vody. Jedna",
+      "items": [
+        "i044",
+        "i134",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: a pastry + the dish of the day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Zákusek. Denní nabídka",
+      "items": [
+        "i046",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: it is very good + delicious (masculine) + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Je to moc dobré. Výborné. Moc dobré",
+      "items": [
+        "i047",
+        "i136",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the wine\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "víno",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the beer\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pivo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the salad\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "salát",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the dessert\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dezert",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the chicken\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "kuře",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a carafe of water\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "džbán vody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the dish of the day\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "denní nabídka",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"delicious (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "výborné",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the bill, please\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Účet, prosím",
+      "items": [
+        "i124"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a waiter\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "číšník",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I would like to order...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Chtěl bych objednat...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"do you have...? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Máte...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a reservation\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rezervace",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a table for two\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "stůl pro dva",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the menu\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the bill\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "účet",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the cheese\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sýr",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the chocolate\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "čokoláda",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the vegetables\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zelenina",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the meat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "maso",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the fish\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ryba",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"this evening / tonight\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dnes večer",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dnes ráno",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"in the evening\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "večer",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"one o'clock / an hour\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedna hodina",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'm well\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mám se dobře",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"so-so\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tak tak",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Nice work. You have finished lesson 17. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

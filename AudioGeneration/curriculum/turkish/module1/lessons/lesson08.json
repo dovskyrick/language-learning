@@ -1,0 +1,1759 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Nerede...? Otel",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Nerede...? Otobüs durağı",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Nerede...? Meydan",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"where is...\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Nerede...?",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"where is...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"good evening\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "İyi akşamlar",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + where is... + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Nerede...? Teşekkür ederim",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Nerede...?",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"the hotel\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"where is...\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the hotel\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"good night\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "İyi geceler",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Combine these ideas: you're welcome / here you are + the hotel + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Rica ederim. Otel. Evet",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"how are you? (informal)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Nasılsın?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Nerede...?",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"the bus stop\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the hotel\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"the bus stop\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "İyiyim",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: goodbye + the bus stop + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Hoşça kalın. Otobüs durağı. Su",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now put these together: how much is it? + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Ne kadar? Nerede...?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Turkish phrase for \"the square\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"so-so\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Şöyle böyle",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"the bus stop\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the square\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What's the Turkish word for \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try this combination: one + the square + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Bir. Meydan. Ve",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Ya sen?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Bir çay. Nerede...?",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "For \"here\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "da",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "rada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"the square\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"here\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Çok teşekkür ederim",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me \"here\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: for you (polite) + here + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Sizin için. Burada. Biraz",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Put it together: one more + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Bir tane daha. Nerede...?",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "In Turkish, how do you say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Listen in Turkish: \"there\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "da",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "rada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"here\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"there\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "From earlier lessons in Turkish: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Görüşürüz",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Turkish phrase for \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"a simit (Turkish sesame bread ring)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Now a new sentence: what is your name? (polite) + there + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b047",
+      "target": "Adınız ne? Orada. Benim adım...",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "How would you express \"the hotel\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "In Turkish, to say \"straight ahead\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"there\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Turkish word for \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "A quick Turkish review. Say \"a croissant\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"straight ahead\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Build a phrase: nice to meet you + there.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Memnun oldum. Orada",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "What was \"bread\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"the bus stop\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Here is how to say \"excuse me (polite)\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"straight ahead\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Turkish, how do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Let's look back at Turkish. How do you say \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"excuse me (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Combine these ideas: I / me + there + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Ben. Orada. Siz",
+      "items": [
+        "i020",
+        "i062",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the square\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Say it in Turkish: a friend (male) + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Bir arkadaş. Dümdüz",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Make a new sentence with: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Buyurun. Affedersiniz. Hanımefendi",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Earlier you learned \"one / a (feminine)\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Turkish phrase for \"excuse me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now put these together: where are you from? (informal) + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Nerelisin? Nerede...?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try this combination: I am from... + the hotel + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Ben ...lıyım... Otel. Ben ...yım...",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: Turkish (male) + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Türk. Otobüs durağı",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Refresh your memory: \"what is your name? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Adınız ne?",
+      "items": [
+        "i017"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "How would you express \"here\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: English + the square + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "İngilizce. Meydan. ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Put it together: Istanbul + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "İstanbul. Burada",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: London + there + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londra. Orada. Iki",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "From the previous lessons: \"my name is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Benim adım...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Build a phrase: three + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Üç. Dümdüz",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Combine these ideas: four + excuse me (polite) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Dört. Affedersiniz. Beş",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Say it in Turkish: one euro + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Bir euro. Nerede...?",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "From earlier lessons in Turkish: how do you say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Memnun oldum",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "How do you say \"there\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Make a new sentence with: a newspaper + the hotel + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Bir gazete. Otel. Bir pul",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now put these together: that's all + the bus stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Hepsi bu. Otobüs durağı",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Try this combination: a pastry + the square + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Bir hamur işi. Meydan. Çok lezzetli",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Do you still remember how to say \"I / me\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "ben",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: very good + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Çok iyi. Burada",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: hello / good morning + there + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Günaydın. Orada. Bir kahve, lütfen",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What's the Turkish word for \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: thank you + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Teşekkür ederim. Dümdüz",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "İstiyorum... Affedersiniz. Rica ederim",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Build a phrase: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Evet. Nerede...?",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"where is...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"the hotel\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "otel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"the bus stop\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "otobüs durağı",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"the square\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "meydan",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "burada",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"there\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "orada",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"straight ahead\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"good evening\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "İyi akşamlar",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"good night\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "İyi geceler",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"how are you? (informal)\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nasılsın?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"I'm well\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "İyiyim",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Şöyle böyle",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"and you? (informal)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ya sen?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"thank you very much\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Çok teşekkür ederim",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Görüşürüz",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"a simit (Turkish sesame bread ring)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"a croissant\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"bread\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"I'll take...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"one / a (feminine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"what is your name? (polite)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Adınız ne?",
+      "items": [
+        "i017"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"my name is...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Benim adım...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Memnun oldum",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"I / me\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "ben",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "That is the end of lesson 8. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

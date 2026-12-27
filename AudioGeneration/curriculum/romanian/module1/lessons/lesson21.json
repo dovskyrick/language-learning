@@ -1,0 +1,1784 @@
+{
+  "lesson": 21,
+  "title": "At the hotel",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: At the hotel: a room, the key, for three nights, breakfast. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "O cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"a room\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Combine these ideas: hello / good morning + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bună dimineața. O cameră",
+      "items": [
+        "i001",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"a room\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"a room\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "What was \"late\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "târziu",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Say it in Romanian: a coffee, please + a room + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "O cafea, vă rog. O cameră. Mulțumesc",
+      "items": [
+        "i002",
+        "i161",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Make a new sentence with: I would like... + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Aș dori... O cameră",
+      "items": [
+        "i004",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Romanian: \"the key\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"a room\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Romanian, how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Let's look back at Romanian. How do you say \"together\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "împreună",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the key\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Earlier you learned \"of course\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "desigur",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now put these together: you're welcome / here you are + the key + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Cu plăcere. Cheia. Da",
+      "items": [
+        "i005",
+        "i162",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Try this combination: no + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nu. O cameră",
+      "items": [
+        "i007",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"for three nights\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the key\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Romanian phrase for \"for three nights\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Refresh your memory: \"a glass\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "un pahar",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"for three nights\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "From the previous lessons: \"shall we go?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Mergem?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + for three nights + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "La revedere. Pentru trei nopți. Apă",
+      "items": [
+        "i008",
+        "i163",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Try to say: how much is it? + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Cât costă? O cameră",
+      "items": [
+        "i010",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "To express \"breakfast\" in Romanian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"for three nights\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Romanian word for \"breakfast\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From earlier lessons in Romanian: how do you say \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "O seară plăcută",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"breakfast\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one + breakfast + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Unu. Micul dejun. Și",
+      "items": [
+        "i011",
+        "i164",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Do you still remember how to say \"it is two o'clock\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "este ora două",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now a new sentence: a tea + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Un ceai. O cameră",
+      "items": [
+        "i013",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "The Romanian phrase for \"the reception\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"breakfast\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the reception\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "A quick Romanian review. Say \"already\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "deja",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Romanian, how do you say \"the reception\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Build a phrase: for you (polite) + the reception + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Pentru dumneavoastră. Recepția. Puțin",
+      "items": [
+        "i014",
+        "i165",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "What was \"the family\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Combine these ideas: one more + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Încă unul. O cameră",
+      "items": [
+        "i016",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"a room\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "You say \"a lift\" in Romanian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the reception\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Romanian phrase for \"a lift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Let's look back at Romanian. How do you say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "soția mea",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"a lift\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say it in Romanian: what is your name? (polite) + a lift + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Cum vă numiți? Un lift. Mă numesc...",
+      "items": [
+        "i017",
+        "i166",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Earlier you learned \"my husband\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "soțul meu",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"the key\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Here is the Romanian phrase for \"the bathroom\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Romanian word for \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"the bathroom\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Refresh your memory: \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "copiii mei",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"the bathroom\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Make a new sentence with: nice to meet you + a lift.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Îmi pare bine. Un lift",
+      "items": [
+        "i019",
+        "i166"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now put these together: I / me + the bathroom + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Eu. Baia. Dumneavoastră",
+      "items": [
+        "i020",
+        "i167",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"for three nights\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "For \"available / free (masculine)\" in Romanian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Romanian, how do you say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"available / free (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From the previous lessons: \"my brother\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "fratele meu",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"available / free (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "From earlier lessons in Romanian: how do you say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "o rezervare",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Try this combination: a friend (male) + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Un prieten. Baia",
+      "items": [
+        "i022",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now build a new sentence: here is + available / free (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Poftim. Liber. Doamnă",
+      "items": [
+        "i023",
+        "i168",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Romanian phrase for \"breakfast\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Do you still remember how to say \"a table for two\" in Romanian?",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "o masă pentru doi",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"available / free (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Try to say: where are you from? (informal) + a room.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "De unde ești? O cameră",
+      "items": [
+        "i025",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Put it together: I am from... + the key + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Sunt din... Cheia. Sunt...",
+      "items": [
+        "i026",
+        "i162",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "A quick Romanian review. Say \"the menu\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "meniul",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now a new sentence: Romanian (male) + for three nights.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Român. Pentru trei nopți",
+      "items": [
+        "i028",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Build a phrase: English + breakfast + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Engleză. Micul dejun. Locuiesc în...",
+      "items": [
+        "i029",
+        "i164",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the reception\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Combine these ideas: Bucharest + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "București. Recepția",
+      "items": [
+        "i031",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "What was \"the bill\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "nota",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Say it in Romanian: London + a lift + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Un lift. Doi",
+      "items": [
+        "i032",
+        "i166",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Make a new sentence with: three + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trei. Baia",
+      "items": [
+        "i034",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now put these together: four + available / free (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Patru. Liber. Cinci",
+      "items": [
+        "i035",
+        "i168",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Let's look back at Romanian. How do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Este departe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try this combination: one euro + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Un euro. O cameră",
+      "items": [
+        "i037",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Romanian word for \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: a newspaper + the key + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un ziar. Cheia. Un timbru",
+      "items": [
+        "i038",
+        "i162",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Earlier you learned \"the bus\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "autobuzul",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: that's all + for three nights.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Atât. Pentru trei nopți",
+      "items": [
+        "i040",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: a covrig (Romanian pretzel) + breakfast + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Un covrig. Micul dejun. Un croissant",
+      "items": [
+        "i041",
+        "i164",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: bread + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Pâine. Recepția",
+      "items": [
+        "i043",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Refresh your memory: \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "centrul orașului",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the bathroom\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Build a phrase: I'll take... + a lift + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Iau... Un lift. Una",
+      "items": [
+        "i044",
+        "i166",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Combine these ideas: a pastry + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "O prăjitură. Baia",
+      "items": [
+        "i046",
+        "i167"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Say it in Romanian: it is very good + available / free (masculine) + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Este foarte bun. Liber. Foarte bun",
+      "items": [
+        "i047",
+        "i168",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Make a new sentence with: good evening + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Bună seara. O cameră",
+      "items": [
+        "i049",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short conversation. Respond aloud, then repeat the model.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a room\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o cameră",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the key\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "cheia",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"for three nights\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pentru trei nopți",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"breakfast\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "micul dejun",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the reception\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "recepția",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un lift",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the bathroom\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "baia",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"available / free (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "liber",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"late\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "târziu",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"together\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "împreună",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"of course\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "desigur",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a glass\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "un pahar",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"shall we go?\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Mergem?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "O seară plăcută",
+      "items": [
+        "i157"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is two o'clock\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "este ora două",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"already\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deja",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the family\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "familia",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my wife\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "soția mea",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my husband\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "soțul meu",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"my children\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "copiii mei",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"my brother\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fratele meu",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o rezervare",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a table for two\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "o masă pentru doi",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the menu\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "meniul",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the bill\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nota",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"is it far?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Este departe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Great work. That is the end of lesson 21. See you next time.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1754 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Nær. Langt unna",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "På hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"to the left\" in Norwegian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgen. Til venstre",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Norwegian word for \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"to the left\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Let's look back at Norwegian. How do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "torget",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + to the left + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, takk. Til venstre. Takk",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gjerne... Til venstre",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Norwegian phrase for \"to the right\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"to the left\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"to the right\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Earlier you learned \"here\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "her",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Norwegian, how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + to the right + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b015",
+      "target": "Vær så god. Til høyre. Ja",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Refresh your memory: \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "der",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nei. Til venstre",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"near\" in Norwegian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"to the right\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"near\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From the previous lessons: \"straight ahead\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "rett fram",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Norwegian phrase for \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + near + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Ha det. Nær. Vann",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Norwegian: how much is it? + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Hvor mye koster det? Til venstre",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Norwegian phrase for \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "From earlier lessons in Norwegian: how do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Unnskyld",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"near\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"far\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What's the Norwegian word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + far + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "En. Langt unna. Og",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Do you still remember how to say \"where is...\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Hvor er...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "En te. Til venstre",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "For \"the metro\" in Norwegian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"far\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the metro\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick Norwegian review. Say \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "hotellet",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me \"the metro\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + the metro + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "For deg. T-banen. Litt",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "En til. Til venstre",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Listen in Norwegian: \"the street\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "In Norwegian, how do you say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"the metro\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"the street\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Norwegian phrase for \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What was \"the bus stop\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "bussholdeplassen",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + the street + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Hva heter du? Gata. Jeg heter...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Let's look back at Norwegian. How do you say \"I'm well\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "Jeg har det bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "In Norwegian, to say \"at the corner\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How would you express \"to the right\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"the street\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Norwegian word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"at the corner\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Earlier you learned \"so-so\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Sånn passe",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + the street.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b054",
+      "target": "Hyggelig å møte deg. Gata",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + at the corner + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Jeg. På hjørnet. Du",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"turn right (polite command)\" in Norwegian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Say \"near\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"at the corner\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Norwegian, how do you say \"turn right (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"turn right (polite command)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Refresh your memory: \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Og du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "En venn. På hjørnet",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "From the previous lessons: \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Tusen takk",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b064",
+      "target": "Her er. Sving til høyre. Fru",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What is \"far\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Norwegian phrase for \"turn right (polite command)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Norwegian: where are you from? (informal) + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Hvor kommer du fra? Til venstre",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons in Norwegian: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + to the right + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Jeg kommer fra... Til høyre. Jeg er...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Norwegian (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nordmann. Nær",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + far + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Engelsk. Langt unna. Jeg bor i...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Oslo + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Oslo. T-banen",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How would you express \"the metro\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"Norwegian (male)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "nordmann",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + the street + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "London. Gata. To",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Tre. På hjørnet",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + turn right (polite command) + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Fire. Sving til høyre. Fem",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "A quick Norwegian review. Say \"English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "engelsk",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "En euro. Til venstre",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "How do you say \"the street\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: a newspaper + to the right + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "En avis. Til høyre. Et frimerke",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Norwegian: that's all + near.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Det er alt. Nær",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"I live in...\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jeg bor i...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a cinnamon bun + far + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "En skillingsbolle. Langt unna. En croissant",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: bread + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Brød. T-banen",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: I'll take... + the street + one / a (neuter).",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Jeg tar... Gata. Et",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What's the Norwegian word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Let's look back at Norwegian. How do you say \"Oslo\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Oslo",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: a pastry + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Et bakverk. På hjørnet",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: it is very good + turn right (polite command) + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b090",
+      "target": "Det er veldig godt. Sving til høyre. Veldig godt",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: good evening + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "God kveld. Til venstre",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: good night + to the right + how are you? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "God natt. Til høyre. Hvordan går det?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "God morgen. Nær",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"to the left\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "til venstre",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"to the right\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "til høyre",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"near\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "nær",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"far\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "langt unna",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the metro\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "T-banen",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the street\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "gata",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"at the corner\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "på hjørnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"turn right (polite command)\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sving til høyre",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the square\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "torget",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "her",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"there\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "der",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"straight ahead\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rett fram",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Unnskyld",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"where is...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hvor er...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the hotel\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hotellet",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the bus stop\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bussholdeplassen",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'm well\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg har det bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sånn passe",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"and you? (informal)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Og du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"thank you very much\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tusen takk",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"Norwegian (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "nordmann",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"English\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "engelsk",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I live in...\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg bor i...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"Oslo\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Oslo",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Excellent. Lesson 9 is done. Ready for the next one?",
+      "pause": 1.6
+    }
+  ]
+}

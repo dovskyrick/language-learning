@@ -1,0 +1,1622 @@
+{
+  "lesson": 1,
+  "title": "Arriving at a café in Prague",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Arriving at a café in Prague: greeting the waiter and asking for a coffee. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Kávu, prosím. Děkuji",
+      "items": [
+        "i002",
+        "i003"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Chtěl bych... Kávu, prosím",
+      "items": [
+        "i004",
+        "i002"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Prosím. Ano",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"hello / good morning\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Here is how to say \"a coffee, please\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b004",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b004",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"hello / good morning\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "How would you express \"a coffee, please\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "How do you say \"a coffee, please\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: hello / good morning + a coffee, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Dobrý den. Kávu, prosím",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Now build a new sentence: hello / good morning + a coffee, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "target": "Dobrý den. Kávu, prosím",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Listen, then repeat in Czech: \"thank you\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b011",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b011",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Czech word for \"hello / good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you remember how to say \"thank you\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Say \"a coffee, please\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Tell me \"thank you\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: thank you + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Děkuji. Dobrý den",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: thank you + hello / good morning + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b017",
+      "target": "Děkuji. Dobrý den. Kávu, prosím",
+      "items": [
+        "i003",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"I would like...\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Now a new sentence: I would like... + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b019",
+      "target": "Chtěl bych... Dobrý den",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "In Czech, how do you say \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Can you say \"thank you\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "What is \"I would like...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Build a phrase: I would like... + a coffee, please + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Chtěl bych... Kávu, prosím. Děkuji",
+      "items": [
+        "i004",
+        "i002",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: I would like... + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Chtěl bych... Děkuji",
+      "items": [
+        "i004",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"you're welcome / here you are\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Give me the Czech phrase for \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"you're welcome / here you are\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Say it in Czech: you're welcome / here you are + thank you + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b028",
+      "target": "Prosím. Děkuji. Chtěl bych...",
+      "items": [
+        "i005",
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "How do you say \"you're welcome / here you are\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: you're welcome / here you are + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Prosím. Chtěl bych...",
+      "items": [
+        "i005",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Now put these together: you're welcome / here you are + a coffee, please + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Prosím. Kávu, prosím. Dobrý den",
+      "items": [
+        "i005",
+        "i002",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "The Czech phrase for \"yes\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b032",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b032",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "What's the Czech word for \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"yes\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Try this combination: yes + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Ano. Prosím",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"yes\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: yes + you're welcome / here you are + a coffee, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Ano. Prosím. Kávu, prosím",
+      "items": [
+        "i006",
+        "i005",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Ano. Dobrý den",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "You say \"no\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b039",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b039",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Tell me \"hello / good morning\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "In Czech, how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"no\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"a coffee, please\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Czech phrase for \"no\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Put it together: no + yes + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Ne. Ano. Děkuji",
+      "items": [
+        "i007",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Now a new sentence: no + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Ne. Dobrý den",
+      "items": [
+        "i007",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Here is the Czech phrase for \"goodbye\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b047",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b047",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How would you express \"no\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"thank you\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Czech word for \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"goodbye\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Build a phrase: goodbye + no + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "Na shledanou. Ne. Ano",
+      "items": [
+        "i008",
+        "i007",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Combine these ideas: goodbye + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "target": "Na shledanou. Dobrý den",
+      "items": [
+        "i008",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Say it in Czech: goodbye + a coffee, please + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b054",
+      "target": "Na shledanou. Kávu, prosím. Ne",
+      "items": [
+        "i008",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Make a new sentence with: goodbye + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Na shledanou. Děkuji",
+      "items": [
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Say \"I would like...\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"goodbye\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Now put these together: no + I would like... + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b058",
+      "target": "Ne. Chtěl bych... Na shledanou",
+      "items": [
+        "i007",
+        "i004",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Try this combination: you're welcome / here you are + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Prosím. Ano",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now build a new sentence: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Ne. Ano. Na shledanou",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Try to say: you're welcome / here you are + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Prosím. Ne",
+      "items": [
+        "i005",
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: goodbye + I would like... + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Na shledanou. Chtěl bych... Prosím",
+      "items": [
+        "i008",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "In Czech, how do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Ano. Dobrý den",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: no + a coffee, please + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Ne. Kávu, prosím. Na shledanou",
+      "items": [
+        "i007",
+        "i002",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: thank you + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Děkuji. Chtěl bych...",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Czech: yes + I would like... + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Ano. Chtěl bych... Ne",
+      "items": [
+        "i006",
+        "i004",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Make a new sentence with: goodbye + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Na shledanou. Prosím",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now put these together: a coffee, please + yes + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Kávu, prosím. Ano. Děkuji",
+      "items": [
+        "i002",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Can you say \"yes\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: no + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Ne. Na shledanou",
+      "items": [
+        "i007",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: a coffee, please + goodbye + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Kávu, prosím. Na shledanou. Děkuji",
+      "items": [
+        "i002",
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: I would like... + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Chtěl bych... Dobrý den",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Put it together: you're welcome / here you are + a coffee, please + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Prosím. Kávu, prosím. Ne",
+      "items": [
+        "i005",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: thank you + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Děkuji. Chtěl bych...",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "What is \"no\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Build a phrase: you're welcome / here you are + I would like... + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Prosím. Chtěl bych... Ano",
+      "items": [
+        "i005",
+        "i004",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Combine these ideas: goodbye + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Na shledanou. Prosím",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Say it in Czech: hello / good morning + yes + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Dobrý den. Ano. Kávu, prosím",
+      "items": [
+        "i001",
+        "i006",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Make a new sentence with: thank you + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Děkuji. Ne",
+      "items": [
+        "i003",
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now put these together: goodbye + hello / good morning + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Na shledanou. Dobrý den. Kávu, prosím",
+      "items": [
+        "i008",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Try this combination: thank you + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Děkuji. Dobrý den",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Give me the Czech phrase for \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now build a new sentence: I would like... + a coffee, please + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Chtěl bych... Kávu, prosím. Prosím",
+      "items": [
+        "i004",
+        "i002",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: yes + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Ano. Děkuji",
+      "items": [
+        "i006",
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: no + I would like... + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Ne. Chtěl bych... Prosím",
+      "items": [
+        "i007",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: yes + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Ano. Prosím",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Build a phrase: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Ne. Ano. Na shledanou",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Combine these ideas: hello / good morning + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Dobrý den. Ne",
+      "items": [
+        "i001",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b090",
+      "say": "You hear: \"hello / good morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person wants this: \"a coffee, please\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "They say: \"thank you\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Listen to the cue: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Your partner says: \"you're welcome / here you are\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "They ask for \"yes\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Someone asks for this: \"goodbye\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again with the voice: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "One more repetition: \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again, please: \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "One more time: \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Let's hear it again: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Repeat the answer: \"no\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Say it once more: \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again with the voice: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Dobrý den",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "One more repetition: \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Nice work. You have finished lesson 1. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

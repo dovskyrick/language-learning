@@ -1,0 +1,1743 @@
+{
+  "lesson": 6,
+  "title": "At the bakery",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: At the bakery: I want, bread, a a local cake or pastry, one or two. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Saya ambil... Kue",
+      "items": [
+        "i044",
+        "i041"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Saya ambil... Kue kecil",
+      "items": [
+        "i044",
+        "i046"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ini sangat enak. Sangat enak",
+      "items": [
+        "i047",
+        "i048"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b003",
+      "say": "For \"a local cake or pastry\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Kue",
+      "items": [
+        "i001",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"a local cake or pastry\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"a local cake or pastry\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Earlier you learned \"four\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "empat",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + a local cake or pastry + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong. Kue. Terima kasih",
+      "items": [
+        "i002",
+        "i041",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Saya ingin... Kue",
+      "items": [
+        "i004",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"a croissant\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"a local cake or pastry\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Indonesian, how do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Refresh your memory: \"five\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "lima",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"a croissant\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + a croissant + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Sama-sama. Sebuah croissant. Ya",
+      "items": [
+        "i005",
+        "i042",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "From the previous lessons: \"one euro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "satu euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Tidak. Kue",
+      "items": [
+        "i007",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "In Indonesian, to say \"bread\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"a croissant\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Indonesian phrase for \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons in Indonesian: how do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "sebuah koran",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"bread\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + bread + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Selamat tinggal. Roti. Air",
+      "items": [
+        "i008",
+        "i043",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Indonesian: how much is it? + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "Berapa harganya? Kue",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is how to say \"I'll take...\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you still remember how to say \"a stamp\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "sebuah perangko",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"bread\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Indonesian word for \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"I'll take...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + I'll take... + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Satu. Saya ambil... Dan",
+      "items": [
+        "i011",
+        "i044",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "A quick Indonesian review. Say \"that's all\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Itu saja",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Satu teh. Kue",
+      "items": [
+        "i013",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Listen, then repeat in Indonesian: \"one / a (feminine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"I'll take...\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"one / a (feminine)\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "What was \"two\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "dua",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Indonesian, how do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + one / a (feminine) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Untuk Anda. Sebuah. Sedikit",
+      "items": [
+        "i014",
+        "i045",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Satu lagi. Kue",
+      "items": [
+        "i016",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "This is how you say \"a pastry\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"a local cake or pastry\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"one / a (feminine)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Indonesian phrase for \"a pastry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"a pastry\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Let's look back at Indonesian. How do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "tiga",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Siapa nama Anda? Kue kecil. Nama saya...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Earlier you learned \"I am...\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Saya adalah...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "To express \"it is very good\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"a croissant\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Indonesian word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"it is very good\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"it is very good\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Refresh your memory: \"Indonesian (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "orang Indonesia",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + a pastry.",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Senang berkenalan. Kue kecil",
+      "items": [
+        "i019",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + it is very good + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Saya. Ini sangat enak. Anda",
+      "items": [
+        "i020",
+        "i047",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "The Indonesian phrase for \"very good\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Sangat enak",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Sangat enak",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"bread\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Indonesian, how do you say \"it is very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"very good\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Sangat enak",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"very good\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Sangat enak",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "From the previous lessons: \"English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "bahasa Inggris",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Seorang teman. Ini sangat enak",
+      "items": [
+        "i022",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "From earlier lessons in Indonesian: how do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Saya tinggal di...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + very good + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Ini dia. Sangat enak. Bu",
+      "items": [
+        "i023",
+        "i048",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Indonesian phrase for \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"very good\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Sangat enak",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Indonesian: where are you from? (informal) + a local cake or pastry.",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Anda dari mana? Kue",
+      "items": [
+        "i025",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Do you still remember how to say \"Jakarta\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Jakarta",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + a croissant + London.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Saya dari... Sebuah croissant. London",
+      "items": [
+        "i026",
+        "i042",
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: hello / good morning + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Selamat pagi. Roti",
+      "items": [
+        "i001",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: a coffee, please + I'll take... + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Satu kopi, tolong. Saya ambil... Terima kasih",
+      "items": [
+        "i002",
+        "i044",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: I would like... + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Saya ingin... Sebuah",
+      "items": [
+        "i004",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"one / a (feminine)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "A quick Indonesian review. Say \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: you're welcome / here you are + a pastry + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Sama-sama. Kue kecil. Ya",
+      "items": [
+        "i005",
+        "i046",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: no + it is very good.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Tidak. Ini sangat enak",
+      "items": [
+        "i007",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: goodbye + very good + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Selamat tinggal. Sangat enak. Air",
+      "items": [
+        "i008",
+        "i048",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "What was \"I would like...\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: how much is it? + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Berapa harganya? Kue",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Indonesian word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: one + a croissant + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Satu. Sebuah croissant. Dan",
+      "items": [
+        "i011",
+        "i042",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Indonesian: a tea + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Satu teh. Roti",
+      "items": [
+        "i013",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Let's look back at Indonesian. How do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: for you (polite) + I'll take... + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Untuk Anda. Saya ambil... Sedikit",
+      "items": [
+        "i014",
+        "i044",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: one more + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Satu lagi. Sebuah",
+      "items": [
+        "i016",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Siapa nama Anda? Kue kecil. Nama saya...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"it is very good\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Earlier you learned \"yes\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ya",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: nice to meet you + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Senang berkenalan. Ini sangat enak",
+      "items": [
+        "i019",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: I / me + very good + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Saya. Sangat enak. Anda",
+      "items": [
+        "i020",
+        "i048",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: a friend (male) + a local cake or pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Seorang teman. Kue",
+      "items": [
+        "i022",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: here is + a croissant + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Ini dia. Sebuah croissant. Bu",
+      "items": [
+        "i023",
+        "i042",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: where are you from? (informal) + bread.",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Anda dari mana? Roti",
+      "items": [
+        "i025",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a local cake or pastry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "kue",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a croissant\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebuah croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"bread\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "roti",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Saya ambil...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"one / a (feminine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebuah",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a pastry\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "kue kecil",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"it is very good\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ini sangat enak",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"very good\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sangat enak",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"four\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "empat",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"five\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "lima",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"one euro\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "satu euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebuah koran",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a stamp\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebuah perangko",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"that's all\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Itu saja",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"two\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dua",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"three\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tiga",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I am...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Saya adalah...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"Indonesian (male)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "orang Indonesia",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"English\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bahasa Inggris",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Saya tinggal di...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"Jakarta\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jakarta",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"thank you\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Terima kasih",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I would like...\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Saya ingin...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"you're welcome / here you are\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sama-sama",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Very good. Lesson 6 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

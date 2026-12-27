@@ -1,0 +1,1777 @@
+{
+  "lesson": 24,
+  "title": "A day trip",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: A day trip: the boat, the island, let's go, at what time. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Kapal. Pulau",
+      "items": [
+        "i185",
+        "i186"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "For \"the boat\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Kapal",
+      "items": [
+        "i001",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"the boat\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"the boat\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Earlier you learned \"it is hot\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Panas",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the boat + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong. Kapal. Terima kasih",
+      "items": [
+        "i002",
+        "i185",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Saya ingin... Kapal",
+      "items": [
+        "i004",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"the island\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"the boat\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Indonesian, how do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Refresh your memory: \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Dingin",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the island\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "From the previous lessons: \"the sun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "matahari",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + the island + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Sama-sama. Pulau. Ya",
+      "items": [
+        "i005",
+        "i186",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Tidak. Kapal",
+      "items": [
+        "i007",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "In Indonesian, to say \"let's go!\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the island\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Indonesian phrase for \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons in Indonesian: how do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "hujan",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"let's go!\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Do you still remember how to say \"the sea\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "laut",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + let's go! + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Selamat tinggal. Ayo pergi! Air",
+      "items": [
+        "i008",
+        "i187",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Indonesian: how much is it? + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Berapa harganya? Kapal",
+      "items": [
+        "i010",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is how to say \"at what time?\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"let's go!\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Indonesian word for \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "A quick Indonesian review. Say \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "angin",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"at what time?\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + at what time? + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Satu. Pada jam berapa? Dan",
+      "items": [
+        "i011",
+        "i188",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "What was \"it is raining\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Sedang hujan",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Satu teh. Kapal",
+      "items": [
+        "i013",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Listen, then repeat in Indonesian: \"the port\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"at what time?\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the port\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Let's look back at Indonesian. How do you say \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Cuacanya bagus",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Indonesian, how do you say \"the port\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the port + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Untuk Anda. Pelabuhan. Sedikit",
+      "items": [
+        "i014",
+        "i189",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Earlier you learned \"Monday\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Senin",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Satu lagi. Kapal",
+      "items": [
+        "i016",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"the boat\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "This is how you say \"a return ticket\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the port\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Indonesian phrase for \"a return ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Refresh your memory: \"Tuesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Selasa",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"a return ticket\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + a return ticket + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Siapa nama Anda? Tiket pulang pergi. Nama saya...",
+      "items": [
+        "i017",
+        "i190",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "From the previous lessons: \"Wednesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Rabu",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"the island\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "To express \"the beach\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Indonesian word for \"a return ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"the beach\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "From earlier lessons in Indonesian: how do you say \"Thursday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Kamis",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"the beach\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + a return ticket.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Senang berkenalan. Tiket pulang pergi",
+      "items": [
+        "i019",
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the beach + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Saya. Pantai. Anda",
+      "items": [
+        "i020",
+        "i191",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"let's go!\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "The Indonesian phrase for \"the pier / quay\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Indonesian, how do you say \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"the pier / quay\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"Friday\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Jumat",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the pier / quay\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "A quick Indonesian review. Say \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "istri saya",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Seorang teman. Pantai",
+      "items": [
+        "i022",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the pier / quay + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Ini dia. Dermaga. Bu",
+      "items": [
+        "i023",
+        "i192",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Indonesian phrase for \"at what time?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"my husband\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "suami saya",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"the pier / quay\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Indonesian: where are you from? (informal) + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Anda dari mana? Kapal",
+      "items": [
+        "i025",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + the island + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Saya dari... Pulau. Saya adalah...",
+      "items": [
+        "i026",
+        "i186",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Let's look back at Indonesian. How do you say \"my children\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "anak-anak saya",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Indonesian (male) + let's go!.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Orang Indonesia. Ayo pergi!",
+      "items": [
+        "i028",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + at what time? + I live in....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b074",
+      "target": "Bahasa Inggris. Pada jam berapa? Saya tinggal di...",
+      "items": [
+        "i029",
+        "i188",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the port\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Jakarta + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Jakarta. Pelabuhan",
+      "items": [
+        "i031",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Earlier you learned \"my brother\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "saudara laki-laki saya",
+      "items": [
+        "i148"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + a return ticket + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "London. Tiket pulang pergi. Dua",
+      "items": [
+        "i032",
+        "i190",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tiga. Pantai",
+      "items": [
+        "i034",
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the pier / quay + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Empat. Dermaga. Lima",
+      "items": [
+        "i035",
+        "i192",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Refresh your memory: \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "pasar",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Satu euro. Kapal",
+      "items": [
+        "i037",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Indonesian word for \"a return ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + the island + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Sebuah koran. Pulau. Sebuah perangko",
+      "items": [
+        "i038",
+        "i186",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "From the previous lessons: \"apples\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "apel",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Indonesian: that's all + let's go!.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Itu saja. Ayo pergi!",
+      "items": [
+        "i040",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a local cake or pastry + at what time? + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Kue. Pada jam berapa? Sebuah croissant",
+      "items": [
+        "i041",
+        "i188",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: bread + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Roti. Pelabuhan",
+      "items": [
+        "i043",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "From earlier lessons in Indonesian: how do you say \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "stroberi",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the beach\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + a return ticket + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Saya ambil... Tiket pulang pergi. Sebuah",
+      "items": [
+        "i044",
+        "i190",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Kue kecil. Pantai",
+      "items": [
+        "i046",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + the pier / quay + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Ini sangat enak. Dermaga. Sangat enak",
+      "items": [
+        "i047",
+        "i192",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good evening + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Selamat malam. Kapal",
+      "items": [
+        "i049",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kapal",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the island\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pulau",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"let's go!\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ayo pergi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"at what time?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Pada jam berapa?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the port\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pelabuhan",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a return ticket\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tiket pulang pergi",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the beach\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pantai",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the pier / quay\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dermaga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"it is hot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Panas",
+      "items": [
+        "i177"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"it is cold\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Dingin",
+      "items": [
+        "i178"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the sun\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "matahari",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hujan",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the sea\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "laut",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the wind\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "angin",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"it is raining\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Sedang hujan",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the weather is nice\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Cuacanya bagus",
+      "items": [
+        "i184"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Monday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Senin",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Tuesday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Selasa",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Wednesday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Rabu",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Thursday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Kamis",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Friday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jumat",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"my wife\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "istri saya",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my husband\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "suami saya",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my children\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "anak-anak saya",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my brother\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "saudara laki-laki saya",
+      "items": [
+        "i148"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the market\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pasar",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Very good. Lesson 24 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

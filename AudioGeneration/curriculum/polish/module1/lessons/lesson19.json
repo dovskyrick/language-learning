@@ -1,0 +1,1783 @@
+{
+  "lesson": 19,
+  "title": "Family and friends",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Family and friends: my wife, my husband, children, a friend. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Moja żona. Mój mąż",
+      "items": [
+        "i145",
+        "i146"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Mój brat. Moja siostra",
+      "items": [
+        "i148",
+        "i149"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"my wife\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Moja żona",
+      "items": [
+        "i001",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"my wife\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"my wife\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"I don't understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + my wife + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Moja żona. Dziękuję",
+      "items": [
+        "i002",
+        "i145",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Moja żona",
+      "items": [
+        "i004",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"my husband\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"my wife\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"more slowly, please\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"my husband\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"can you repeat? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + my husband + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Mój mąż. Tak",
+      "items": [
+        "i005",
+        "i146",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Moja żona",
+      "items": [
+        "i007",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"my children\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"my husband\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"my children\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"how do you say...?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"my children\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"in Polish\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + my children + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Moje dzieci. Woda",
+      "items": [
+        "i008",
+        "i147",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + my wife.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Moja żona",
+      "items": [
+        "i010",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"my brother\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"my children\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"I understand\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"my brother\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: one + my brother + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Mój brat. I",
+      "items": [
+        "i011",
+        "i148",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"a word\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + my wife.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Moja żona",
+      "items": [
+        "i013",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"my sister\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"my brother\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"my sister\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"do you speak Polish? (polite)\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b037",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"my sister\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: for you (polite) + my sister + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Dla pana. Moja siostra. Trochę",
+      "items": [
+        "i014",
+        "i149",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Polish: how do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "piwo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now put these together: one more + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Jeszcze jeden. Moja żona",
+      "items": [
+        "i016",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"my wife\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To express \"my parents\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"my sister\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Polish phrase for \"my parents\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the salad\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "sałatka",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"my parents\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: what is your name? (polite) + my parents + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jak się pan nazywa? Moi rodzice. Nazywam się...",
+      "items": [
+        "i017",
+        "i150",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Polish review. Say \"the dessert\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "deser",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"my husband\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "The Polish phrase for \"a child\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Polish word for \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"a child\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"the chicken\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "kurczak",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"a child\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + my parents.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Moi rodzice",
+      "items": [
+        "i019",
+        "i150"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + a child + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Ja. Dziecko. Pan",
+      "items": [
+        "i020",
+        "i151",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"my children\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "You say \"the family\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Polish, how do you say \"a child\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"the family\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Polish. How do you say \"a carafe of water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "dzbanek wody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the family\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"apples\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + a child.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. Dziecko",
+      "items": [
+        "i022",
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + the family + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Oto. Rodzina. Pani",
+      "items": [
+        "i023",
+        "i152",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Polish phrase for \"my brother\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"the family\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Moja żona",
+      "items": [
+        "i025",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: I am from... + my husband + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jestem z... Mój mąż. Jestem...",
+      "items": [
+        "i026",
+        "i146",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + my children.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Moje dzieci",
+      "items": [
+        "i028",
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: English + my brother + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Angielski. Mój brat. Mieszkam w...",
+      "items": [
+        "i029",
+        "i148",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"my sister\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: Warsaw + my sister.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Warszawa. Moja siostra",
+      "items": [
+        "i031",
+        "i149"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Polish: how do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + my parents + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Moi rodzice. Dwa",
+      "items": [
+        "i032",
+        "i150",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + a child.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. Dziecko",
+      "items": [
+        "i034",
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: four + the family + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Cztery. Rodzina. Pięć",
+      "items": [
+        "i035",
+        "i152",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"to the right\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: one euro + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Jedno euro. Moja żona",
+      "items": [
+        "i037",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Polish word for \"my parents\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a newspaper + my husband + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Gazeta. Mój mąż. Znaczek",
+      "items": [
+        "i038",
+        "i146",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Polish review. Say \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + my children.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Moje dzieci",
+      "items": [
+        "i040",
+        "i147"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + my brother + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Mój brat. Rogalik",
+      "items": [
+        "i041",
+        "i148",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Polish: bread + my sister.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Chleb. Moja siostra",
+      "items": [
+        "i043",
+        "i149"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"far\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"a child\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + my parents + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Moi rodzice. Jedna",
+      "items": [
+        "i044",
+        "i150",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + a child.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. Dziecko",
+      "items": [
+        "i046",
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + the family + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Rodzina. Bardzo dobre",
+      "items": [
+        "i047",
+        "i152",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + my wife.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Dobry wieczór. Moja żona",
+      "items": [
+        "i049",
+        "i145"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"my husband\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"my children\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my brother\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my sister\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moja siostra",
+      "items": [
+        "i149"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my parents\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moi rodzice",
+      "items": [
+        "i150"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a child\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dziecko",
+      "items": [
+        "i151"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the family\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I don't understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Nie rozumiem",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"more slowly, please\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Wolniej, proszę",
+      "items": [
+        "i139"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"can you repeat? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Czy można powtórzyć?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"how do you say...?\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jak się mówi...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"in Polish\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "po polsku",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I understand\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Rozumiem",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a word\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "słowo",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"do you speak Polish? (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Czy mówi pan po polsku?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the beer\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "piwo",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the salad\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sałatka",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the dessert\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deser",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the chicken\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kurczak",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"a carafe of water\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dzbanek wody",
+      "items": [
+        "i134"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"strawberries\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a kilo of...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"to the right\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"near\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 19. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

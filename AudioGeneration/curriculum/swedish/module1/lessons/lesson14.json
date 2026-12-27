@@ -1,0 +1,1773 @@
+{
+  "lesson": 14,
+  "title": "At the market",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the market: fruit, a kilo of, this one, that one, how much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ett kilo... Äpplen",
+      "items": [
+        "i108",
+        "i106"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Ett kilo... Jordgubbar",
+      "items": [
+        "i108",
+        "i107"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Den här. Den där",
+      "items": [
+        "i109",
+        "i110"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the market\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Marknaden",
+      "items": [
+        "i001",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"the market\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "åtta",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the market + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. Marknaden. Tack",
+      "items": [
+        "i002",
+        "i105",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the market.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Marknaden",
+      "items": [
+        "i004",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"apples\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"the market\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"apples\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"nine\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "nio",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Swedish review. Say \"ten\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "tio",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + apples + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Varsågod. Äpplen. Ja",
+      "items": [
+        "i005",
+        "i106",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. Marknaden",
+      "items": [
+        "i007",
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"strawberries\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "bar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "gubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"apples\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"strawberries\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"zero\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "noll",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Swedish. How do you say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "mitt telefonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + strawberries + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hej då. Jordgubbar. Vatten",
+      "items": [
+        "i008",
+        "i107",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Swedish: how much is it? + the market.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hur mycket kostar det? Marknaden",
+      "items": [
+        "i010",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Swedish phrase for \"a kilo of...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"strawberries\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"a kilo of...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"what is your number? (polite)\" in Swedish. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "target": "Vad är ert nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Swedish word for \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "sex",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Make a new sentence with: one + a kilo of... + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "En. Ett kilo... Och",
+      "items": [
+        "i011",
+        "i108",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Ett te. Marknaden",
+      "items": [
+        "i013",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"this one (masculine)\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"a kilo of...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"this one (masculine)\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "sju",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"this one (masculine)\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons in Swedish: how do you say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "senare",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Try this combination: for you (polite) + this one (masculine) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "target": "För er. Den här. Lite",
+      "items": [
+        "i014",
+        "i109",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "In Swedish, how do you say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Listen in Swedish: \"that one (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Can you say \"this one (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"that one (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"this evening / tonight\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "ikväll",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Give me the Swedish phrase for \"that one (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Now build a new sentence: one more + this one (masculine).",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "En till. Den här",
+      "items": [
+        "i016",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick Swedish review. Say \"this morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "i morse",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How would you express \"apples\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Swedish, to say \"it's expensive\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"that one (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Swedish word for \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"in the evening\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "på kvällen",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Do you remember how to say \"it's expensive\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: what is your name? (polite) + this one (masculine) + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b055",
+      "target": "Vad heter ni? Den här. Jag heter...",
+      "items": [
+        "i017",
+        "i109",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + that one (masculine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Trevligt att träffas. Den där",
+      "items": [
+        "i019",
+        "i110"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Here is how to say \"cheap / inexpensive (masculine)\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"strawberries\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me \"it's expensive\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "In Swedish, how do you say \"cheap / inexpensive (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"cheap / inexpensive (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Swedish. How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "en timme",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"near\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: I / me + that one (masculine) + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Jag. Den där. Ni",
+      "items": [
+        "i020",
+        "i110",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + it's expensive.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "En vän. Det är dyrt",
+      "items": [
+        "i022",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + cheap / inexpensive (masculine) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Här är. Billig. Fru",
+      "items": [
+        "i023",
+        "i112",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"a kilo of...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Give me the Swedish phrase for \"cheap / inexpensive (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Refresh your memory: \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Swedish: where are you from? (informal) + the market.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Var kommer du ifrån? Marknaden",
+      "items": [
+        "i025",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From the previous lessons: \"the metro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Make a new sentence with: I am from... + apples + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "target": "Jag kommer från... Äpplen. Jag är...",
+      "items": [
+        "i026",
+        "i106",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Swedish (male) + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Svensk. Jordgubbar",
+      "items": [
+        "i028",
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + a kilo of... + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Engelska. Ett kilo... Jag bor i...",
+      "items": [
+        "i029",
+        "i108",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"this one (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons in Swedish: how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Stockholm + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Stockholm. Den här",
+      "items": [
+        "i031",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + that one (masculine) + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "London. Den där. Två",
+      "items": [
+        "i032",
+        "i110",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + it's expensive.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Det är dyrt",
+      "items": [
+        "i034",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"I am...\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Jag är...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: four + cheap / inexpensive (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Fyra. Billig. Fem",
+      "items": [
+        "i035",
+        "i112",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "How do you say \"that one (masculine)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: one euro + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "En euro. Marknaden",
+      "items": [
+        "i037",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick Swedish review. Say \"Swedish (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "svensk",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: a newspaper + apples + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "En tidning. Äpplen. Ett frimärke",
+      "items": [
+        "i038",
+        "i106",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Swedish: that's all + strawberries.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Det är allt. Jordgubbar",
+      "items": [
+        "i040",
+        "i107"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a cinnamon bun + a kilo of... + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "En kanelbulle. Ett kilo... En croissant",
+      "items": [
+        "i041",
+        "i108",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"English\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "engelska",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What's the Swedish word for \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now put these together: bread + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Bröd. Den här",
+      "items": [
+        "i043",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + that one (masculine) + one / a (neuter).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Jag tar... Den där. Ett",
+      "items": [
+        "i044",
+        "i110",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + it's expensive.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "En bakelse. Det är dyrt",
+      "items": [
+        "i046",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + cheap / inexpensive (masculine) + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Det är mycket gott. Billig. Mycket gott",
+      "items": [
+        "i047",
+        "i112",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"apples\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"strawberries\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a kilo of...\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ett kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"this one (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "den här",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "den där",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"it's expensive\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "det är dyrt",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"cheap / inexpensive (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "billig",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"eight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "åtta",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"nine\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "nio",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"ten\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tio",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"zero\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "noll",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"my phone number\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mitt telefonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"what is your number? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vad är ert nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"six\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sex",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"seven\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sju",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "senare",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"this evening / tonight\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ikväll",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"this morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "i morse",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"in the evening\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "på kvällen",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"one o'clock / an hour\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en timme",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"far\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the metro\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I am...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jag är...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 14. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

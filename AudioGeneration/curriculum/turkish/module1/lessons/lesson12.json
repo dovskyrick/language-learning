@@ -1,0 +1,1751 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bir saat. Iki saat",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"what time is it?\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + what time is it?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Saat kaç?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"what time is it?\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"I get on\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Biniyorum",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + what time is it? + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Saat kaç? Teşekkür ederim",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + what time is it?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Saat kaç?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"noon\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"what time is it?\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"noon\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "İniyorum",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"the next stop\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "bir sonraki durak",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + noon + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Öğlen. Evet",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + what time is it?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Saat kaç?",
+      "items": [
+        "i007",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"later\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"noon\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"later\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Uzak mı?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"later\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"the bus\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "otobüs",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + later + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Daha sonra. Su",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: how much is it? + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ne kadar? Saat kaç?",
+      "items": [
+        "i010",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Turkish phrase for \"this evening / tonight\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"later\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"this evening / tonight\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "şehir merkezi",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Turkish word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: one + this evening / tonight + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Bir. Bu akşam. Ve",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "bir bilet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Bir çay. Saat kaç?",
+      "items": [
+        "i013",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"this morning\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"this evening / tonight\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"this morning\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Turkish: how do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Hangi durak?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"this morning\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + this morning + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Sizin için. Bu sabah. Biraz",
+      "items": [
+        "i014",
+        "i093",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"good (masculine)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "iyi",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Bir tane daha. Saat kaç?",
+      "items": [
+        "i016",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"what time is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Turkish: \"in the evening\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"this morning\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"in the evening\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "şimdi",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Turkish phrase for \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + in the evening + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Adınız ne? Akşamleyin. Benim adım...",
+      "items": [
+        "i017",
+        "i094",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"today\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "bugün",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"noon\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Turkish, to say \"one o'clock / an hour\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"in the evening\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Turkish word for \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "yarın",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Build a phrase: nice to meet you + in the evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Memnun oldum. Akşamleyin",
+      "items": [
+        "i019",
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Combine these ideas: I / me + one o'clock / an hour + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Ben. Bir saat. Siz",
+      "items": [
+        "i020",
+        "i095",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"later\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"two o'clock / two hours\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "iki saat",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "iki saat",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"one o'clock / an hour\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Turkish, how do you say \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "iki saat",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"so / well\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Peki",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"two o'clock / two hours\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "iki saat",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Refresh your memory: \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Şöyle böyle",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Turkish: a friend (male) + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Bir arkadaş. Bir saat",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Make a new sentence with: here is + two o'clock / two hours + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Buyurun. Iki saat. Hanımefendi",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"this evening / tonight\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Ya sen?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Turkish phrase for \"two o'clock / two hours\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "iki saat",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: where are you from? (informal) + what time is it?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nerelisin? Saat kaç?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: I am from... + noon + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Ben ...lıyım... Öğlen. Ben ...yım...",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons in Turkish: how do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Çok teşekkür ederim",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: Turkish (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Türk. Daha sonra",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try to say: English + this evening / tonight + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "İngilizce. Bu akşam. ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"this morning\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: Istanbul + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "İstanbul. Bu sabah",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Do you still remember how to say \"see you soon\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Görüşürüz",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: London + in the evening + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Akşamleyin. Iki",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Üç. Bir saat",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Combine these ideas: four + two o'clock / two hours + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Dört. Iki saat. Beş",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "A quick Turkish review. Say \"a tea\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Bir çay",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Turkish: one euro + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Bir euro. Saat kaç?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"in the evening\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a newspaper + noon + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Bir gazete. Öğlen. Bir pul",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"for you (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "sizin için",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: that's all + later.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hepsi bu. Daha sonra",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + this evening / tonight + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Bir simit. Bu akşam. Bir kruvasan",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: bread + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ekmek. Bu sabah",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Let's look back at Turkish. How do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "biraz",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Turkish word for \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + in the evening + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Alıyorum... Akşamleyin. Bir adet",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + one o'clock / an hour.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Bir hamur işi. Bir saat",
+      "items": [
+        "i046",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + two o'clock / two hours + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Çok lezzetli. Iki saat. Çok iyi",
+      "items": [
+        "i047",
+        "i096",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Build a phrase: good evening + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "İyi akşamlar. Saat kaç?",
+      "items": [
+        "i049",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"what time is it?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saat kaç?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"noon\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "öğlen",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"later\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "daha sonra",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"this evening / tonight\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"in the evening\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"one o'clock / an hour\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"two o'clock / two hours\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "iki saat",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"I get on\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Biniyorum",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I get off\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "İniyorum",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the next stop\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir sonraki durak",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"is it far?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Uzak mı?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "otobüs",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the town centre\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "şehir merkezi",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a ticket\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir bilet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hangi durak?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"good (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "iyi",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"now\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "şimdi",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"today\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bugün",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"tomorrow\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "yarın",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"so / well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Peki",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"so-so\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Şöyle böyle",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"and you? (informal)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ya sen?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Çok teşekkür ederim",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 12. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

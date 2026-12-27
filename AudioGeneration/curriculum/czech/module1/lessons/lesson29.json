@@ -1,0 +1,1744 @@
+{
+  "lesson": 29,
+  "title": "On the phone",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: On the phone: call me, my number, later, see you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"call me (polite)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + call me (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Zavolejte mi",
+      "items": [
+        "i001",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"call me (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"call me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"maybe\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "možná",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + call me (polite) + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Zavolejte mi. Děkuji",
+      "items": [
+        "i002",
+        "i225",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "What was \"I will go\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Půjdu",
+      "items": [
+        "i217"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my number\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Try to say: I would like... + call me (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Chtěl bych... Zavolejte mi",
+      "items": [
+        "i004",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "How would you express \"call me (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"my number\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"my number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"I want to see...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Chci vidět...",
+      "items": [
+        "i218"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + my number + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Moje číslo. Ano",
+      "items": [
+        "i005",
+        "i226",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat in Czech: \"I'll call you back (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Earlier you learned \"I have to go\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Musím jít",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"my number\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"I'll call you back (polite)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Tell me \"I'll call you back (polite)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Refresh your memory: \"the museum\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "muzeum",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: no + my number.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Ne. Moje číslo",
+      "items": [
+        "i007",
+        "i226"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + I'll call you back (polite) + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Zavolám vám zpět. Voda",
+      "items": [
+        "i008",
+        "i227",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"in an hour\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "In Czech, how do you say \"I'll call you back (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"in an hour\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "From the previous lessons: \"the park\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "park",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is \"in an hour\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "From earlier lessons in Czech: how do you say \"an exhibition\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "výstava",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: how much is it? + I'll call you back (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "target": "Kolik to stojí? Zavolám vám zpět",
+      "items": [
+        "i010",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Czech: one + in an hour + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Za hodinu. A",
+      "items": [
+        "i011",
+        "i228",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To express \"see you later\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Give me the Czech phrase for \"in an hour\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"see you later\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Do you still remember how to say \"soon\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "brzy",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "How do you say \"see you later\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "A quick Czech review. Say \"gladly\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Rád",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: a tea + in an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Čaj. Za hodinu",
+      "items": [
+        "i013",
+        "i228"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Now put these together: for you (polite) + see you later + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b040",
+      "target": "Pro vás. Uvidíme se později. Trochu",
+      "items": [
+        "i014",
+        "i229",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "The Czech phrase for \"hello (on the phone)\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Czech word for \"call me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Do you remember how to say \"see you later\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"hello (on the phone)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"hello (on the phone)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What was \"do you want...? (informal)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Chceš...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Let's look back at Czech. How do you say \"with pleasure\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "s radostí",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: one more + see you later.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Ještě jeden. Uvidíme se později",
+      "items": [
+        "i016",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "You say \"who is speaking?\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Czech, how do you say \"my number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Can you say \"hello (on the phone)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"who is speaking?\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Czech phrase for \"who is speaking?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Earlier you learned \"at my place\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "u mě doma",
+      "items": [
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Refresh your memory: \"to have dinner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "večeřet",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: what is your name? (polite) + see you later + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b056",
+      "target": "Jak se jmenujete? Uvidíme se později. Jmenuji se...",
+      "items": [
+        "i017",
+        "i229",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Here is the Czech phrase for \"a message\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"I'll call you back (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "How do you say \"who is speaking?\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Czech word for \"a message\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"a message\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From the previous lessons: \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "From earlier lessons in Czech: how do you say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "loď",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: nice to meet you + see you later.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Těší mě. Uvidíme se později",
+      "items": [
+        "i019",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: I / me + hello (on the phone) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Já. Haló? Vy",
+      "items": [
+        "i020",
+        "i230",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Say \"in an hour\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"a message\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Do you still remember how to say \"the island\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "ostrov",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: a friend (male) + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Přítel. Kdo mluví?",
+      "items": [
+        "i022",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: here is + a message + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Tady je. Zpráva. Paní",
+      "items": [
+        "i023",
+        "i232",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "A quick Czech review. Say \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Jdeme!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: where are you from? (informal) + call me (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Odkud jsi? Zavolejte mi",
+      "items": [
+        "i025",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Czech: I am from... + my number + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Jsem z... Moje číslo. Jsem...",
+      "items": [
+        "i026",
+        "i226",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "In Czech, how do you say \"see you later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "What was \"the family\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "rodina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Czech (male) + I'll call you back (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Čech. Zavolám vám zpět",
+      "items": [
+        "i028",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now put these together: English + in an hour + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Angličtina. Za hodinu. Bydlím v...",
+      "items": [
+        "i029",
+        "i228",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: Prague + see you later.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Praha. Uvidíme se později",
+      "items": [
+        "i031",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Let's look back at Czech. How do you say \"my wife\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "moje žena",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: London + hello (on the phone) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londýn. Haló? Dva",
+      "items": [
+        "i032",
+        "i230",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: three + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Tři. Kdo mluví?",
+      "items": [
+        "i034",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Can you say \"hello (on the phone)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Earlier you learned \"my husband\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "můj manžel",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: four + a message + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Čtyři. Zpráva. Pět",
+      "items": [
+        "i035",
+        "i232",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: one euro + call me (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Jedno euro. Zavolejte mi",
+      "items": [
+        "i037",
+        "i225"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: a newspaper + my number + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Noviny. Moje číslo. Známka",
+      "items": [
+        "i038",
+        "i226",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Refresh your memory: \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Londýn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: that's all + I'll call you back (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b088",
+      "target": "To je vše. Zavolám vám zpět",
+      "items": [
+        "i040",
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What is \"who is speaking?\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + in an hour + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Koláč. Za hodinu. Croissant",
+      "items": [
+        "i041",
+        "i228",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "From the previous lessons: \"where are you from? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Odkud jsi?",
+      "items": [
+        "i025"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: bread + see you later.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Chléb. Uvidíme se později",
+      "items": [
+        "i043",
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: I'll take... + hello (on the phone) + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Vezmu si... Haló? Jedna",
+      "items": [
+        "i044",
+        "i230",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: a pastry + who is speaking?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Zákusek. Kdo mluví?",
+      "items": [
+        "i046",
+        "i231"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now build a new sentence: it is very good + a message + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b095",
+      "target": "Je to moc dobré. Zpráva. Moc dobré",
+      "items": [
+        "i047",
+        "i232",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"call me (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Zavolejte mi",
+      "items": [
+        "i225"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"my number\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "moje číslo",
+      "items": [
+        "i226"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"I'll call you back (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Zavolám vám zpět",
+      "items": [
+        "i227"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"in an hour\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "za hodinu",
+      "items": [
+        "i228"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"see you later\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Uvidíme se později",
+      "items": [
+        "i229"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"hello (on the phone)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Haló?",
+      "items": [
+        "i230"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"who is speaking?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Kdo mluví?",
+      "items": [
+        "i231"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"a message\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "zpráva",
+      "items": [
+        "i232"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"maybe\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "možná",
+      "items": [
+        "i224"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"I will go\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Půjdu",
+      "items": [
+        "i217"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"I want to see...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chci vidět...",
+      "items": [
+        "i218"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"I have to go\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Musím jít",
+      "items": [
+        "i219"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"the museum\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "muzeum",
+      "items": [
+        "i220"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"the park\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "park",
+      "items": [
+        "i221"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"an exhibition\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "výstava",
+      "items": [
+        "i222"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"soon\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "brzy",
+      "items": [
+        "i223"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"gladly\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Rád",
+      "items": [
+        "i216"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"do you want...? (informal)\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Chceš...?",
+      "items": [
+        "i209"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"with pleasure\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "s radostí",
+      "items": [
+        "i210"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"at my place\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "u mě doma",
+      "items": [
+        "i211"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"to have dinner\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "večeřet",
+      "items": [
+        "i212"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"the pier / quay\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "Nice work. You have finished lesson 29. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

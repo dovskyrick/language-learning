@@ -1,0 +1,1765 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "La stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "La dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Aproape. Departe",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "La colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"to the left\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Combine these ideas: hello / good morning + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bună dimineața. La stânga",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"to the left\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"to the left\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "What was \"the square\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "piața orașului",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Say it in Romanian: a coffee, please + to the left + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "O cafea, vă rog. La stânga. Mulțumesc",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Make a new sentence with: I would like... + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Aș dori... La stânga",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Romanian: \"to the right\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"to the left\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Romanian, how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Let's look back at Romanian. How do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "aici",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"to the right\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now put these together: you're welcome / here you are + to the right + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Cu plăcere. La dreapta. Da",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Earlier you learned \"there\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "acolo",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Try this combination: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nu. La stânga",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"near\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "pe",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "ape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "proape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"to the right\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Romanian phrase for \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Refresh your memory: \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "drept înainte",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"near\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now build a new sentence: goodbye + near + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "La revedere. Aproape. Apă",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Try to say: how much is it? + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Cât costă? La stânga",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"far\" in Romanian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "te",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "parte",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"near\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Romanian word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "From the previous lessons: \"excuse me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Scuzați-mă",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"far\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "From earlier lessons in Romanian: how do you say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Unde este...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Unu. Departe. Și",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Now a new sentence: a tea + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Un ceai. La stânga",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Romanian phrase for \"the metro\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"far\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"the metro\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you still remember how to say \"the hotel\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "hotelul",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Romanian, how do you say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Build a phrase: for you (polite) + the metro + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Pentru dumneavoastră. Metroul. Puțin",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"to the left\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "A quick Romanian review. Say \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "stația de autobuz",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "You say \"the street\" in Romanian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"the metro\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Romanian phrase for \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What was \"I'm well\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Sunt bine",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"the street\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Combine these ideas: one more + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Încă unul. Metroul",
+      "items": [
+        "i016",
+        "i069"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Say it in Romanian: what is your name? (polite) + the street + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b047",
+      "target": "Cum vă numiți? Strada. Mă numesc...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"to the right\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Here is the Romanian phrase for \"at the corner\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Romanian word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"at the corner\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Let's look back at Romanian. How do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Așa și așa",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Say \"at the corner\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Make a new sentence with: nice to meet you + the street.",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Îmi pare bine. Strada",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Earlier you learned \"and you? (informal)\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Și tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now put these together: I / me + at the corner + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Eu. La colț. Dumneavoastră",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"near\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "For \"turn right (polite command)\" in Romanian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "In Romanian, how do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"turn right (polite command)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Refresh your memory: \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Mulțumesc foarte mult",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "What is \"turn right (polite command)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Try this combination: a friend (male) + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Un prieten. La colț",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Now build a new sentence: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Poftim. Virați la dreapta. Doamnă",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Romanian phrase for \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "From the previous lessons: \"see you soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Pe curând",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Try to say: where are you from? (informal) + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "De unde ești? La stânga",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "How would you express \"turn right (polite command)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Put it together: I am from... + to the right + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Sunt din... La dreapta. Sunt...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: Romanian (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Român. Aproape",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons in Romanian: how do you say \"Romanian (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "român",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Build a phrase: English + far + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Engleză. Departe. Locuiesc în...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"the metro\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Combine these ideas: Bucharest + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "București. Metroul",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Say it in Romanian: London + the street + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londra. Strada. Doi",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Do you still remember how to say \"English\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "engleză",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Make a new sentence with: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Trei. La colț",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: four + turn right (polite command) + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Patru. Virați la dreapta. Cinci",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Un euro. La stânga",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Romanian word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "A quick Romanian review. Say \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Locuiesc în...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now build a new sentence: a newspaper + to the right + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "target": "Un ziar. La dreapta. Un timbru",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Try to say: that's all + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Atât. Aproape",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a covrig (Romanian pretzel) + far + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un covrig. Departe. Un croissant",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"Bucharest\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "București",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: bread + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Pâine. Metroul",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: I'll take... + the street + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Iau... Strada. Una",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Do you remember how to say \"at the corner\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Combine these ideas: a pastry + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "O prăjitură. La colț",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Say it in Romanian: it is very good + turn right (polite command) + very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b090",
+      "target": "Este foarte bun. Virați la dreapta. Foarte bun",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: good evening + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Bună seara. La stânga",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Time for a short conversation. Respond aloud, then repeat the model.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"to the left\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la stânga",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"to the right\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la dreapta",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "aproape",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"far\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "departe",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"the metro\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "metroul",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "strada",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"at the corner\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "la colț",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"turn right (polite command)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Virați la dreapta",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"the square\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "piața orașului",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"here\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "aici",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "acolo",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"straight ahead\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "drept înainte",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"excuse me (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Scuzați-mă",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Unde este...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"the hotel\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "hotelul",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"the bus stop\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "stația de autobuz",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"I'm well\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sunt bine",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"so-so\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Așa și așa",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Și tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"thank you very much\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mulțumesc foarte mult",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"see you soon\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Pe curând",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"Romanian (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "român",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"English\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "engleză",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"I live in...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Locuiesc în...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"Bucharest\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "București",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Great work. That is the end of lesson 9. See you next time.",
+      "pause": 1.6
+    }
+  ]
+}

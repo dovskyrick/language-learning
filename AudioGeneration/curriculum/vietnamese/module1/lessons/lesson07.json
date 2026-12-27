@@ -1,0 +1,1754 @@
+{
+  "lesson": 7,
+  "title": "Times of day",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Times of day: good morning, good evening, how are you, so-so. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi khỏe. Còn bạn?",
+      "items": [
+        "i052",
+        "i054"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"good evening\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Chào buổi tối",
+      "items": [
+        "i001",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"good evening\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"a pastry\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b007",
+      "target": "một cái bánh ngọt",
+      "items": [
+        "i046"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + good evening + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Chào buổi tối. Cảm ơn",
+      "items": [
+        "i002",
+        "i049",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Chào buổi tối",
+      "items": [
+        "i004",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"good night\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"good evening\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"it is very good\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "rất ngon",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"good night\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: you're welcome / here you are + good night + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b015",
+      "target": "Không có gì. Chúc ngủ ngon. Vâng",
+      "items": [
+        "i005",
+        "i050",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "say": "From earlier lessons in Vietnamese: how do you say \"very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Rất tốt",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Chào buổi tối",
+      "items": [
+        "i007",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"how are you? (informal)\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"good night\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"how are you? (informal)\" in Vietnamese.",
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"a pastry\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bánh ngọt",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"how are you? (informal)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: goodbye + how are you? (informal) + some water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "Tạm biệt. Bạn có khỏe không? Nước",
+      "items": [
+        "i008",
+        "i051",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: how much is it? + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Bao nhiêu tiền? Chào buổi tối",
+      "items": [
+        "i010",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Vietnamese phrase for \"I'm well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "A quick Vietnamese review. Say \"a croissant\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "bánh sừng bò",
+      "items": [
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"how are you? (informal)\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b027",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"I'm well\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "Give me the Vietnamese phrase for \"I'm well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Build a phrase: one + I'm well + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Một. Tôi khỏe. Và",
+      "items": [
+        "i011",
+        "i052",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "say": "What was \"bread\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "bánh mì",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: a tea + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b032",
+      "target": "Một ly trà. Chào buổi tối",
+      "items": [
+        "i013",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "say": "For \"so-so\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b034",
+      "say": "How would you express \"I'm well\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b035",
+      "say": "How do you say \"so-so\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "Let's look back at Vietnamese. How do you say \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Tôi lấy...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b037",
+      "say": "What's the Vietnamese word for \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "Say it in Vietnamese: for you (polite) + so-so + a little.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b038",
+      "target": "Cho quý khách. Tàm tạm. Một chút",
+      "items": [
+        "i014",
+        "i053",
+        "i015"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: one more + good evening.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b039",
+      "target": "Thêm một cái nữa. Chào buổi tối",
+      "items": [
+        "i016",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "say": "Listen in Vietnamese: \"and you? (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b040",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Do you remember how to say \"good evening\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Say \"so-so\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Tell me \"and you? (informal)\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b044",
+      "say": "In Vietnamese, how do you say \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b045",
+      "say": "Earlier you learned \"one / a (feminine)\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "một cái",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b046",
+      "say": "Now put these together: what is your name? (polite) + and you? (informal) + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b046",
+      "target": "Ông tên là gì? Còn bạn? Tôi tên là...",
+      "items": [
+        "i017",
+        "i054",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b047",
+      "say": "Refresh your memory: \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "một tờ báo",
+      "items": [
+        "i038"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "say": "In Vietnamese, to say \"thank you very much\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "say": "Can you say \"good night\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b050",
+      "say": "What is \"and you? (informal)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "Give me the Vietnamese phrase for \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "say": "How would you express \"thank you very much\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "say": "From the previous lessons: \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "một con tem",
+      "items": [
+        "i039"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "say": "Try this combination: nice to meet you + and you? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b054",
+      "target": "Rất vui được gặp bạn. Còn bạn?",
+      "items": [
+        "i019",
+        "i054"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: I / me + thank you very much + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Tôi. Cảm ơn nhiều. Ông",
+      "items": [
+        "i020",
+        "i055",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"see you soon\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "say": "How do you say \"how are you? (informal)\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "What's the Vietnamese word for \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "say": "Do you remember how to say \"see you soon\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"see you soon\" in Vietnamese.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "say": "From earlier lessons in Vietnamese: how do you say \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Hết rồi",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b062",
+      "say": "Try to say: a friend (male) + thank you very much.",
+      "pause": 6
+    },
+    {
+      "beat": "b062",
+      "target": "Một người bạn. Cảm ơn nhiều",
+      "items": [
+        "i022",
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "say": "Do you still remember how to say \"two\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "hai",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b064",
+      "say": "Put it together: here is + see you soon + madam / Mrs.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b064",
+      "target": "Đây là. Hẹn gặp lại sớm. Quý bà",
+      "items": [
+        "i023",
+        "i056",
+        "i024"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "say": "Tell me \"I'm well\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b066",
+      "say": "In Vietnamese, how do you say \"see you soon\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Now a new sentence: where are you from? (informal) + good evening.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b067",
+      "target": "Bạn đến từ đâu? Chào buổi tối",
+      "items": [
+        "i025",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "say": "A quick Vietnamese review. Say \"three\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "ba",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b069",
+      "say": "Build a phrase: I am from... + good night + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b069",
+      "target": "Tôi đến từ... Chúc ngủ ngon. Tôi là...",
+      "items": [
+        "i026",
+        "i050",
+        "i027"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: Vietnamese (male) + how are you? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Người Việt Nam. Bạn có khỏe không?",
+      "items": [
+        "i028",
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Say it in Vietnamese: English + I'm well + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Tiếng Anh. Tôi khỏe. Tôi sống ở...",
+      "items": [
+        "i029",
+        "i052",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "say": "Make a new sentence with: Hanoi + so-so.",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Hà Nội. Tàm tạm",
+      "items": [
+        "i031",
+        "i053"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "say": "Can you say \"so-so\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b074",
+      "say": "What was \"for you (polite)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "cho quý khách",
+      "items": [
+        "i014"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: London + and you? (informal) + four.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Luân Đôn. Còn bạn? Bốn",
+      "items": [
+        "i032",
+        "i054",
+        "i035"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: five + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Năm. Cảm ơn nhiều",
+      "items": [
+        "i036",
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: one euro + see you soon + hello / good morning.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b077",
+      "target": "Một euro. Hẹn gặp lại sớm. Xin chào",
+      "items": [
+        "i037",
+        "i056",
+        "i001"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "say": "Let's look back at Vietnamese. How do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "một chút",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: a coffee, please + good evening.",
+      "pause": 8
+    },
+    {
+      "beat": "b079",
+      "target": "Một ly cà phê, làm ơn. Chào buổi tối",
+      "items": [
+        "i002",
+        "i049"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "say": "What is \"and you? (informal)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: thank you + good night + I would like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b081",
+      "target": "Cảm ơn. Chúc ngủ ngon. Tôi muốn...",
+      "items": [
+        "i003",
+        "i050",
+        "i004"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: you're welcome / here you are + how are you? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b082",
+      "target": "Không có gì. Bạn có khỏe không?",
+      "items": [
+        "i005",
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "Earlier you learned \"one more\" in Vietnamese. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "thêm một cái nữa",
+      "items": [
+        "i016"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "say": "Build a phrase: yes + I'm well + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Vâng. Tôi khỏe. Không",
+      "items": [
+        "i006",
+        "i052",
+        "i007"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: goodbye + so-so.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Tạm biệt. Tàm tạm",
+      "items": [
+        "i008",
+        "i053"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Vietnamese: some water + and you? (informal) + how much is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Nước. Còn bạn? Bao nhiêu tiền?",
+      "items": [
+        "i009",
+        "i054",
+        "i010"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Give me the Vietnamese phrase for \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Refresh your memory: \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "nước",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b089",
+      "say": "Make a new sentence with: one + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Một. Cảm ơn nhiều",
+      "items": [
+        "i011",
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "say": "Now put these together: and + see you soon + a tea.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b090",
+      "target": "Và. Hẹn gặp lại sớm. Một ly trà",
+      "items": [
+        "i012",
+        "i056",
+        "i013"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: what is your name? (polite) + good evening.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b091",
+      "target": "Ông tên là gì? Chào buổi tối",
+      "items": [
+        "i017",
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: my name is... + good night + nice to meet you.",
+      "pause": 8
+    },
+    {
+      "beat": "b092",
+      "target": "Tôi tên là... Chúc ngủ ngon. Rất vui được gặp bạn",
+      "items": [
+        "i018",
+        "i050",
+        "i019"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: I / me + how are you? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Tôi. Bạn có khỏe không?",
+      "items": [
+        "i020",
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"good evening\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Chào buổi tối",
+      "items": [
+        "i049"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"good night\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Chúc ngủ ngon",
+      "items": [
+        "i050"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"how are you? (informal)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Bạn có khỏe không?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"I'm well\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"so-so\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"and you? (informal)\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"thank you very much\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"see you soon\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"a pastry\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một cái bánh ngọt",
+      "items": [
+        "i046"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"it is very good\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "rất ngon",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"very good\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Rất tốt",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"a pastry\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "bánh ngọt",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"a croissant\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "bánh sừng bò",
+      "items": [
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"bread\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "bánh mì",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"I'll take...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi lấy...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"one / a (feminine)\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một cái",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"a newspaper\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một tờ báo",
+      "items": [
+        "i038"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"a stamp\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một con tem",
+      "items": [
+        "i039"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"that's all\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Hết rồi",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"two\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "hai",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"three\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "ba",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"for you (polite)\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "cho quý khách",
+      "items": [
+        "i014"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"a little\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một chút",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"one more\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "thêm một cái nữa",
+      "items": [
+        "i016"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"some water\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "nước",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "You have reached the end of lesson 7. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

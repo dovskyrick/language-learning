@@ -1,0 +1,1799 @@
+{
+  "lesson": 17,
+  "title": "Food and drink",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Food and drink: fish, salad, wine, beer, something sweet. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the wine\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Şarap",
+      "items": [
+        "i001",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"the wine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"the wine\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"the bill, please\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Hesap, lütfen",
+      "items": [
+        "i124"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + the wine + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Şarap. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i129",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Şarap",
+      "items": [
+        "i004",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"the beer\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"the wine\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the beer\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"a waiter\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "bir garson",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"I would like to order...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Sipariş vermek istiyorum...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + the beer + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Bira. Evet",
+      "items": [
+        "i005",
+        "i130",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Şarap",
+      "items": [
+        "i007",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"the salad\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the beer\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"the salad\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Var mı...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"the salad\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"a reservation\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + the salad + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Salata. Su",
+      "items": [
+        "i008",
+        "i131",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: how much is it? + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ne kadar? Şarap",
+      "items": [
+        "i010",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Turkish phrase for \"the dessert\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"the salad\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the dessert\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"a table for two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Turkish word for \"the dessert\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: one + the dessert + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Bir. Tatlı. Ve",
+      "items": [
+        "i011",
+        "i132",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"the menu\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "menü",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Bir çay. Şarap",
+      "items": [
+        "i013",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the chicken\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the dessert\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the chicken\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Turkish: how do you say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "hesap",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the chicken\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + the chicken + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Sizin için. Tavuk. Biraz",
+      "items": [
+        "i014",
+        "i133",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"the cheese\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "peynir",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + the wine.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Bir tane daha. Şarap",
+      "items": [
+        "i016",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"the wine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Turkish: \"a carafe of water\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the chicken\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"a carafe of water\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"the chocolate\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "çikolata",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Turkish phrase for \"a carafe of water\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + a carafe of water + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Adınız ne? Bir sürahi su. Benim adım...",
+      "items": [
+        "i017",
+        "i134",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"the vegetables\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "sebzeler",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"the beer\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Turkish, to say \"the dish of the day\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"a carafe of water\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Turkish word for \"the dish of the day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "et",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the dish of the day\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Build a phrase: nice to meet you + a carafe of water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Memnun oldum. Bir sürahi su",
+      "items": [
+        "i019",
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Combine these ideas: I / me + the dish of the day + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Ben. Günün yemeği. Siz",
+      "items": [
+        "i020",
+        "i135",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"the salad\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"delicious (masculine)\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "li",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "zetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the dish of the day\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Turkish, how do you say \"delicious (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"the fish\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "balık",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"delicious (masculine)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Refresh your memory: \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Turkish: a friend (male) + the dish of the day.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Bir arkadaş. Günün yemeği",
+      "items": [
+        "i022",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What is \"the dessert\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "From the previous lessons: \"this morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Make a new sentence with: here is + delicious (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Buyurun. Lezzetli. Hanımefendi",
+      "items": [
+        "i023",
+        "i136",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Turkish phrase for \"delicious (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: where are you from? (informal) + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nerelisin? Şarap",
+      "items": [
+        "i025",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons in Turkish: how do you say \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try this combination: I am from... + the beer + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Ben ...lıyım... Bira. Ben ...yım...",
+      "items": [
+        "i026",
+        "i130",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: Turkish (male) + the salad.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Türk. Salata",
+      "items": [
+        "i028",
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "How would you express \"the chicken\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: English + the dessert + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "İngilizce. Tatlı. ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i132",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Do you still remember how to say \"one o'clock / an hour\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: Istanbul + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "İstanbul. Tavuk",
+      "items": [
+        "i031",
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: London + a carafe of water + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Bir sürahi su. Iki",
+      "items": [
+        "i032",
+        "i134",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: three + the dish of the day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Üç. Günün yemeği",
+      "items": [
+        "i034",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "A quick Turkish review. Say \"I'm well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "İyiyim",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: four + delicious (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Dört. Lezzetli. Beş",
+      "items": [
+        "i035",
+        "i136",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "How do you say \"a carafe of water\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Say it in Turkish: one euro + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Bir euro. Şarap",
+      "items": [
+        "i037",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "What was \"so-so\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Şöyle böyle",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Make a new sentence with: a newspaper + the beer + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Bir gazete. Bira. Bir pul",
+      "items": [
+        "i038",
+        "i130",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: that's all + the salad.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Hepsi bu. Salata",
+      "items": [
+        "i040",
+        "i131"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + the dessert + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bir simit. Tatlı. Bir kruvasan",
+      "items": [
+        "i041",
+        "i132",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Let's look back at Turkish. How do you say \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ya sen?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What's the Turkish word for \"the dish of the day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: bread + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Ekmek. Tavuk",
+      "items": [
+        "i043",
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + a carafe of water + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Alıyorum... Bir sürahi su. Bir adet",
+      "items": [
+        "i044",
+        "i134",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + the dish of the day.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Bir hamur işi. Günün yemeği",
+      "items": [
+        "i046",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + delicious (masculine) + very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Çok lezzetli. Lezzetli. Çok iyi",
+      "items": [
+        "i047",
+        "i136",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the wine\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the beer\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the salad\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the dessert\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the chicken\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a carafe of water\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the dish of the day\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"delicious (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the bill, please\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hesap, lütfen",
+      "items": [
+        "i124"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a waiter\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir garson",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I would like to order...\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sipariş vermek istiyorum...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"do you have...? (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Var mı...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a table for two\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the menu\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "menü",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hesap",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the cheese\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "peynir",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the chocolate\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "çikolata",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the vegetables\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sebzeler",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the meat\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "et",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "balık",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"this evening / tonight\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bu akşam",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"this morning\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bu sabah",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "akşamleyin",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"one o'clock / an hour\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir saat",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"I'm well\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "İyiyim",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"so-so\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Şöyle böyle",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 17. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

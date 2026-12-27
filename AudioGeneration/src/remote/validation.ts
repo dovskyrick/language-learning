@@ -45,6 +45,16 @@ export const ROBOT_VOICES: Record<string, string> = {
   spanish: 'mb-es1',
   finnish: 'fi',
   danish: 'da',
+  portuguese: 'pt',
+  dutch: 'nl',
+  turkish: 'tr',
+  polish: 'pl',
+  vietnamese: 'vi',
+  indonesian: 'id',
+  swedish: 'sv',
+  czech: 'cs',
+  norwegian: 'nb',
+  romanian: 'ro',
 };
 
 export function robotVoiceFor(language: string): string {

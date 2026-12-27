@@ -1,0 +1,1790 @@
+{
+  "lesson": 24,
+  "title": "A day trip",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: A day trip: the boat, the island, let's go, at what time. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Båten. Øya",
+      "items": [
+        "i185",
+        "i186"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "En tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the boat\" in Norwegian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "God morgen. Båten",
+      "items": [
+        "i001",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Norwegian word for \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"the boat\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Let's look back at Norwegian. How do you say \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the boat + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, takk. Båten. Takk",
+      "items": [
+        "i002",
+        "i185",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gjerne... Båten",
+      "items": [
+        "i004",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Norwegian phrase for \"the island\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"the boat\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the island\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Earlier you learned \"it is cold\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Det er kaldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Norwegian, how do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Refresh your memory: \"the sun\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "sola",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + the island + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Vær så god. Øya. Ja",
+      "items": [
+        "i005",
+        "i186",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nei. Båten",
+      "items": [
+        "i007",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"let's go!\" in Norwegian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the island\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"let's go!\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "From the previous lessons: \"the rain\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Norwegian phrase for \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "From earlier lessons in Norwegian: how do you say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + let's go! + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Ha det. Nå går vi! Vann",
+      "items": [
+        "i008",
+        "i187",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Norwegian: how much is it? + the boat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hvor mye koster det? Båten",
+      "items": [
+        "i010",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Norwegian phrase for \"at what time?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"let's go!\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"at what time?\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you still remember how to say \"the wind\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Norwegian word for \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + at what time? + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "En. Når? Og",
+      "items": [
+        "i011",
+        "i188",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "A quick Norwegian review. Say \"it is raining\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "En te. Båten",
+      "items": [
+        "i013",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the port\" in Norwegian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"at what time?\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the port\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What was \"the weather is nice\" in Norwegian?",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Det er fint vær",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the port\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the port + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "For deg. Havnen. Litt",
+      "items": [
+        "i014",
+        "i189",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Let's look back at Norwegian. How do you say \"Monday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "mandag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "En til. Båten",
+      "items": [
+        "i016",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Norwegian, how do you say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Norwegian: \"a return ticket\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the port\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"a return ticket\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Earlier you learned \"Tuesday\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "tirsdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Norwegian phrase for \"a return ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + a return ticket + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Hva heter du? En tur-retur-billett. Jeg heter...",
+      "items": [
+        "i017",
+        "i190",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Refresh your memory: \"Wednesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"the island\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Norwegian, to say \"the beach\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"a return ticket\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Norwegian word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "From the previous lessons: \"Thursday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the beach\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + a return ticket.",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Hyggelig å møte deg. En tur-retur-billett",
+      "items": [
+        "i019",
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the beach + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Jeg. Stranden. Du",
+      "items": [
+        "i020",
+        "i191",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"let's go!\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the pier / quay\" in Norwegian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the beach\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Norwegian, how do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons in Norwegian: how do you say \"Friday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"the pier / quay\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Do you still remember how to say \"my wife\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "En venn. Stranden",
+      "items": [
+        "i022",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the pier / quay + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Her er. Brygga. Fru",
+      "items": [
+        "i023",
+        "i192",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"at what time?\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "A quick Norwegian review. Say \"my husband\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "min mann",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Norwegian phrase for \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Norwegian: where are you from? (informal) + the boat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Hvor kommer du fra? Båten",
+      "items": [
+        "i025",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + the island + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Jeg kommer fra... Øya. Jeg er...",
+      "items": [
+        "i026",
+        "i186",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "What was \"my children\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "barna mine",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Norwegian (male) + let's go!.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Nordmann. Nå går vi!",
+      "items": [
+        "i028",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + at what time? + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Engelsk. Når? Jeg bor i...",
+      "items": [
+        "i029",
+        "i188",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the port\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Oslo + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Oslo. Havnen",
+      "items": [
+        "i031",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Let's look back at Norwegian. How do you say \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "broren min",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + a return ticket + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "London. En tur-retur-billett. To",
+      "items": [
+        "i032",
+        "i190",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Stranden",
+      "items": [
+        "i034",
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the pier / quay + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Fire. Brygga. Fem",
+      "items": [
+        "i035",
+        "i192",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Earlier you learned \"the market\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "markedet",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "En euro. Båten",
+      "items": [
+        "i037",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"a return ticket\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + the island + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "En avis. Øya. Et frimerke",
+      "items": [
+        "i038",
+        "i186",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Refresh your memory: \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "epler",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Norwegian: that's all + let's go!.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Det er alt. Nå går vi!",
+      "items": [
+        "i040",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a cinnamon bun + at what time? + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "En skillingsbolle. Når? En croissant",
+      "items": [
+        "i041",
+        "i188",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: bread + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Brød. Havnen",
+      "items": [
+        "i043",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "From the previous lessons: \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "jordbær",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Norwegian word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + a return ticket + one / a (neuter).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Jeg tar... En tur-retur-billett. Et",
+      "items": [
+        "i044",
+        "i190",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Et bakverk. Stranden",
+      "items": [
+        "i046",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + the pier / quay + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Det er veldig godt. Brygga. Veldig godt",
+      "items": [
+        "i047",
+        "i192",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good evening + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "God kveld. Båten",
+      "items": [
+        "i049",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the boat\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "øya",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"let's go!\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Nå går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"at what time?\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Når?",
+      "items": [
+        "i188"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the port\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "havnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a return ticket\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en tur-retur-billett",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the beach\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the pier / quay\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "brygga",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"it is hot\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det er varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"it is cold\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det er kaldt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the sun\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sola",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the rain\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the sea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the wind\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"it is raining\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det regner",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the weather is nice\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det er fint vær",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Monday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mandag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Tuesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tirsdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Wednesday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Thursday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Friday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"my wife\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "min kone",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"my husband\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "min mann",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my children\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "barna mine",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my brother\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "broren min",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "markedet",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"apples\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "epler",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Excellent. Lesson 24 is done. Ready for the next one?",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1702 @@
+{
+  "lesson": 7,
+  "title": "Times of day",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Times of day: good morning, good evening, how are you, so-so. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Het gaat goed. En jij?",
+      "items": [
+        "i052",
+        "i054"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"good evening\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Goedenavond",
+      "items": [
+        "i001",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"good evening\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"good evening\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"a pastry\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + good evening + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Goedenavond. Dank u wel",
+      "items": [
+        "i002",
+        "i049",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Goedenavond",
+      "items": [
+        "i004",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"good night\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"good evening\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"good night\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"it is very good\".",
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"good night\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + good night + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Graag gedaan. Goedenacht. Ja",
+      "items": [
+        "i005",
+        "i050",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"very good\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nee. Goedenavond",
+      "items": [
+        "i007",
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"how are you? (informal)\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"good night\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"how are you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Dutch. How do you say \"a stroopwafel (Dutch waffle biscuit)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"how are you? (informal)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + how are you? (informal) + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "Tot ziens. Hoe gaat het? Water",
+      "items": [
+        "i008",
+        "i051",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Dutch: how much is it? + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoeveel kost het? Goedenavond",
+      "items": [
+        "i010",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"I'm well\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"a croissant\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"how are you? (informal)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Dutch word for \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"I'm well\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + I'm well + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "Één. Het gaat goed. En",
+      "items": [
+        "i011",
+        "i052",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Een thee. Goedenavond",
+      "items": [
+        "i013",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Dutch phrase for \"so-so\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"I'm well\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"so-so\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Dutch, how do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + so-so + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b038",
+      "target": "Voor u. Zo zo. Een beetje",
+      "items": [
+        "i014",
+        "i053",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Nog één. Goedenavond",
+      "items": [
+        "i016",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "You say \"and you? (informal)\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"good evening\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"so-so\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Dutch phrase for \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"and you? (informal)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From earlier lessons in Dutch: how do you say \"the (common gender)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + and you? (informal) + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Hoe heet u? En jij? Ik heet...",
+      "items": [
+        "i017",
+        "i054",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Do you still remember how to say \"a newspaper\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "een krant",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Here is the Dutch phrase for \"thank you very much\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"good night\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Dutch word for \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"thank you very much\" in Dutch?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b051",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"thank you very much\" in Dutch.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b052",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "A quick Dutch review. Say \"a stamp\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "een postzegel",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + and you? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Aangenaam. En jij?",
+      "items": [
+        "i019",
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + thank you very much + you (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b055",
+      "target": "Ik. Dank u wel heel erg. U",
+      "items": [
+        "i020",
+        "i055",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "For \"see you soon\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"how are you? (informal)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "In Dutch, how do you say \"thank you very much\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b058",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"see you soon\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"see you soon\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"that's all\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Dat is alles",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + thank you very much.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b062",
+      "target": "Een vriend. Dank u wel heel erg",
+      "items": [
+        "i022",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Let's look back at Dutch. How do you say \"two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "twee",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + see you soon + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Alstublieft. Tot binnenkort. Mevrouw",
+      "items": [
+        "i023",
+        "i056",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Dutch phrase for \"I'm well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"see you soon\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Dutch: where are you from? (informal) + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Waar komt u vandaan? Goedenavond",
+      "items": [
+        "i025",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Earlier you learned \"three\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "drie",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + good night + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b069",
+      "target": "Ik kom uit... Goedenacht. Ik ben...",
+      "items": [
+        "i026",
+        "i050",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Dutch (male) + how are you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Nederlands. Hoe gaat het?",
+      "items": [
+        "i028",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + I'm well + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Engels. Het gaat goed. Ik woon in...",
+      "items": [
+        "i029",
+        "i052",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Amsterdam + so-so.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Amsterdam. Zo zo",
+      "items": [
+        "i031",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"so-so\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Refresh your memory: \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + and you? (informal) + four.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Londen. En jij? Vier",
+      "items": [
+        "i032",
+        "i054",
+        "i035"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: five + thank you very much.",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Vijf. Dank u wel heel erg",
+      "items": [
+        "i036",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: one euro + see you soon + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Één euro. Tot binnenkort. Goedemorgen",
+      "items": [
+        "i037",
+        "i056",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"a little\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: a coffee, please + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Een koffie, alstublieft. Goedenavond",
+      "items": [
+        "i002",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Dutch word for \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: thank you + good night + I would like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b081",
+      "target": "Dank u wel. Goedenacht. Ik wil graag...",
+      "items": [
+        "i003",
+        "i050",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Dutch: you're welcome / here you are + how are you? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Graag gedaan. Hoe gaat het?",
+      "items": [
+        "i005",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From earlier lessons in Dutch: how do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: yes + I'm well + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Ja. Het gaat goed. Nee",
+      "items": [
+        "i006",
+        "i052",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: goodbye + so-so.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Tot ziens. Zo zo",
+      "items": [
+        "i008",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: some water + and you? (informal) + how much is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Water. En jij? Hoeveel kost het?",
+      "items": [
+        "i009",
+        "i054",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"thank you very much\" in Dutch?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Do you still remember how to say \"some water\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: one + thank you very much.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Één. Dank u wel heel erg",
+      "items": [
+        "i011",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: and + see you soon + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "En. Tot binnenkort. Een thee",
+      "items": [
+        "i012",
+        "i056",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: what is your name? (polite) + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Hoe heet u? Goedenavond",
+      "items": [
+        "i017",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: my name is... + good night + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Ik heet... Goedenacht. Aangenaam",
+      "items": [
+        "i018",
+        "i050",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: I / me + how are you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Ik. Hoe gaat het?",
+      "items": [
+        "i020",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"good evening\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"good night\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"how are you? (informal)\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'm well\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"and you? (informal)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"thank you very much\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a pastry\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een gebakje",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"it is very good\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het is heel lekker",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"very good\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Heel lekker",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a stroopwafel (Dutch waffle biscuit)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a croissant\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"bread\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"I'll take...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the (common gender)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a newspaper\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een krant",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a stamp\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een postzegel",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"that's all\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dat is alles",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"two\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "twee",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "drie",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 7. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

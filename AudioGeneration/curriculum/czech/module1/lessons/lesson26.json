@@ -1,0 +1,1804 @@
+{
+  "lesson": 26,
+  "title": "Feeling unwell",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Feeling unwell: I am tired, my head hurts, the pharmacy. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Lék. Lékař",
+      "items": [
+        "i204",
+        "i205"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Potřebuji... Odpočinek",
+      "items": [
+        "i206",
+        "i207"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"I am tired (male)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Jsem unavený",
+      "items": [
+        "i001",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"I am tired (male)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"I am tired (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"the fitting room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + I am tired (male) + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Jsem unavený. Děkuji",
+      "items": [
+        "i002",
+        "i201",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "What was \"a gift\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"I have a headache\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Try to say: I would like... + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Chtěl bych... Jsem unavený",
+      "items": [
+        "i004",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "How would you express \"I am tired (male)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "How do you say \"I have a headache\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + I have a headache + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Bolí mě hlava. Ano",
+      "items": [
+        "i005",
+        "i202",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat in Czech: \"the pharmacy\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Earlier you learned \"small (masculine)\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"I have a headache\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"the pharmacy\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Tell me \"the pharmacy\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Refresh your memory: \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: no + I have a headache.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Ne. Bolí mě hlava",
+      "items": [
+        "i007",
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + the pharmacy + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Lékárna. Voda",
+      "items": [
+        "i008",
+        "i203",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"a medicine\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "In Czech, how do you say \"the pharmacy\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"a medicine\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "From the previous lessons: \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is \"a medicine\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "From earlier lessons in Czech: how do you say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: how much is it? + the pharmacy.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Kolik to stojí? Lékárna",
+      "items": [
+        "i010",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Czech: one + a medicine + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Lék. A",
+      "items": [
+        "i011",
+        "i204",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To express \"the doctor\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Give me the Czech phrase for \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"the doctor\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Do you still remember how to say \"the size\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "How do you say \"the doctor\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "A quick Czech review. Say \"the beach\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "pláž",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: a tea + a medicine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Čaj. Lék",
+      "items": [
+        "i013",
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Now put these together: for you (polite) + the doctor + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Pro vás. Lékař. Trochu",
+      "items": [
+        "i014",
+        "i205",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "The Czech phrase for \"I need...\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Czech word for \"I am tired (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Do you remember how to say \"the doctor\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"I need...\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"I need...\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "What was \"the pier / quay\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Let's look back at Czech. How do you say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "loď",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: one more + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Ještě jeden. Lékař",
+      "items": [
+        "i016",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "You say \"rest\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "nek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "činek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "počinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Czech, how do you say \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Can you say \"I need...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"rest\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Czech phrase for \"rest\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Earlier you learned \"the island\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "ostrov",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Refresh your memory: \"let's go!\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Jdeme!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: what is your name? (polite) + the doctor + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b056",
+      "target": "Jak se jmenujete? Lékař. Jmenuji se...",
+      "items": [
+        "i017",
+        "i205",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "How would you express \"the pharmacy\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Here is the Czech phrase for \"I'm not well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "How do you say \"rest\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Czech word for \"I'm not well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "From the previous lessons: \"the bathroom\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you remember how to say \"I'm not well\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "From earlier lessons in Czech: how do you say \"available / free (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: nice to meet you + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Těší mě. Lékař",
+      "items": [
+        "i019",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Say \"a medicine\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you still remember how to say \"a room\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: I / me + I need... + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Já. Potřebuji... Vy",
+      "items": [
+        "i020",
+        "i206",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Tell me \"I'm not well\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: a friend (male) + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Přítel. Odpočinek",
+      "items": [
+        "i022",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "A quick Czech review. Say \"the key\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: here is + I'm not well + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Tady je. Není mi dobře. Paní",
+      "items": [
+        "i023",
+        "i208",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: where are you from? (informal) + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Odkud jsi? Jsem unavený",
+      "items": [
+        "i025",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "In Czech, how do you say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "What was \"do you have...? (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Máte...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Say it in Czech: I am from... + I have a headache + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "Jsem z... Bolí mě hlava. Jsem...",
+      "items": [
+        "i026",
+        "i202",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Czech (male) + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Čech. Lékárna",
+      "items": [
+        "i028",
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now put these together: English + a medicine + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Angličtina. Lék. Bydlím v...",
+      "items": [
+        "i029",
+        "i204",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Let's look back at Czech. How do you say \"a reservation\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "rezervace",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: Prague + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Praha. Lékař",
+      "items": [
+        "i031",
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: London + I need... + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Londýn. Potřebuji... Dva",
+      "items": [
+        "i032",
+        "i206",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Can you say \"I need...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Earlier you learned \"a table for two\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "stůl pro dva",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Try to say: three + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Tři. Odpočinek",
+      "items": [
+        "i034",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: four + I'm not well + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Čtyři. Není mi dobře. Pět",
+      "items": [
+        "i035",
+        "i208",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: one euro + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Jedno euro. Jsem unavený",
+      "items": [
+        "i037",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Refresh your memory: \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Ne",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a newspaper + I have a headache + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Noviny. Bolí mě hlava. Známka",
+      "items": [
+        "i038",
+        "i202",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: that's all + the pharmacy.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "To je vše. Lékárna",
+      "items": [
+        "i040",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What is \"rest\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "From the previous lessons: \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Na shledanou",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + a medicine + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Koláč. Lék. Croissant",
+      "items": [
+        "i041",
+        "i204",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: bread + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Chléb. Lékař",
+      "items": [
+        "i043",
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: I'll take... + I need... + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Vezmu si... Potřebuji... Jedna",
+      "items": [
+        "i044",
+        "i206",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: a pastry + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Zákusek. Odpočinek",
+      "items": [
+        "i046",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I am tired (male)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jsem unavený",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"I have a headache\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bolí mě hlava",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the pharmacy\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "lékárna",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a medicine\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "lék",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the doctor\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "lékař",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"I need...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Potřebuji...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"rest\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "odpočinek",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"I'm not well\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Není mi dobře",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the fitting room\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a gift\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"big\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"small (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"red (masculine)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"too expensive\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'll take it\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the size\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the beach\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pláž",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the pier / quay\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the boat\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "loď",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ostrov",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"let's go!\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jdeme!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the bathroom\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "koupelna",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"available / free (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "volný",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"a room\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pokoj",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the key\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "klíč",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"do you have...? (polite)\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Máte...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"a reservation\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rezervace",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Nice work. You have finished lesson 26. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

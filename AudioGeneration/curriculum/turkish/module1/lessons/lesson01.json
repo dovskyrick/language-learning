@@ -1,0 +1,1596 @@
+{
+  "lesson": 1,
+  "title": "Arriving at a café in Istanbul",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Arriving at a café in Istanbul: greeting the waiter and asking for a coffee. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bir kahve, lütfen. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i003"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "İstiyorum... Bir kahve, lütfen",
+      "items": [
+        "i004",
+        "i002"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Rica ederim. Evet",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"hello / good morning\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "The Turkish phrase for \"a coffee, please\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b004",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"hello / good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"hello / good morning\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Say \"a coffee, please\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Tell me \"a coffee, please\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: hello / good morning + a coffee, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Günaydın. Bir kahve, lütfen",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Now a new sentence: hello / good morning + a coffee, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "target": "Günaydın. Bir kahve, lütfen",
+      "items": [
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "You say \"thank you\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b011",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b011",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Turkish, how do you say \"hello / good morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Can you say \"thank you\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What is \"a coffee, please\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Give me the Turkish phrase for \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Build a phrase: thank you + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Teşekkür ederim. Günaydın",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Combine these ideas: thank you + hello / good morning + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b017",
+      "target": "Teşekkür ederim. Günaydın. Bir kahve, lütfen",
+      "items": [
+        "i003",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is the Turkish phrase for \"I would like...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Say it in Turkish: I would like... + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "İstiyorum... Günaydın",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How would you express \"I would like...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How do you say \"thank you\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Turkish word for \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: I would like... + a coffee, please + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "İstiyorum... Bir kahve, lütfen. Teşekkür ederim",
+      "items": [
+        "i004",
+        "i002",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now put these together: I would like... + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "İstiyorum... Teşekkür ederim",
+      "items": [
+        "i004",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "For \"you're welcome / here you are\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you remember how to say \"I would like...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"you're welcome / here you are\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Try this combination: you're welcome / here you are + thank you + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b028",
+      "target": "Rica ederim. Teşekkür ederim. İstiyorum...",
+      "items": [
+        "i005",
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Tell me \"you're welcome / here you are\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now build a new sentence: you're welcome / here you are + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Rica ederim. İstiyorum...",
+      "items": [
+        "i005",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Try to say: you're welcome / here you are + a coffee, please + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b031",
+      "target": "Rica ederim. Bir kahve, lütfen. Günaydın",
+      "items": [
+        "i005",
+        "i002",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Listen in Turkish: \"yes\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b032",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b032",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "In Turkish, how do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Can you say \"yes\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Put it together: yes + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Evet. Rica ederim",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "What is \"yes\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Now a new sentence: yes + you're welcome / here you are + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b037",
+      "target": "Evet. Rica ederim. Bir kahve, lütfen",
+      "items": [
+        "i006",
+        "i005",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Build a phrase: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Evet. Günaydın",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "In Turkish, to say \"no\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b039",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b039",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Give me the Turkish phrase for \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "How would you express \"yes\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How do you say \"no\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What's the Turkish word for \"a coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Do you remember how to say \"no\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Combine these ideas: no + yes + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "Hayır. Evet. Teşekkür ederim",
+      "items": [
+        "i007",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Say it in Turkish: no + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Hayır. Günaydın",
+      "items": [
+        "i007",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Here is how to say \"goodbye\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b047",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b047",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"no\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Tell me \"thank you\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Turkish, how do you say \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Can you say \"goodbye\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Make a new sentence with: goodbye + no + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "Hoşça kalın. Hayır. Evet",
+      "items": [
+        "i008",
+        "i007",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Now put these together: goodbye + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Hoşça kalın. Günaydın",
+      "items": [
+        "i008",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Try this combination: goodbye + a coffee, please + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b054",
+      "target": "Hoşça kalın. Bir kahve, lütfen. Hayır",
+      "items": [
+        "i008",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: goodbye + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Hoşça kalın. Teşekkür ederim",
+      "items": [
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "What is \"I would like...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Give me the Turkish phrase for \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Try to say: no + I would like... + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "target": "Hayır. İstiyorum... Hoşça kalın",
+      "items": [
+        "i007",
+        "i004",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Put it together: you're welcome / here you are + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Rica ederim. Evet",
+      "items": [
+        "i005",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Now a new sentence: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Hayır. Evet. Hoşça kalın",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Build a phrase: you're welcome / here you are + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Rica ederim. Hayır",
+      "items": [
+        "i005",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Combine these ideas: goodbye + I would like... + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Hoşça kalın. İstiyorum... Rica ederim",
+      "items": [
+        "i008",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How would you express \"you're welcome / here you are\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Say it in Turkish: yes + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Evet. Günaydın",
+      "items": [
+        "i006",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Make a new sentence with: no + a coffee, please + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Hayır. Bir kahve, lütfen. Hoşça kalın",
+      "items": [
+        "i007",
+        "i002",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now put these together: thank you + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Teşekkür ederim. İstiyorum...",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Try this combination: yes + I would like... + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Evet. İstiyorum... Hayır",
+      "items": [
+        "i006",
+        "i004",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now build a new sentence: goodbye + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Hoşça kalın. Rica ederim",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Try to say: a coffee, please + yes + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b069",
+      "target": "Bir kahve, lütfen. Evet. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"yes\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Put it together: no + goodbye.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Hayır. Hoşça kalın",
+      "items": [
+        "i007",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now a new sentence: a coffee, please + goodbye + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Bir kahve, lütfen. Hoşça kalın. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i008",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Build a phrase: I would like... + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "İstiyorum... Günaydın",
+      "items": [
+        "i004",
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Combine these ideas: you're welcome / here you are + a coffee, please + no.",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Rica ederim. Bir kahve, lütfen. Hayır",
+      "items": [
+        "i005",
+        "i002",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Say it in Turkish: thank you + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Teşekkür ederim. İstiyorum...",
+      "items": [
+        "i003",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "What's the Turkish word for \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Make a new sentence with: you're welcome / here you are + I would like... + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Rica ederim. İstiyorum... Evet",
+      "items": [
+        "i005",
+        "i004",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: goodbye + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Hoşça kalın. Rica ederim",
+      "items": [
+        "i008",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: hello / good morning + yes + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Günaydın. Evet. Bir kahve, lütfen",
+      "items": [
+        "i001",
+        "i006",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: thank you + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Teşekkür ederim. Hayır",
+      "items": [
+        "i003",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: goodbye + hello / good morning + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Hoşça kalın. Günaydın. Bir kahve, lütfen",
+      "items": [
+        "i008",
+        "i001",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: thank you + hello / good morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Teşekkür ederim. Günaydın",
+      "items": [
+        "i003",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Do you remember how to say \"goodbye\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: I would like... + a coffee, please + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "İstiyorum... Bir kahve, lütfen. Rica ederim",
+      "items": [
+        "i004",
+        "i002",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: yes + thank you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Evet. Teşekkür ederim",
+      "items": [
+        "i006",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: no + I would like... + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hayır. İstiyorum... Rica ederim",
+      "items": [
+        "i007",
+        "i004",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Say it in Turkish: yes + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Evet. Rica ederim",
+      "items": [
+        "i006",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Make a new sentence with: no + yes + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Hayır. Evet. Hoşça kalın",
+      "items": [
+        "i007",
+        "i006",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now put these together: hello / good morning + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Günaydın. Hayır",
+      "items": [
+        "i001",
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b090",
+      "say": "Someone asks for this: \"hello / good morning\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "You hear: \"a coffee, please\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "The other person wants this: \"thank you\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "They say: \"I would like...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Listen to the cue: \"you're welcome / here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Your partner says: \"yes\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "They ask for \"no\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "The other person says: \"goodbye\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again with the voice: \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Günaydın",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "One more repetition: \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Bir kahve, lütfen",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Once more: \"thank you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Again, please: \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "One more time: \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Let's hear it again: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Repeat the answer: \"no\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Say it once more: \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "That is the end of lesson 1. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

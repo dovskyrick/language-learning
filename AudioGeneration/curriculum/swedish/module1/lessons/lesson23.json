@@ -1,0 +1,1731 @@
+{
+  "lesson": 23,
+  "title": "Weather",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Weather: hot, cold, sun, rain, the sea. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Solen. Regnet",
+      "items": [
+        "i179",
+        "i180"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Havet. Vinden",
+      "items": [
+        "i181",
+        "i182"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"it is hot\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Det är varmt",
+      "items": [
+        "i001",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"it is hot\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"Saturday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "lördag",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + it is hot + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. Det är varmt. Tack",
+      "items": [
+        "i002",
+        "i177",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + it is hot.",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Det är varmt",
+      "items": [
+        "i004",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"it is cold\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"it is hot\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"it is cold\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"Sunday\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "söndag",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"it is cold\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Swedish review. Say \"the weekend\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "helgen",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + it is cold + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Varsågod. Det är kallt. Ja",
+      "items": [
+        "i005",
+        "i178",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + it is hot.",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. Det är varmt",
+      "items": [
+        "i007",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"the sun\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"it is cold\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"the sun\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"Monday\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "måndag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"the sun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Swedish. How do you say \"Tuesday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "tisdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + the sun + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hej då. Solen. Vatten",
+      "items": [
+        "i008",
+        "i179",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Swedish: how much is it? + it is hot.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hur mycket kostar det? Det är varmt",
+      "items": [
+        "i010",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Swedish phrase for \"the rain\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"the sun\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"the rain\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"Wednesday\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Swedish word for \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + the rain + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "En. Regnet. Och",
+      "items": [
+        "i011",
+        "i180",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"Thursday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "Ett te. Det är varmt",
+      "items": [
+        "i013",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the sea\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"the rain\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the sea\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"Friday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the sea\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the sea + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "För er. Havet. Lite",
+      "items": [
+        "i014",
+        "i181",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Swedish: how do you say \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "en hiss",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "En till. Det är varmt",
+      "items": [
+        "i016",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Swedish, how do you say \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Swedish: \"the wind\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the sea\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"the wind\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the bathroom\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "badrummet",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Swedish phrase for \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + the wind + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b048",
+      "target": "Vad heter ni? Vinden. Jag heter...",
+      "items": [
+        "i017",
+        "i182",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Swedish review. Say \"available / free (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "ledig",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"it is cold\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "In Swedish, to say \"it is raining\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"the wind\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Swedish word for \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a room\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "ett rum",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"it is raining\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + the wind.",
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "target": "Trevligt att träffas. Vinden",
+      "items": [
+        "i019",
+        "i182"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + it is raining + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Jag. Det regnar. Ni",
+      "items": [
+        "i020",
+        "i183",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"the sun\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the weather is nice\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"it is raining\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Swedish, how do you say \"the weather is nice\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Swedish. How do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "nyckeln",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"the weather is nice\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"in Swedish\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "på svenska",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + it is raining.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "En vän. Det regnar",
+      "items": [
+        "i022",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the weather is nice + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b066",
+      "target": "Här är. Det är fint väder. Fru",
+      "items": [
+        "i023",
+        "i184",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"the rain\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Jag förstår",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Swedish phrase for \"the weather is nice\".",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Swedish: where are you from? (informal) + it is hot.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Var kommer du ifrån? Det är varmt",
+      "items": [
+        "i025",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + it is cold + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Jag kommer från... Det är kallt. Jag är...",
+      "items": [
+        "i026",
+        "i178",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"a word\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "ett ord",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Swedish (male) + the sun.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Svensk. Solen",
+      "items": [
+        "i028",
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + the rain + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Engelska. Regnet. Jag bor i...",
+      "items": [
+        "i029",
+        "i180",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the sea\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Stockholm + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Stockholm. Havet",
+      "items": [
+        "i031",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Swedish: how do you say \"do you speak Swedish?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Talar du svenska?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + the wind + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "London. Vinden. Två",
+      "items": [
+        "i032",
+        "i182",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + it is raining.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Det regnar",
+      "items": [
+        "i034",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the weather is nice + five.",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Fyra. Det är fint väder. Fem",
+      "items": [
+        "i035",
+        "i184",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"zero\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "noll",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "En euro. Det är varmt",
+      "items": [
+        "i037",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"the wind\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + it is cold + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "En tidning. Det är kallt. Ett frimärke",
+      "items": [
+        "i038",
+        "i178",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Swedish review. Say \"my phone number\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "mitt telefonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Swedish: that's all + the sun.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Det är allt. Solen",
+      "items": [
+        "i040",
+        "i179"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a cinnamon bun + the rain + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "En kanelbulle. Regnet. En croissant",
+      "items": [
+        "i041",
+        "i180",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: bread + the sea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Bröd. Havet",
+      "items": [
+        "i043",
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"what is your number? (polite)\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Vad är ert nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Swedish word for \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + the wind + one / a (neuter).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Jag tar... Vinden. Ett",
+      "items": [
+        "i044",
+        "i182",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + it is raining.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "En bakelse. Det regnar",
+      "items": [
+        "i046",
+        "i183"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + the weather is nice + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "Det är mycket gott. Det är fint väder. Mycket gott",
+      "items": [
+        "i047",
+        "i184",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good evening + it is hot.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b094",
+      "target": "God kväll. Det är varmt",
+      "items": [
+        "i049",
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is hot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is cold\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the sun\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the rain\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the sea\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"it is raining\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the weather is nice\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Saturday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "lördag",
+      "items": [
+        "i174"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Sunday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "söndag",
+      "items": [
+        "i175"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the weekend\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "helgen",
+      "items": [
+        "i176"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"Monday\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "måndag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Tuesday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tisdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"Wednesday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"Thursday\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"Friday\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a lift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en hiss",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the bathroom\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "badrummet",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"available / free (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ledig",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a room\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ett rum",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the key\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nyckeln",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"in Swedish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "på svenska",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"I understand\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jag förstår",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 23. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1612 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Water",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Een thee. Voor u",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Één",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"some water\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Water",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"some water\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"some water\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Try to say: a coffee, please + some water + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b007",
+      "target": "Een koffie, alstublieft. Water. Dank u wel",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Do you still remember how to say \"no\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Nee",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Water",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"how much is it?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"some water\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "Now a new sentence: you're welcome / here you are + how much is it? + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b013",
+      "target": "Graag gedaan. Hoeveel kost het? Ja",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"how much is it?\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "Build a phrase: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Tot ziens. Water",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Goedemorgen. Hoeveel kost het? Een koffie, alstublieft",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "This is how you say \"one\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "What is \"how much is it?\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Give me the Dutch phrase for \"one\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "A quick Dutch review. Say \"goodbye\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Tot ziens",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"one\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Say it in Dutch: thank you + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "Dank u wel. Water",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b023",
+      "target": "Ik wil graag... Hoeveel kost het? Graag gedaan",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "To express \"and\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Ja. Water",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"one\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Dutch word for \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Do you remember how to say \"and\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"hello / good morning\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Goedemorgen",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try this combination: no + how much is it? + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b030",
+      "target": "Nee. Hoeveel kost het? Een koffie, alstublieft",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "The Dutch phrase for \"a tea\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Een thee. Water",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say \"and\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Tell me \"a tea\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "In Dutch, how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try to say: thank you + how much is it? + I would like....",
+      "pause": 8
+    },
+    {
+      "beat": "b036",
+      "target": "Dank u wel. Hoeveel kost het? Ik wil graag...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b037",
+      "say": "Put it together: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Graag gedaan. Één",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "You say \"for you (polite)\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"a tea\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What is \"some water\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Dutch phrase for \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"for you (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Let's look back at Dutch. How do you say \"a coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Een koffie, alstublieft",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Now a new sentence: yes + how much is it? + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b044",
+      "target": "Ja. Hoeveel kost het? Nee",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Build a phrase: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Tot ziens. Één",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Here is the Dutch phrase for \"a little\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How do you say \"for you (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "What's the Dutch word for \"how much is it?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"a little\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"a little\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Earlier you learned \"thank you\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Dank u wel",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Combine these ideas: hello / good morning + how much is it? + I would like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b052",
+      "target": "Goedemorgen. Hoeveel kost het? Ik wil graag...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Say it in Dutch: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Graag gedaan. Één",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "For \"one more\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Tell me \"a little\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "In Dutch, how do you say \"one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"one more\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"one more\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Refresh your memory: \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Ik wil graag...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Make a new sentence with: yes + how much is it? + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "Ja. Hoeveel kost het? Nee",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Now put these together: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Tot ziens. Één",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Try this combination: one more + and + hello / good morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Nog één. En. Goedemorgen",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Give me the Dutch phrase for \"and\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "How would you express \"one more\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Now build a new sentence: a coffee, please + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Een koffie, alstublieft. Een thee",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Try to say: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b066",
+      "target": "Dank u wel. Voor u. Graag gedaan",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Ja. Een beetje",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Graag gedaan",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: no + one more + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Nee. Nog één. Tot ziens",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "How do you say \"a tea\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Goedemorgen. Water",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: a coffee, please + how much is it? + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b072",
+      "target": "Een koffie, alstublieft. Hoeveel kost het? Dank u wel",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Dutch: I would like... + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Ik wil graag... Één",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Ja. En. Nee",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: goodbye + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Tot ziens. Een thee",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: for you (polite) + a little + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Voor u. Een beetje. Goedemorgen",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "What's the Dutch word for \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "From earlier lessons in Dutch: how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: a coffee, please + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Een koffie, alstublieft. Een beetje",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: thank you + one more + I would like....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b080",
+      "target": "Dank u wel. Nog één. Ik wil graag...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: you're welcome / here you are + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Graag gedaan. Water",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: no + how much is it? + goodbye.",
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "target": "Nee. Hoeveel kost het? Tot ziens",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Goedemorgen. Één",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Do you remember how to say \"a little\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: a coffee, please + and + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b085",
+      "target": "Een koffie, alstublieft. En. Dank u wel",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Dutch: I would like... + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Ik wil graag... Een thee",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Graag gedaan. Voor u. Ja",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Nee. Een beetje",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Try this combination: goodbye + one more + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Tot ziens. Nog één. Goedemorgen",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: a coffee, please + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Een koffie, alstublieft. Water",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Say \"one more\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"some water\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "water",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"how much is it?\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Hoeveel kost het?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"one\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "één",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"and\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "en",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"for you (polite)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"a little\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "nog één",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"no\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Nee",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"goodbye\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Tot ziens",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"hello / good morning\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Goedemorgen",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"a coffee, please\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Een koffie, alstublieft",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Dank u wel",
+      "items": [
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"I would like...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ik wil graag...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"you're welcome / here you are\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Graag gedaan",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"yes\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "That is the end of lesson 2. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1756 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Gdzie jest...? Hotel",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Gdzie jest...? Przystanek autobusowy",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Gdzie jest...? Plac",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"where is...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Gdzie jest...?",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"where is...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"where is...\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Dobry wieczór",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + where is... + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Gdzie jest...? Dziękuję",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Gdzie jest...?",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"the hotel\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"where is...\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"good night\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Dobranoc",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the hotel\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try to say: you're welcome / here you are + the hotel + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Proszę. Hotel. Tak",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Polish review. Say \"how are you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Jak się masz?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Gdzie jest...?",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"the bus stop\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the hotel\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"I'm well\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Mam się dobrze",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"the bus stop\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: goodbye + the bus stop + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Do widzenia. Przystanek autobusowy. Woda",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: how much is it? + where is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Ile to kosztuje? Gdzie jest...?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Polish: \"the square\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Polish. How do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Tak sobie",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"the bus stop\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"the square\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Combine these ideas: one + the square + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Jeden. Plac. I",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"and you? (informal)\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Polish: a tea + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Herbata. Gdzie jest...?",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"here\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"the square\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"here\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Dziękuję bardzo",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Polish, how do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Make a new sentence with: for you (polite) + here + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Dla pana. Tutaj. Trochę",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: one more + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Jeszcze jeden. Gdzie jest...?",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "To express \"there\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"where is...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"here\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Polish phrase for \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"there\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"see you soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Do zobaczenia wkrótce",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Try this combination: what is your name? (polite) + there + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Jak się pan nazywa? Tam. Nazywam się...",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Polish: how do you say \"a pączek (Polish doughnut)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "The Polish phrase for \"straight ahead\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"the hotel\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Polish word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"straight ahead\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"straight ahead\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"a croissant\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + there.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Miło mi. Tam",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + straight ahead + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Ja. Prosto. Pan",
+      "items": [
+        "i020",
+        "i063",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "You say \"excuse me (polite)\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"the bus stop\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Polish, how do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"excuse me (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"excuse me (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Polish review. Say \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend (male) + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Przyjaciel. Prosto",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"I'll take...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Oto. Przepraszam. Pani",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Polish phrase for \"the square\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"excuse me (polite)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Build a phrase: where are you from? (informal) + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Skąd jesteś? Gdzie jest...?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Polish. How do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Combine these ideas: I am from... + the hotel + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Jestem z... Hotel. Jestem...",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Polish: Polish (male) + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Polak. Przystanek autobusowy",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: English + the square + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Angielski. Plac. Mieszkam w...",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now put these together: Warsaw + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Warszawa. Tutaj",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"here\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"what is your name? (polite)\" in Polish. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Jak się pan nazywa?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Try this combination: London + there + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londyn. Tam. Dwa",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: three + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Trzy. Prosto",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Try to say: four + excuse me (polite) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Cztery. Przepraszam. Pięć",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Nazywam się...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: one euro + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Jedno euro. Gdzie jest...?",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Polish word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: a newspaper + the hotel + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Gazeta. Hotel. Znaczek",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: that's all + the bus stop.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "To wszystko. Przystanek autobusowy",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"nice to meet you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Miło mi",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a pastry + the square + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Ciastko. Plac. To jest bardzo dobre",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Say it in Polish: very good + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Bardzo dobre. Tutaj",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Make a new sentence with: hello / good morning + there + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Dzień dobry. Tam. Kawa, proszę",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"straight ahead\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Polish: how do you say \"I / me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "ja",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now put these together: thank you + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Dziękuję. Prosto",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Try this combination: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chciałbym... Przepraszam. Proszę",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Tak. Gdzie jest...?",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: no + the hotel + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Nie. Hotel. Do widzenia",
+      "items": [
+        "i007",
+        "i058",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: some water + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Woda. Przystanek autobusowy",
+      "items": [
+        "i009",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the hotel\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the bus stop\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the square\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"here\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"straight ahead\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"excuse me (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobry wieczór",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"good night\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobranoc",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"how are you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jak się masz?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'm well\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mam się dobrze",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"so-so\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tak sobie",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"thank you very much\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dziękuję bardzo",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"see you soon\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Do zobaczenia wkrótce",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a pączek (Polish doughnut)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a croissant\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"bread\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'll take...\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"one / a (feminine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"what is your name? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jak się pan nazywa?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"my name is...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nazywam się...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"nice to meet you\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Miło mi",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I / me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ja",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 8. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

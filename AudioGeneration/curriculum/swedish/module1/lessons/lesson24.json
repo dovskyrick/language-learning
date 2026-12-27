@@ -1,0 +1,1751 @@
+{
+  "lesson": 24,
+  "title": "A day trip",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: A day trip: the boat, the island, let's go, at what time. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Båten. Ön",
+      "items": [
+        "i185",
+        "i186"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "En tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"the boat\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Båten",
+      "items": [
+        "i001",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"the boat\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"it is hot\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + the boat + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. Båten. Tack",
+      "items": [
+        "i002",
+        "i185",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + the boat.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Båten",
+      "items": [
+        "i004",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"the island\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"the boat\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"the island\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it is cold\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Swedish review. Say \"the sun\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + the island + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Varsågod. Ön. Ja",
+      "items": [
+        "i005",
+        "i186",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. Båten",
+      "items": [
+        "i007",
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"let's go!\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"the island\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"let's go!\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the rain\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Swedish. How do you say \"the sea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + let's go! + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Hej då. Nu går vi! Vatten",
+      "items": [
+        "i008",
+        "i187",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Swedish: how much is it? + the boat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hur mycket kostar det? Båten",
+      "items": [
+        "i010",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Swedish phrase for \"at what time?\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"let's go!\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"at what time?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"the wind\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Swedish word for \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + at what time? + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "En. Vid vilken tid? Och",
+      "items": [
+        "i011",
+        "i188",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"it is raining\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Ett te. Båten",
+      "items": [
+        "i013",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the port\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"at what time?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"the port\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"the weather is nice\".",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"the port\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the port + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "För er. Hamnen. Lite",
+      "items": [
+        "i014",
+        "i189",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Swedish: how do you say \"Monday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "måndag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "En till. Båten",
+      "items": [
+        "i016",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Swedish, how do you say \"the boat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Swedish: \"a return ticket\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"the port\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"a return ticket\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"Tuesday\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "tisdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Swedish phrase for \"a return ticket\".",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + a return ticket + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Vad heter ni? En tur- och returbiljett. Jag heter...",
+      "items": [
+        "i017",
+        "i190",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Swedish review. Say \"Wednesday\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"the island\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Swedish, to say \"the beach\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"a return ticket\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Swedish word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"Thursday\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"the beach\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + a return ticket.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Trevligt att träffas. En tur- och returbiljett",
+      "items": [
+        "i019",
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the beach + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Jag. Stranden. Ni",
+      "items": [
+        "i020",
+        "i191",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"let's go!\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"the pier / quay\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"the beach\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Swedish, how do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Swedish. How do you say \"Friday\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"the pier / quay\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"my wife\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "min fru",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "En vän. Stranden",
+      "items": [
+        "i022",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the pier / quay + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Här är. Bryggan. Fru",
+      "items": [
+        "i023",
+        "i192",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "What is \"at what time?\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "min man",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Swedish phrase for \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Swedish: where are you from? (informal) + the boat.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Var kommer du ifrån? Båten",
+      "items": [
+        "i025",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + the island + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Jag kommer från... Ön. Jag är...",
+      "items": [
+        "i026",
+        "i186",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"my children\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "mina barn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Swedish (male) + let's go!.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Svensk. Nu går vi!",
+      "items": [
+        "i028",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + at what time? + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Engelska. Vid vilken tid? Jag bor i...",
+      "items": [
+        "i029",
+        "i188",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How would you express \"the port\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Stockholm + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Stockholm. Hamnen",
+      "items": [
+        "i031",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Swedish: how do you say \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "min bror",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + a return ticket + two.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "London. En tur- och returbiljett. Två",
+      "items": [
+        "i032",
+        "i190",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tre. Stranden",
+      "items": [
+        "i034",
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the pier / quay + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Fyra. Bryggan. Fem",
+      "items": [
+        "i035",
+        "i192",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"the market\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "marknaden",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "En euro. Båten",
+      "items": [
+        "i037",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "How do you say \"a return ticket\" in Swedish?",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + the island + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "En tidning. Ön. Ett frimärke",
+      "items": [
+        "i038",
+        "i186",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Swedish review. Say \"apples\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "äpplen",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Swedish: that's all + let's go!.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Det är allt. Nu går vi!",
+      "items": [
+        "i040",
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a cinnamon bun + at what time? + a croissant.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b087",
+      "target": "En kanelbulle. Vid vilken tid? En croissant",
+      "items": [
+        "i041",
+        "i188",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: bread + the port.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Bröd. Hamnen",
+      "items": [
+        "i043",
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"strawberries\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "jordgubbar",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Swedish word for \"the beach\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + a return ticket + one / a (neuter).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b091",
+      "target": "Jag tar... En tur- och returbiljett. Ett",
+      "items": [
+        "i044",
+        "i190",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + the beach.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "En bakelse. Stranden",
+      "items": [
+        "i046",
+        "i191"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + the pier / quay + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Det är mycket gott. Bryggan. Mycket gott",
+      "items": [
+        "i047",
+        "i192",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good evening + the boat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "God kväll. Båten",
+      "items": [
+        "i049",
+        "i185"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "båten",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the island\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ön",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"let's go!\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Nu går vi!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"at what time?\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Vid vilken tid?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the port\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hamnen",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a return ticket\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "en tur- och returbiljett",
+      "items": [
+        "i190"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the beach\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stranden",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the pier / quay\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bryggan",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"it is hot\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det är varmt",
+      "items": [
+        "i177"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"it is cold\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det är kallt",
+      "items": [
+        "i178"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the sun\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "solen",
+      "items": [
+        "i179"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the rain\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "regnet",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the sea\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "havet",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the wind\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "vinden",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"it is raining\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det regnar",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the weather is nice\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Det är fint väder",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"Monday\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "måndag",
+      "items": [
+        "i169"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"Tuesday\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tisdag",
+      "items": [
+        "i170"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"Wednesday\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "onsdag",
+      "items": [
+        "i171"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"Thursday\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "torsdag",
+      "items": [
+        "i172"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"Friday\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "fredag",
+      "items": [
+        "i173"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"my wife\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "min fru",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"my husband\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "min man",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"my children\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mina barn",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 24. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

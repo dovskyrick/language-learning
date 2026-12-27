@@ -1,0 +1,1728 @@
+{
+  "lesson": 7,
+  "title": "Times of day",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Times of day: good morning, good evening, how are you, so-so. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Estou bem. E tu?",
+      "items": [
+        "i052",
+        "i054"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"good evening\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. Boa tarde",
+      "items": [
+        "i001",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"good evening\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "um pastel",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + good evening + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. Boa tarde. Obrigado",
+      "items": [
+        "i002",
+        "i049",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... Boa tarde",
+      "items": [
+        "i004",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"good night\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"good evening\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"good night\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"it is very good\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "é muito bom",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"good night\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try this combination: you're welcome / here you are + good night + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "De nada. Boa noite. Sim",
+      "items": [
+        "i005",
+        "i050",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Portuguese review. Say \"very good\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Muito bom",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + good evening.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Não. Boa tarde",
+      "items": [
+        "i007",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"how are you? (informal)\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"good night\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"how are you? (informal)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a pastel de nata (Portuguese custard tart)\" in Portuguese?",
+      "pause": 5
+    },
+    {
+      "beat": "b021",
+      "target": "um pastel de nata",
+      "items": [
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Portuguese word for \"how are you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + how are you? (informal) + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Adeus. Como estás? Água",
+      "items": [
+        "i008",
+        "i051",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Quanto custa? Boa tarde",
+      "items": [
+        "i010",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Portuguese: \"I'm well\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Portuguese. How do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "um croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Do you remember how to say \"how are you? (informal)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Say \"I'm well\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Tell me \"I'm well\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: one + I'm well + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Um. Estou bem. E",
+      "items": [
+        "i011",
+        "i052",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"bread\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "o pão",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Build a phrase: a tea + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Um chá. Boa tarde",
+      "items": [
+        "i013",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"so-so\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "In Portuguese, how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Can you say \"so-so\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Levo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What is \"so-so\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Combine these ideas: for you (polite) + so-so + a little.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b038",
+      "target": "Para si. Mais ou menos. Um pouco",
+      "items": [
+        "i014",
+        "i053",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Portuguese: one more + good evening.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Mais um. Boa tarde",
+      "items": [
+        "i016",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "To express \"and you? (informal)\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Portuguese phrase for \"good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"so-so\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"and you? (informal)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the Portuguese word for \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"one / a (feminine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "uma",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Make a new sentence with: what is your name? (polite) + and you? (informal) + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Como se chama? E tu? Chamo-me...",
+      "items": [
+        "i017",
+        "i054",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Portuguese: how do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "um jornal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "The Portuguese phrase for \"thank you very much\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"good night\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"and you? (informal)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me \"thank you very much\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "In Portuguese, how do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"a stamp\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "um selo",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now put these together: nice to meet you + and you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Muito prazer. E tu?",
+      "items": [
+        "i019",
+        "i054"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try this combination: I / me + thank you very much + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Eu. Muito obrigado. O senhor",
+      "items": [
+        "i020",
+        "i055",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "You say \"see you soon\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"how are you? (informal)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"thank you very much\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Give me the Portuguese phrase for \"see you soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How would you express \"see you soon\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Portuguese review. Say \"that's all\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "É tudo",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: a friend (male) + thank you very much.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Um amigo. Muito obrigado",
+      "items": [
+        "i022",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"two\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "dois",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: here is + see you soon + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Aqui está. Até breve. Senhora",
+      "items": [
+        "i023",
+        "i056",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "How do you say \"I'm well\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What's the Portuguese word for \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: where are you from? (informal) + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "De onde és? Boa tarde",
+      "items": [
+        "i025",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Portuguese. How do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "três",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: I am from... + good night + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Sou de... Boa noite. Sou...",
+      "items": [
+        "i026",
+        "i050",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: Portuguese (male) + how are you? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Português. Como estás?",
+      "items": [
+        "i028",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: English + I'm well + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Inglês. Estou bem. Moro em...",
+      "items": [
+        "i029",
+        "i052",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Portuguese: Lisbon + so-so.",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Lisboa. Mais ou menos",
+      "items": [
+        "i031",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Do you remember how to say \"so-so\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"for you (polite)\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Make a new sentence with: London + and you? (informal) + four.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Londres. E tu? Quatro",
+      "items": [
+        "i032",
+        "i054",
+        "i035"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: five + thank you very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Cinco. Muito obrigado",
+      "items": [
+        "i036",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: one euro + see you soon + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b077",
+      "target": "Um euro. Até breve. Bom dia",
+      "items": [
+        "i037",
+        "i056",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: a coffee, please + good evening.",
+      "pause": 6
+    },
+    {
+      "beat": "b079",
+      "target": "Um café, por favor. Boa tarde",
+      "items": [
+        "i002",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Say \"and you? (informal)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: thank you + good night + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Obrigado. Boa noite. Gostaria...",
+      "items": [
+        "i003",
+        "i050",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: you're welcome / here you are + how are you? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "De nada. Como estás?",
+      "items": [
+        "i005",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: yes + I'm well + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Sim. Estou bem. Não",
+      "items": [
+        "i006",
+        "i052",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: goodbye + so-so.",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Adeus. Mais ou menos",
+      "items": [
+        "i008",
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: some water + and you? (informal) + how much is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Água. E tu? Quanto custa?",
+      "items": [
+        "i009",
+        "i054",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Tell me \"thank you very much\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Portuguese: how do you say \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Say it in Portuguese: one + thank you very much.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Um. Muito obrigado",
+      "items": [
+        "i011",
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Make a new sentence with: and + see you soon + a tea.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "E. Até breve. Um chá",
+      "items": [
+        "i012",
+        "i056",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: what is your name? (polite) + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Como se chama? Boa tarde",
+      "items": [
+        "i017",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: my name is... + good night + nice to meet you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Chamo-me... Boa noite. Muito prazer",
+      "items": [
+        "i018",
+        "i050",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: I / me + how are you? (informal).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Eu. Como estás?",
+      "items": [
+        "i020",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"good night\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"how are you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'm well\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"so-so\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"thank you very much\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"see you soon\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a pastry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um pastel",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"it is very good\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "é muito bom",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"very good\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Muito bom",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a pastel de nata (Portuguese custard tart)\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um pastel de nata",
+      "items": [
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a croissant\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"bread\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o pão",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"I'll take...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Levo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"one / a (feminine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "uma",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a newspaper\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um jornal",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a stamp\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um selo",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"that's all\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "É tudo",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"two\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dois",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"three\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "três",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a little\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 7. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

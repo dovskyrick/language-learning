@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "i001",
+    "target": "God morgen",
+    "meaning": "hello / good morning",
+    "type": "phrase",
+    "lesson": 1
+  },
+  {
+    "id": "i002",
+    "target": "En kaffe, takk",
+    "meaning": "a coffee, please",
+    "type": "phrase",
+    "lesson": 1
+  },
+  {
+    "id": "i003",
+    "target": "Takk",
+    "meaning": "thank you",
+    "type": "phrase",
+    "lesson": 1
+  },
+  {
+    "id": "i004",
+    "target": "Jeg vil gjerne...",
+    "meaning": "I would like...",
+    "type": "structure",
+    "lesson": 1
+  },
+  {
+    "id": "i005",
+    "target": "Vær så god",
+    "meaning": "you're welcome / here you are",
+    "type": "phrase",
+    "lesson": 1
+  },
+  {
+    "id": "i006",
+    "target": "Ja",
+    "meaning": "yes",
+    "type": "word",
+    "lesson": 1
+  },
+  {
+    "id": "i007",
+    "target": "Nei",
+    "meaning": "no",
+    "type": "word",
+    "lesson": 1
+  },
+  {
+    "id": "i008",
+    "target": "Ha det",
+    "meaning": "goodbye",
+    "type": "phrase",
+    "lesson": 1
+  },
+  {
+    "id": "i009",
+    "target": "vann",
+    "meaning": "some water",
+    "type": "phrase",
+    "lesson": 2
+  },
+  {
+    "id": "i010",
+    "target": "Hvor mye koster det?",
+    "meaning": "how much is it?",
+    "type": "phrase",
+    "lesson": 2
+  },
+  {
+    "id": "i011",
+    "target": "en",
+    "meaning": "one",
+    "type": "word",
+    "lesson": 2
+  },
+  {
+    "id": "i012",
+    "target": "og",
+    "meaning": "and",
+    "type": "word",
+    "lesson": 2
+  },
+  {
+    "id": "i013",
+    "target": "En te",
+    "meaning": "a tea",
+    "type": "phrase",
+    "lesson": 2
+  },
+  {
+    "id": "i014",
+    "target": "for deg",
+    "meaning": "for you (polite)",
+    "type": "phrase",
+    "lesson": 2
+  },
+  {
+    "id": "i015",
+    "target": "litt",
+    "meaning": "a little",
+    "type": "phrase",
+    "lesson": 2
+  },
+  {
+    "id": "i016",
+    "target": "en til",
+    "meaning": "one more",
+    "type": "phrase",
+    "lesson": 2
+  },
+  {
+    "id": "i017",
+    "target": "Hva heter du?",
+    "meaning": "what is your name? (polite)",
+    "type": "phrase",
+    "lesson": 3
+  },
+  {
+    "id": "i018",
+    "target": "Jeg heter...",
+    "meaning": "my name is...",
+    "type": "structure",
+    "lesson": 3
+  },
+  {
+    "id": "i019",
+    "target": "Hyggelig å møte deg",
+    "meaning": "nice to meet you",
+    "type": "phrase",
+    "lesson": 3
+  },
+  {
+    "id": "i020",
+    "target": "jeg",
+    "meaning": "I / me",
+    "type": "word",
+    "lesson": 3
+  },
+  {
+    "id": "i021",
+    "target": "du",
+    "meaning": "you (polite)",
+    "type": "word",
+    "lesson": 3
+  },
+  {
+    "id": "i022",
+    "target": "en venn",
+    "meaning": "a friend (male)",
+    "type": "phrase",
+    "lesson": 3
+  },
+  {
+    "id": "i023",
+    "target": "her er",
+    "meaning": "here is",
+    "type": "phrase",
+    "lesson": 3
+  },
+  {
+    "id": "i024",
+    "target": "fru",
+    "meaning": "madam / Mrs",
+    "type": "word",
+    "lesson": 3
+  },
+  {
+    "id": "i025",
+    "target": "Hvor kommer du fra?",
+    "meaning": "where are you from? (informal)",
+    "type": "phrase",
+    "lesson": 4
+  },
+  {
+    "id": "i026",
+    "target": "Jeg kommer fra...",
+    "meaning": "I am from...",
+    "type": "structure",
+    "lesson": 4
+  },
+  {
+    "id": "i027",
+    "target": "Jeg er...",
+    "meaning": "I am...",
+    "type": "structure",
+    "lesson": 4
+  },
+  {
+    "id": "i028",
+    "target": "nordmann",
+    "meaning": "Norwegian (male)",
+    "type": "word",
+    "lesson": 4
+  },
+  {
+    "id": "i029",
+    "target": "engelsk",
+    "meaning": "English",
+    "type": "word",
+    "lesson": 4
+  },
+  {
+    "id": "i030",
+    "target": "Jeg bor i...",
+    "meaning": "I live in...",
+    "type": "structure",
+    "lesson": 4
+  },
+  {
+    "id": "i031",
+    "target": "Oslo",
+    "meaning": "Oslo",
+    "type": "word",
+    "lesson": 4
+  },
+  {
+    "id": "i032",
+    "target": "London",
+    "meaning": "London",
+    "type": "word",
+    "lesson": 4
+  },
+  {
+    "id": "i033",
+    "target": "to",
+    "meaning": "two",
+    "type": "word",
+    "lesson": 5
+  },
+  {
+    "id": "i034",
+    "target": "tre",
+    "meaning": "three",
+    "type": "word",
+    "lesson": 5
+  },
+  {
+    "id": "i035",
+    "target": "fire",
+    "meaning": "four",
+    "type": "word",
+    "lesson": 5
+  },
+  {
+    "id": "i036",
+    "target": "fem",
+    "meaning": "five",
+    "type": "word",
+    "lesson": 5
+  },
+  {
+    "id": "i037",
+    "target": "en euro",
+    "meaning": "one euro",
+    "type": "phrase",
+    "lesson": 5
+  },
+  {
+    "id": "i038",
+    "target": "en avis",
+    "meaning": "a newspaper",
+    "type": "phrase",
+    "lesson": 5
+  },
+  {
+    "id": "i039",
+    "target": "et frimerke",
+    "meaning": "a stamp",
+    "type": "phrase",
+    "lesson": 5
+  },
+  {
+    "id": "i040",
+    "target": "Det er alt",
+    "meaning": "that's all",
+    "type": "phrase",
+    "lesson": 5
+  },
+  {
+    "id": "i041",
+    "target": "en skillingsbolle",
+    "meaning": "a cinnamon bun",
+    "type": "phrase",
+    "lesson": 6
+  },
+  {
+    "id": "i042",
+    "target": "en croissant",
+    "meaning": "a croissant",
+    "type": "phrase",
+    "lesson": 6
+  },
+  {
+    "id": "i043",
+    "target": "brød",
+    "meaning": "bread",
+    "type": "phrase",
+    "lesson": 6
+  },
+  {
+    "id": "i044",
+    "target": "Jeg tar...",
+    "meaning": "I'll take...",
+    "type": "structure",
+    "lesson": 6
+  },
+  {
+    "id": "i045",
+    "target": "et",
+    "meaning": "one / a (neuter)",
+    "type": "word",
+    "lesson": 6
+  },
+  {
+    "id": "i046",
+    "target": "et bakverk",
+    "meaning": "a pastry",
+    "type": "phrase",
+    "lesson": 6
+  },
+  {
+    "id": "i047",
+    "target": "det er veldig godt",
+    "meaning": "it is very good",
+    "type": "phrase",
+    "lesson": 6
+  },
+  {
+    "id": "i048",
+    "target": "Veldig godt",
+    "meaning": "very good",
+    "type": "phrase",
+    "lesson": 6
+  },
+  {
+    "id": "i049",
+    "target": "God kveld",
+    "meaning": "good evening",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i050",
+    "target": "God natt",
+    "meaning": "good night",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i051",
+    "target": "Hvordan går det?",
+    "meaning": "how are you? (informal)",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i052",
+    "target": "Jeg har det bra",
+    "meaning": "I'm well",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i053",
+    "target": "Sånn passe",
+    "meaning": "so-so",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i054",
+    "target": "Og du?",
+    "meaning": "and you? (informal)",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i055",
+    "target": "Tusen takk",
+    "meaning": "thank you very much",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i056",
+    "target": "Vi ses snart",
+    "meaning": "see you soon",
+    "type": "phrase",
+    "lesson": 7
+  },
+  {
+    "id": "i057",
+    "target": "Hvor er...?",
+    "meaning": "where is...",
+    "type": "structure",
+    "lesson": 8
+  },
+  {
+    "id": "i058",
+    "target": "hotellet",
+    "meaning": "the hotel",
+    "type": "phrase",
+    "lesson": 8
+  },
+  {
+    "id": "i059",
+    "target": "bussholdeplassen",
+    "meaning": "the bus stop",
+    "type": "phrase",
+    "lesson": 8
+  },
+  {
+    "id": "i060",
+    "target": "torget",
+    "meaning": "the square",
+    "type": "phrase",
+    "lesson": 8
+  },
+  {
+    "id": "i061",
+    "target": "her",
+    "meaning": "here",
+    "type": "word",
+    "lesson": 8
+  },
+  {
+    "id": "i062",
+    "target": "der",
+    "meaning": "there",
+    "type": "word",
+    "lesson": 8
+  },
+  {
+    "id": "i063",
+    "target": "rett fram",
+    "meaning": "straight ahead",
+    "type": "phrase",
+    "lesson": 8
+  },
+  {
+    "id": "i064",
+    "target": "Unnskyld",
+    "meaning": "excuse me (polite)",
+    "type": "phrase",
+    "lesson": 8
+  },
+  {
+    "id": "i065",
+    "target": "til venstre",
+    "meaning": "to the left",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i066",
+    "target": "til høyre",
+    "meaning": "to the right",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i067",
+    "target": "nær",
+    "meaning": "near",
+    "type": "word",
+    "lesson": 9
+  },
+  {
+    "id": "i068",
+    "target": "langt unna",
+    "meaning": "far",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i069",
+    "target": "T-banen",
+    "meaning": "the metro",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i070",
+    "target": "gata",
+    "meaning": "the street",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i071",
+    "target": "på hjørnet",
+    "meaning": "at the corner",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i072",
+    "target": "Sving til høyre",
+    "meaning": "turn right (polite command)",
+    "type": "phrase",
+    "lesson": 9
+  },
+  {
+    "id": "i073",
+    "target": "Altså",
+    "meaning": "so / well",
+    "type": "word",
+    "lesson": 10
+  },
+  {
+    "id": "i074",
+    "target": "greit",
+    "meaning": "okay",
+    "type": "phrase",
+    "lesson": 10
+  },
+  {
+    "id": "i075",
+    "target": "enig",
+    "meaning": "okay / agreed",
+    "type": "phrase",
+    "lesson": 10
+  },
+  {
+    "id": "i076",
+    "target": "Beklager",
+    "meaning": "sorry (informal)",
+    "type": "word",
+    "lesson": 10
+  },
+  {
+    "id": "i077",
+    "target": "god",
+    "meaning": "good (masculine)",
+    "type": "word",
+    "lesson": 10
+  },
+  {
+    "id": "i078",
+    "target": "nå",
+    "meaning": "now",
+    "type": "word",
+    "lesson": 10
+  },
+  {
+    "id": "i079",
+    "target": "i dag",
+    "meaning": "today",
+    "type": "phrase",
+    "lesson": 10
+  },
+  {
+    "id": "i080",
+    "target": "i morgen",
+    "meaning": "tomorrow",
+    "type": "phrase",
+    "lesson": 10
+  },
+  {
+    "id": "i081",
+    "target": "bussen",
+    "meaning": "the bus",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i082",
+    "target": "sentrum",
+    "meaning": "the town centre",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i083",
+    "target": "en billett",
+    "meaning": "a ticket",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i084",
+    "target": "Hvilken holdeplass?",
+    "meaning": "which stop?",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i085",
+    "target": "Jeg går på",
+    "meaning": "I get on",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i086",
+    "target": "Jeg går av",
+    "meaning": "I get off",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i087",
+    "target": "neste holdeplass",
+    "meaning": "the next stop",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i088",
+    "target": "Er det langt?",
+    "meaning": "is it far?",
+    "type": "phrase",
+    "lesson": 11
+  },
+  {
+    "id": "i089",
+    "target": "Hva er klokka?",
+    "meaning": "what time is it?",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i090",
+    "target": "midt på dagen",
+    "meaning": "noon",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i091",
+    "target": "senere",
+    "meaning": "later",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i092",
+    "target": "i kveld",
+    "meaning": "this evening / tonight",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i093",
+    "target": "i morges",
+    "meaning": "this morning",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i094",
+    "target": "på kvelden",
+    "meaning": "in the evening",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i095",
+    "target": "en time",
+    "meaning": "one o'clock / an hour",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i096",
+    "target": "to timer",
+    "meaning": "two o'clock / two hours",
+    "type": "phrase",
+    "lesson": 12
+  },
+  {
+    "id": "i097",
+    "target": "seks",
+    "meaning": "six",
+    "type": "word",
+    "lesson": 13
+  },
+  {
+    "id": "i098",
+    "target": "sju",
+    "meaning": "seven",
+    "type": "word",
+    "lesson": 13
+  },
+  {
+    "id": "i099",
+    "target": "åtte",
+    "meaning": "eight",
+    "type": "word",
+    "lesson": 13
+  },
+  {
+    "id": "i100",
+    "target": "ni",
+    "meaning": "nine",
+    "type": "word",
+    "lesson": 13
+  },
+  {
+    "id": "i101",
+    "target": "ti",
+    "meaning": "ten",
+    "type": "word",
+    "lesson": 13
+  },
+  {
+    "id": "i102",
+    "target": "null",
+    "meaning": "zero",
+    "type": "word",
+    "lesson": 13
+  },
+  {
+    "id": "i103",
+    "target": "telefonnummeret mitt",
+    "meaning": "my phone number",
+    "type": "phrase",
+    "lesson": 13
+  },
+  {
+    "id": "i104",
+    "target": "Hva er nummeret ditt?",
+    "meaning": "what is your number? (polite)",
+    "type": "phrase",
+    "lesson": 13
+  },
+  {
+    "id": "i105",
+    "target": "markedet",
+    "meaning": "the market",
+    "type": "phrase",
+    "lesson": 14
+  },
+  {
+    "id": "i106",
+    "target": "epler",
+    "meaning": "apples",
+    "type": "word",
+    "lesson": 14
+  },
+  {
+    "id": "i107",
+    "target": "jordbær",
+    "meaning": "strawberries",
+    "type": "word",
+    "lesson": 14
+  },
+  {
+    "id": "i108",
+    "target": "et kilo...",
+    "meaning": "a kilo of...",
+    "type": "structure",
+    "lesson": 14
+  },
+  {
+    "id": "i109",
+    "target": "denne",
+    "meaning": "this one (masculine)",
+    "type": "word",
+    "lesson": 14
+  },
+  {
+    "id": "i110",
+    "target": "den der",
+    "meaning": "that one (masculine)",
+    "type": "phrase",
+    "lesson": 14
+  },
+  {
+    "id": "i111",
+    "target": "det er dyrt",
+    "meaning": "it's expensive",
+    "type": "phrase",
+    "lesson": 14
+  },
+  {
+    "id": "i112",
+    "target": "billig",
+    "meaning": "cheap / inexpensive (masculine)",
+    "type": "word",
+    "lesson": 14
+  },
+  {
+    "id": "i113",
+    "target": "Jeg liker...",
+    "meaning": "I like...",
+    "type": "structure",
+    "lesson": 15
+  },
+  {
+    "id": "i114",
+    "target": "Jeg liker ikke...",
+    "meaning": "I don't like...",
+    "type": "structure",
+    "lesson": 15
+  },
+  {
+    "id": "i115",
+    "target": "veldig",
+    "meaning": "very / a lot",
+    "type": "word",
+    "lesson": 15
+  },
+  {
+    "id": "i116",
+    "target": "osten",
+    "meaning": "the cheese",
+    "type": "phrase",
+    "lesson": 15
+  },
+  {
+    "id": "i117",
+    "target": "sjokoladen",
+    "meaning": "the chocolate",
+    "type": "phrase",
+    "lesson": 15
+  },
+  {
+    "id": "i118",
+    "target": "grønnsakene",
+    "meaning": "the vegetables",
+    "type": "phrase",
+    "lesson": 15
+  },
+  {
+    "id": "i119",
+    "target": "kjøttet",
+    "meaning": "the meat",
+    "type": "phrase",
+    "lesson": 15
+  },
+  {
+    "id": "i120",
+    "target": "fisken",
+    "meaning": "the fish",
+    "type": "phrase",
+    "lesson": 15
+  },
+  {
+    "id": "i121",
+    "target": "et bord for to",
+    "meaning": "a table for two",
+    "type": "phrase",
+    "lesson": 16
+  },
+  {
+    "id": "i122",
+    "target": "menyen",
+    "meaning": "the menu",
+    "type": "phrase",
+    "lesson": 16
+  },
+  {
+    "id": "i123",
+    "target": "regningen",
+    "meaning": "the bill",
+    "type": "phrase",
+    "lesson": 16
+  },
+  {
+    "id": "i124",
+    "target": "Regningen, takk",
+    "meaning": "the bill, please",
+    "type": "phrase",
+    "lesson": 16
+  },
+  {
+    "id": "i125",
+    "target": "en kelner",
+    "meaning": "a waiter",
+    "type": "phrase",
+    "lesson": 16
+  },
+  {
+    "id": "i126",
+    "target": "Jeg vil gjerne bestille...",
+    "meaning": "I would like to order...",
+    "type": "structure",
+    "lesson": 16
+  },
+  {
+    "id": "i127",
+    "target": "Har dere...?",
+    "meaning": "do you have...? (polite)",
+    "type": "structure",
+    "lesson": 16
+  },
+  {
+    "id": "i128",
+    "target": "en reservasjon",
+    "meaning": "a reservation",
+    "type": "phrase",
+    "lesson": 16
+  },
+  {
+    "id": "i129",
+    "target": "vinen",
+    "meaning": "the wine",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i130",
+    "target": "ølet",
+    "meaning": "the beer",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i131",
+    "target": "salaten",
+    "meaning": "the salad",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i132",
+    "target": "desserten",
+    "meaning": "the dessert",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i133",
+    "target": "kyllingen",
+    "meaning": "the chicken",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i134",
+    "target": "en karaff vann",
+    "meaning": "a carafe of water",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i135",
+    "target": "dagens rett",
+    "meaning": "the dish of the day",
+    "type": "phrase",
+    "lesson": 17
+  },
+  {
+    "id": "i136",
+    "target": "nydelig",
+    "meaning": "delicious (masculine)",
+    "type": "word",
+    "lesson": 17
+  },
+  {
+    "id": "i137",
+    "target": "Snakker du norsk?",
+    "meaning": "do you speak Norwegian?",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i138",
+    "target": "Jeg forstår ikke",
+    "meaning": "I don't understand",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i139",
+    "target": "Litt saktere, takk",
+    "meaning": "more slowly, please",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i140",
+    "target": "Kan du gjenta det?",
+    "meaning": "can you repeat? (polite)",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i141",
+    "target": "Hvordan sier man...?",
+    "meaning": "how do you say...?",
+    "type": "structure",
+    "lesson": 18
+  },
+  {
+    "id": "i142",
+    "target": "på norsk",
+    "meaning": "in Norwegian",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i143",
+    "target": "Jeg forstår",
+    "meaning": "I understand",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i144",
+    "target": "et ord",
+    "meaning": "a word",
+    "type": "phrase",
+    "lesson": 18
+  },
+  {
+    "id": "i145",
+    "target": "min kone",
+    "meaning": "my wife",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i146",
+    "target": "min mann",
+    "meaning": "my husband",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i147",
+    "target": "barna mine",
+    "meaning": "my children",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i148",
+    "target": "broren min",
+    "meaning": "my brother",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i149",
+    "target": "søsteren min",
+    "meaning": "my sister",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i150",
+    "target": "foreldrene mine",
+    "meaning": "my parents",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i151",
+    "target": "et barn",
+    "meaning": "a child",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i152",
+    "target": "familien",
+    "meaning": "the family",
+    "type": "phrase",
+    "lesson": 19
+  },
+  {
+    "id": "i153",
+    "target": "sammen",
+    "meaning": "together",
+    "type": "word",
+    "lesson": 20
+  },
+  {
+    "id": "i154",
+    "target": "selvfølgelig",
+    "meaning": "of course",
+    "type": "word",
+    "lesson": 20
+  },
+  {
+    "id": "i155",
+    "target": "et glass",
+    "meaning": "a glass",
+    "type": "phrase",
+    "lesson": 20
+  },
+  {
+    "id": "i156",
+    "target": "Skal vi gå?",
+    "meaning": "shall we go?",
+    "type": "phrase",
+    "lesson": 20
+  },
+  {
+    "id": "i157",
+    "target": "En fin kveld",
+    "meaning": "have a good evening",
+    "type": "phrase",
+    "lesson": 20
+  },
+  {
+    "id": "i158",
+    "target": "klokka er to",
+    "meaning": "it is two o'clock",
+    "type": "phrase",
+    "lesson": 20
+  },
+  {
+    "id": "i159",
+    "target": "allerede",
+    "meaning": "already",
+    "type": "word",
+    "lesson": 20
+  },
+  {
+    "id": "i160",
+    "target": "sent",
+    "meaning": "late",
+    "type": "word",
+    "lesson": 20
+  },
+  {
+    "id": "i161",
+    "target": "et rom",
+    "meaning": "a room",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i162",
+    "target": "nøkkelen",
+    "meaning": "the key",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i163",
+    "target": "i tre netter",
+    "meaning": "for three nights",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i164",
+    "target": "frokost",
+    "meaning": "breakfast",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i165",
+    "target": "resepsjonen",
+    "meaning": "the reception",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i166",
+    "target": "en heis",
+    "meaning": "a lift",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i167",
+    "target": "badet",
+    "meaning": "the bathroom",
+    "type": "phrase",
+    "lesson": 21
+  },
+  {
+    "id": "i168",
+    "target": "ledig",
+    "meaning": "available / free (masculine)",
+    "type": "word",
+    "lesson": 21
+  },
+  {
+    "id": "i169",
+    "target": "mandag",
+    "meaning": "Monday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i170",
+    "target": "tirsdag",
+    "meaning": "Tuesday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i171",
+    "target": "onsdag",
+    "meaning": "Wednesday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i172",
+    "target": "torsdag",
+    "meaning": "Thursday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i173",
+    "target": "fredag",
+    "meaning": "Friday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i174",
+    "target": "lørdag",
+    "meaning": "Saturday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i175",
+    "target": "søndag",
+    "meaning": "Sunday",
+    "type": "word",
+    "lesson": 22
+  },
+  {
+    "id": "i176",
+    "target": "helgen",
+    "meaning": "the weekend",
+    "type": "phrase",
+    "lesson": 22
+  },
+  {
+    "id": "i177",
+    "target": "Det er varmt",
+    "meaning": "it is hot",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i178",
+    "target": "Det er kaldt",
+    "meaning": "it is cold",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i179",
+    "target": "sola",
+    "meaning": "the sun",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i180",
+    "target": "regnet",
+    "meaning": "the rain",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i181",
+    "target": "havet",
+    "meaning": "the sea",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i182",
+    "target": "vinden",
+    "meaning": "the wind",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i183",
+    "target": "Det regner",
+    "meaning": "it is raining",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i184",
+    "target": "Det er fint vær",
+    "meaning": "the weather is nice",
+    "type": "phrase",
+    "lesson": 23
+  },
+  {
+    "id": "i185",
+    "target": "båten",
+    "meaning": "the boat",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i186",
+    "target": "øya",
+    "meaning": "the island",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i187",
+    "target": "Nå går vi!",
+    "meaning": "let's go!",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i188",
+    "target": "Når?",
+    "meaning": "at what time?",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i189",
+    "target": "havnen",
+    "meaning": "the port",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i190",
+    "target": "en tur-retur-billett",
+    "meaning": "a return ticket",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i191",
+    "target": "stranden",
+    "meaning": "the beach",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i192",
+    "target": "brygga",
+    "meaning": "the pier / quay",
+    "type": "phrase",
+    "lesson": 24
+  },
+  {
+    "id": "i193",
+    "target": "stor",
+    "meaning": "big",
+    "type": "word",
+    "lesson": 25
+  },
+  {
+    "id": "i194",
+    "target": "liten",
+    "meaning": "small (masculine)",
+    "type": "word",
+    "lesson": 25
+  },
+  {
+    "id": "i195",
+    "target": "rød",
+    "meaning": "red (masculine)",
+    "type": "word",
+    "lesson": 25
+  },
+  {
+    "id": "i196",
+    "target": "for dyr",
+    "meaning": "too expensive",
+    "type": "phrase",
+    "lesson": 25
+  },
+  {
+    "id": "i197",
+    "target": "Jeg tar den",
+    "meaning": "I'll take it",
+    "type": "phrase",
+    "lesson": 25
+  },
+  {
+    "id": "i198",
+    "target": "størrelsen",
+    "meaning": "the size",
+    "type": "phrase",
+    "lesson": 25
+  },
+  {
+    "id": "i199",
+    "target": "prøverommet",
+    "meaning": "the fitting room",
+    "type": "phrase",
+    "lesson": 25
+  },
+  {
+    "id": "i200",
+    "target": "en gave",
+    "meaning": "a gift",
+    "type": "phrase",
+    "lesson": 25
+  },
+  {
+    "id": "i201",
+    "target": "Jeg er trøtt",
+    "meaning": "I am tired (male)",
+    "type": "phrase",
+    "lesson": 26
+  },
+  {
+    "id": "i202",
+    "target": "Jeg har hodepine",
+    "meaning": "I have a headache",
+    "type": "phrase",
+    "lesson": 26
+  },
+  {
+    "id": "i203",
+    "target": "apoteket",
+    "meaning": "the pharmacy",
+    "type": "phrase",
+    "lesson": 26
+  },
+  {
+    "id": "i204",
+    "target": "en medisin",
+    "meaning": "a medicine",
+    "type": "phrase",
+    "lesson": 26
+  },
+  {
+    "id": "i205",
+    "target": "legen",
+    "meaning": "the doctor",
+    "type": "phrase",
+    "lesson": 26
+  },
+  {
+    "id": "i206",
+    "target": "Jeg trenger...",
+    "meaning": "I need...",
+    "type": "structure",
+    "lesson": 26
+  },
+  {
+    "id": "i207",
+    "target": "hvile",
+    "meaning": "rest",
+    "type": "word",
+    "lesson": 26
+  },
+  {
+    "id": "i208",
+    "target": "Jeg føler meg ikke bra",
+    "meaning": "I'm not well",
+    "type": "phrase",
+    "lesson": 26
+  },
+  {
+    "id": "i209",
+    "target": "Vil du...?",
+    "meaning": "do you want...? (informal)",
+    "type": "structure",
+    "lesson": 27
+  },
+  {
+    "id": "i210",
+    "target": "med glede",
+    "meaning": "with pleasure",
+    "type": "phrase",
+    "lesson": 27
+  },
+  {
+    "id": "i211",
+    "target": "hjemme hos meg",
+    "meaning": "at my place",
+    "type": "phrase",
+    "lesson": 27
+  },
+  {
+    "id": "i212",
+    "target": "spise middag",
+    "meaning": "to have dinner",
+    "type": "phrase",
+    "lesson": 27
+  },
+  {
+    "id": "i213",
+    "target": "en restaurant",
+    "meaning": "a restaurant",
+    "type": "phrase",
+    "lesson": 27
+  },
+  {
+    "id": "i214",
+    "target": "Ring meg",
+    "meaning": "call me (informal)",
+    "type": "phrase",
+    "lesson": 27
+  },
+  {
+    "id": "i215",
+    "target": "Vi ses...",
+    "meaning": "let's meet... / see you...",
+    "type": "structure",
+    "lesson": 27
+  },
+  {
+    "id": "i216",
+    "target": "Gjerne",
+    "meaning": "gladly",
+    "type": "word",
+    "lesson": 27
+  },
+  {
+    "id": "i217",
+    "target": "Jeg skal gå",
+    "meaning": "I will go",
+    "type": "phrase",
+    "lesson": 28
+  },
+  {
+    "id": "i218",
+    "target": "Jeg vil se...",
+    "meaning": "I want to see...",
+    "type": "structure",
+    "lesson": 28
+  },
+  {
+    "id": "i219",
+    "target": "Jeg må gå",
+    "meaning": "I have to go",
+    "type": "phrase",
+    "lesson": 28
+  },
+  {
+    "id": "i220",
+    "target": "museet",
+    "meaning": "the museum",
+    "type": "phrase",
+    "lesson": 28
+  },
+  {
+    "id": "i221",
+    "target": "parken",
+    "meaning": "the park",
+    "type": "phrase",
+    "lesson": 28
+  },
+  {
+    "id": "i222",
+    "target": "en utstilling",
+    "meaning": "an exhibition",
+    "type": "phrase",
+    "lesson": 28
+  },
+  {
+    "id": "i223",
+    "target": "snart",
+    "meaning": "soon",
+    "type": "word",
+    "lesson": 28
+  },
+  {
+    "id": "i224",
+    "target": "kanskje",
+    "meaning": "maybe",
+    "type": "word",
+    "lesson": 28
+  },
+  {
+    "id": "i225",
+    "target": "Ring meg, takk",
+    "meaning": "call me (polite)",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i226",
+    "target": "nummeret mitt",
+    "meaning": "my number",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i227",
+    "target": "Jeg ringer tilbake",
+    "meaning": "I'll call you back (polite)",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i228",
+    "target": "om en time",
+    "meaning": "in an hour",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i229",
+    "target": "Vi ses senere",
+    "meaning": "see you later",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i230",
+    "target": "Hallo?",
+    "meaning": "hello (on the phone)",
+    "type": "word",
+    "lesson": 29
+  },
+  {
+    "id": "i231",
+    "target": "Hvem snakker?",
+    "meaning": "who is speaking?",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i232",
+    "target": "en melding",
+    "meaning": "a message",
+    "type": "phrase",
+    "lesson": 29
+  },
+  {
+    "id": "i233",
+    "target": "God tur",
+    "meaning": "have a good trip",
+    "type": "phrase",
+    "lesson": 30
+  },
+  {
+    "id": "i234",
+    "target": "Lykke til",
+    "meaning": "good luck",
+    "type": "phrase",
+    "lesson": 30
+  },
+  {
+    "id": "i235",
+    "target": "Skål!",
+    "meaning": "cheers! / bless you!",
+    "type": "phrase",
+    "lesson": 30
+  },
+  {
+    "id": "i236",
+    "target": "God appetitt",
+    "meaning": "enjoy your meal",
+    "type": "phrase",
+    "lesson": 30
+  },
+  {
+    "id": "i237",
+    "target": "Ha en fin dag",
+    "meaning": "have a good day",
+    "type": "phrase",
+    "lesson": 30
+  },
+  {
+    "id": "i238",
+    "target": "Velkommen",
+    "meaning": "welcome (masculine)",
+    "type": "word",
+    "lesson": 30
+  },
+  {
+    "id": "i239",
+    "target": "Til neste gang",
+    "meaning": "until next time",
+    "type": "phrase",
+    "lesson": 30
+  },
+  {
+    "id": "i240",
+    "target": "Tusen takk skal du ha",
+    "meaning": "thank you very much indeed",
+    "type": "phrase",
+    "lesson": 30
+  }
+]

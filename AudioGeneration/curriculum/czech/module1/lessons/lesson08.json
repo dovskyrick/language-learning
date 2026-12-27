@@ -1,0 +1,1756 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Kde je...? Hotel",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Kde je...? Zastávka autobusu",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Kde je...? Náměstí",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"where is...\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Kde je...?",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"where is...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"where is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"good evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Dobrý večer",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + where is... + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Kde je...? Děkuji",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Kde je...?",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"the hotel\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"where is...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"the hotel\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"good night\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Dobrou noc",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Put it together: you're welcome / here you are + the hotel + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Prosím. Hotel. Ano",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Let's look back at Czech. How do you say \"how are you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Jak se máš?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ne. Kde je...?",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat in Czech: \"the bus stop\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"the hotel\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"the bus stop\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Earlier you learned \"I'm well\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Mám se dobře",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me \"the bus stop\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Build a phrase: goodbye + the bus stop + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Na shledanou. Zastávka autobusu. Voda",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: how much is it? + where is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Kolik to stojí? Kde je...?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "This is how you say \"the square\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Refresh your memory: \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Tak tak",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "In Czech, how do you say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Can you say \"the square\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What is \"the square\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Say it in Czech: one + the square + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Jeden. Náměstí. A",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "From the previous lessons: \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Make a new sentence with: a tea + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Čaj. Kde je...?",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "To express \"here\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Give me the Czech phrase for \"the square\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"here\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From earlier lessons in Czech: how do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Děkuji moc",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "How do you say \"here\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now put these together: for you (polite) + here + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Pro vás. Tady. Trochu",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: one more + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Ještě jeden. Kde je...?",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "The Czech phrase for \"there\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "What's the Czech word for \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"here\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Say \"there\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Tell me \"there\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"see you soon\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Brzy na viděnou",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Now build a new sentence: what is your name? (polite) + there + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Jak se jmenujete? Tam. Jmenuji se...",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "A quick Czech review. Say \"a koláč (Czech sweet pastry)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "You say \"straight ahead\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "In Czech, how do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"there\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What is \"straight ahead\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Give me the Czech phrase for \"straight ahead\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"a croissant\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Try to say: nice to meet you + there.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Těší mě. Tam",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Put it together: I / me + straight ahead + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Já. Rovně. Vy",
+      "items": [
+        "i020",
+        "i063",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is the Czech phrase for \"excuse me (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "How would you express \"the bus stop\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"straight ahead\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "What's the Czech word for \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Do you remember how to say \"excuse me (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Let's look back at Czech. How do you say \"bread\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now a new sentence: a friend (male) + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Přítel. Rovně",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"I'll take...\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Build a phrase: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Tady je. Promiňte. Paní",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Say \"the square\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Tell me \"excuse me (polite)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Combine these ideas: where are you from? (informal) + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Odkud jsi? Kde je...?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Say it in Czech: I am from... + the hotel + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Jsem z... Hotel. Jsem...",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Make a new sentence with: Czech (male) + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Čech. Zastávka autobusu",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Now put these together: English + the square + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Angličtina. Náměstí. Bydlím v...",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try this combination: Prague + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Praha. Tady",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "In Czech, how do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "From the previous lessons: \"what is your name? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: London + there + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londýn. Tam. Dva",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try to say: three + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Tři. Rovně",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: four + excuse me (polite) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Čtyři. Promiňte. Pět",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From earlier lessons in Czech: how do you say \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now a new sentence: one euro + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Jedno euro. Kde je...?",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Can you say \"there\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Build a phrase: a newspaper + the hotel + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Noviny. Hotel. Známka",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Combine these ideas: that's all + the bus stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "To je vše. Zastávka autobusu",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Do you still remember how to say \"nice to meet you\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Say it in Czech: a pastry + the square + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Zákusek. Náměstí. Je to moc dobré",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Make a new sentence with: very good + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Moc dobré. Tady",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: hello / good morning + there + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Dobrý den. Tam. Kávu, prosím",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What is \"straight ahead\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "A quick Czech review. Say \"I / me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Try this combination: thank you + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Děkuji. Rovně",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now build a new sentence: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Chtěl bych... Promiňte. Prosím",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ano. Kde je...?",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: no + the hotel + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Ne. Hotel. Na shledanou",
+      "items": [
+        "i007",
+        "i058",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: some water + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Voda. Zastávka autobusu",
+      "items": [
+        "i009",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"where is...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kde je...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the hotel\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the bus stop\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zastávka autobusu",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "náměstí",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"here\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tady",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"there\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"straight ahead\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rovně",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"excuse me (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Promiňte",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"good evening\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobrý večer",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"good night\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobrou noc",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"how are you? (informal)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jak se máš?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mám se dobře",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"so-so\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tak tak",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"and you? (informal)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"thank you very much\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Děkuji moc",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"see you soon\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Brzy na viděnou",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a koláč (Czech sweet pastry)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "koláč",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a croissant\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"bread\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "chléb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I'll take...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vezmu si...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"one / a (feminine)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"what is your name? (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"nice to meet you\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"I / me\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Nice work. You have finished lesson 8. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1756 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Waar is...? Het hotel",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Waar is...? De bushalte",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Waar is...? Het plein",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"where is...\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Waar is...?",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"where is...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"where is...\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"good evening\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + where is... + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Waar is...? Dank u wel",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + where is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Waar is...?",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"the hotel\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"where is...\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"good night\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the hotel\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + the hotel + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Graag gedaan. Het hotel. Ja",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"how are you? (informal)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nee. Waar is...?",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"the bus stop\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the hotel\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Dutch. How do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"the bus stop\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + the bus stop + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Tot ziens. De bushalte. Water",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Dutch: how much is it? + where is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoeveel kost het? Waar is...?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"the square\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"so-so\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"the bus stop\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Dutch word for \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"the square\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + the square + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Één. Het plein. En",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Een thee. Waar is...?",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Dutch phrase for \"here\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"the square\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"here\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"thank you very much\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "In Dutch, how do you say \"here\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + here + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Voor u. Hier. Een beetje",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Nog één. Waar is...?",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "You say \"there\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"where is...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"here\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Dutch phrase for \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"there\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From earlier lessons in Dutch: how do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + there + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Hoe heet u? Daar. Ik heet...",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Do you still remember how to say \"a stroopwafel (Dutch waffle biscuit)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Here is the Dutch phrase for \"straight ahead\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"the hotel\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Dutch word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"straight ahead\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"straight ahead\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "A quick Dutch review. Say \"a croissant\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + there.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Aangenaam. Daar",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + straight ahead + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Ik. Rechtdoor. U",
+      "items": [
+        "i020",
+        "i063",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "For \"excuse me (polite)\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"the bus stop\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Dutch, how do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"excuse me (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"excuse me (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"bread\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Een vriend. Rechtdoor",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Let's look back at Dutch. How do you say \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Alstublieft. Pardon. Mevrouw",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Dutch phrase for \"the square\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"excuse me (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Dutch: where are you from? (informal) + where is....",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Waar komt u vandaan? Waar is...?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Earlier you learned \"the (common gender)\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + the hotel + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Ik kom uit... Het hotel. Ik ben...",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Dutch (male) + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Nederlands. De bushalte",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + the square + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Engels. Het plein. Ik woon in...",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Amsterdam + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Amsterdam. Hier",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"here\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Refresh your memory: \"what is your name? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Hoe heet u?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + there + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londen. Daar. Twee",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + straight ahead.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Drie. Rechtdoor",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + excuse me (polite) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Vier. Pardon. Vijf",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"my name is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Ik heet...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: one euro + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Één euro. Waar is...?",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Dutch word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: a newspaper + the hotel + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Een krant. Het hotel. Een postzegel",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Dutch: that's all + the bus stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Dat is alles. De bushalte",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From earlier lessons in Dutch: how do you say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Aangenaam",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a pastry + the square + it is very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b084",
+      "target": "Een gebakje. Het plein. Het is heel lekker",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: very good + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Heel lekker. Hier",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: hello / good morning + there + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Goedemorgen. Daar. Een koffie, alstublieft",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"straight ahead\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Do you still remember how to say \"I / me\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "ik",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: thank you + straight ahead.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Dank u wel. Rechtdoor",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "target": "Ik wil graag... Pardon. Graag gedaan",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Ja. Waar is...?",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: no + the hotel + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b092",
+      "target": "Nee. Het hotel. Tot ziens",
+      "items": [
+        "i007",
+        "i058",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: some water + the bus stop.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Water. De bushalte",
+      "items": [
+        "i009",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"where is...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Waar is...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the hotel\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the bus stop\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de bushalte",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the square\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het plein",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"here\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hier",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"there\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "daar",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"straight ahead\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rechtdoor",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Pardon",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"good evening\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Goedenavond",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"good night\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Goedenacht",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"how are you? (informal)\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hoe gaat het?",
+      "items": [
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'm well\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Het gaat goed",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"and you? (informal)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"thank you very much\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"see you soon\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a stroopwafel (Dutch waffle biscuit)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een stroopwafel",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a croissant\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "een croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"bread\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "het brood",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'll take...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik neem...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the (common gender)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "de",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"what is your name? (polite)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hoe heet u?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"my name is...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ik heet...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"nice to meet you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Aangenaam",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I / me\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ik",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 8. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

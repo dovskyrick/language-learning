@@ -1,0 +1,1810 @@
+{
+  "lesson": 21,
+  "title": "At the hotel",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the hotel: a room, the key, for three nights, breakfast. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"a room\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Pokój",
+      "items": [
+        "i001",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"a room\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"a room\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "późno",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + a room + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Pokój. Dziękuję",
+      "items": [
+        "i002",
+        "i161",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Pokój",
+      "items": [
+        "i004",
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"the key\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"a room\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"together\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "razem",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the key\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"of course\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "oczywiście",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + the key + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Klucz. Tak",
+      "items": [
+        "i005",
+        "i162",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Pokój",
+      "items": [
+        "i007",
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"for three nights\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the key\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"for three nights\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a glass\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "szklanka",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"for three nights\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"shall we go?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Idziemy?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + for three nights + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Na trzy noce. Woda",
+      "items": [
+        "i008",
+        "i163",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Pokój",
+      "items": [
+        "i010",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"breakfast\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"for three nights\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"breakfast\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"have a good evening\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Miłego wieczoru",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"breakfast\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: one + breakfast + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Śniadanie. I",
+      "items": [
+        "i011",
+        "i164",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "jest druga",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Pokój",
+      "items": [
+        "i013",
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"the reception\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"breakfast\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the reception\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"already\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "już",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"the reception\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: for you (polite) + the reception + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Dla pana. Recepcja. Trochę",
+      "items": [
+        "i014",
+        "i165",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Polish: how do you say \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now put these together: one more + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Jeszcze jeden. Pokój",
+      "items": [
+        "i016",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"a room\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To express \"a lift\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the reception\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Polish phrase for \"a lift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"my wife\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"a lift\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: what is your name? (polite) + a lift + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jak się pan nazywa? Winda. Nazywam się...",
+      "items": [
+        "i017",
+        "i166",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Polish review. Say \"my husband\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"the key\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "The Polish phrase for \"the bathroom\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Polish word for \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"the bathroom\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"my children\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"the bathroom\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + a lift.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Winda",
+      "items": [
+        "i019",
+        "i166"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + the bathroom + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Ja. Łazienka. Pan",
+      "items": [
+        "i020",
+        "i167",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"for three nights\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "You say \"available / free (masculine)\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Polish, how do you say \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"available / free (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Polish. How do you say \"my brother\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"available / free (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"a reservation\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "rezerwacja",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. Łazienka",
+      "items": [
+        "i022",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + available / free (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Oto. Wolny. Pani",
+      "items": [
+        "i023",
+        "i168",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Polish phrase for \"breakfast\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"a table for two\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "stolik dla dwóch osób",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"available / free (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Pokój",
+      "items": [
+        "i025",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: I am from... + the key + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Jestem z... Klucz. Jestem...",
+      "items": [
+        "i026",
+        "i162",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"the menu\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + for three nights.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Na trzy noce",
+      "items": [
+        "i028",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: English + breakfast + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Angielski. Śniadanie. Mieszkam w...",
+      "items": [
+        "i029",
+        "i164",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the reception\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: Warsaw + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Warszawa. Recepcja",
+      "items": [
+        "i031",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Polish: how do you say \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "rachunek",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + a lift + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Winda. Dwa",
+      "items": [
+        "i032",
+        "i166",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. Łazienka",
+      "items": [
+        "i034",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: four + available / free (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Cztery. Wolny. Pięć",
+      "items": [
+        "i035",
+        "i168",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"is it far?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Czy to daleko?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: one euro + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Jedno euro. Pokój",
+      "items": [
+        "i037",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Polish word for \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a newspaper + the key + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Gazeta. Klucz. Znaczek",
+      "items": [
+        "i038",
+        "i162",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Polish review. Say \"the bus\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + for three nights.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Na trzy noce",
+      "items": [
+        "i040",
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + breakfast + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Śniadanie. Rogalik",
+      "items": [
+        "i041",
+        "i164",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Polish: bread + the reception.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Chleb. Recepcja",
+      "items": [
+        "i043",
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"the town centre\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the bathroom\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + a lift + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Winda. Jedna",
+      "items": [
+        "i044",
+        "i166",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. Łazienka",
+      "items": [
+        "i046",
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + available / free (masculine) + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Wolny. Bardzo dobre",
+      "items": [
+        "i047",
+        "i168",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobry wieczór. Pokój",
+      "items": [
+        "i049",
+        "i161"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pokój",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the key\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "klucz",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"for three nights\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "na trzy noce",
+      "items": [
+        "i163"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"breakfast\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "śniadanie",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the reception\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "recepcja",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a lift\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "winda",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the bathroom\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "łazienka",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"available / free (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "wolny",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"late\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "późno",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"together\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "razem",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"of course\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "oczywiście",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a glass\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "szklanka",
+      "items": [
+        "i155"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"shall we go?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Idziemy?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Miłego wieczoru",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"it is two o'clock\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "jest druga",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"already\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "już",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the family\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rodzina",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"my wife\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moja żona",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"my husband\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mój mąż",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"my children\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "moje dzieci",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"my brother\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mój brat",
+      "items": [
+        "i148"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"a reservation\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rezerwacja",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"a table for two\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "stolik dla dwóch osób",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the menu\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "menu",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "rachunek",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"is it far?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Czy to daleko?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the bus\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the town centre\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 21. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

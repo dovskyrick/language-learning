@@ -1,0 +1,1805 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Duży. Mały",
+      "items": [
+        "i193",
+        "i194"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"big\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Duży",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"big\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"big\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"at what time?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "O której godzinie?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + big + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Duży. Dziękuję",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Duży",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"small (masculine)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"big\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"the port\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "port",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"small (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"a return ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "bilet powrotny",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + small (masculine) + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Mały. Tak",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Duży",
+      "items": [
+        "i007",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"red (masculine)\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "ny",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "wony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"small (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"red (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"the beach\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "plaża",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"red (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "pomost",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + red (masculine) + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Czerwony. Woda",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Duży",
+      "items": [
+        "i010",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"too expensive\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"red (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"the boat\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "łódź",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"too expensive\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "wyspa",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: one + too expensive + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Zbyt drogo. I",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Duży",
+      "items": [
+        "i013",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"I'll take it\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"too expensive\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"I'll take it\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"let's go!\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Chodźmy!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons in Polish: how do you say \"the rain\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Make a new sentence with: for you (polite) + I'll take it + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "target": "Dla pana. Biorę to. Trochę",
+      "items": [
+        "i014",
+        "i197",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"big\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "To express \"the size\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"I'll take it\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Polish phrase for \"the size\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"the sea\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "How would you express \"the size\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Now put these together: one more + I'll take it.",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "Jeszcze jeden. Biorę to",
+      "items": [
+        "i016",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick Polish review. Say \"the wind\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"small (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "The Polish phrase for \"the fitting room\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Polish word for \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"the fitting room\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"it is raining\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say \"the fitting room\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Try this combination: what is your name? (polite) + I'll take it + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b055",
+      "target": "Jak się pan nazywa? Biorę to. Nazywam się...",
+      "items": [
+        "i017",
+        "i197",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + the size.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Rozmiar",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "You say \"a gift\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"red (masculine)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Polish, how do you say \"the fitting room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"a gift\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What is \"a gift\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Polish. How do you say \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"shall we go?\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Idziemy?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I / me + the size + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Ja. Rozmiar. Pan",
+      "items": [
+        "i020",
+        "i198",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. Przymierzalnia",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + a gift + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Oto. Prezent. Pani",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Polish phrase for \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "How would you express \"a gift\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Refresh your memory: \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Miłego wieczoru",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Duży",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From the previous lessons: \"it is two o'clock\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "jest druga",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: I am from... + small (masculine) + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Jestem z... Mały. Jestem...",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Czerwony",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: English + too expensive + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Angielski. Zbyt drogo. Mieszkam w...",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"I'll take it\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons in Polish: how do you say \"already\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "już",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now put these together: Warsaw + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Warszawa. Biorę to",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + the size + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Rozmiar. Dwa",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. Przymierzalnia",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"the cheese\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "ser",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: four + a gift + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Cztery. Prezent. Pięć",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Polish word for \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: one euro + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jedno euro. Duży",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick Polish review. Say \"the chocolate\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "czekolada",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: a newspaper + small (masculine) + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Gazeta. Mały. Znaczek",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Czerwony",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + too expensive + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Zbyt drogo. Rogalik",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"the vegetables\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "warzywa",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"the fitting room\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Say it in Polish: bread + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chleb. Biorę to",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + the size + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Rozmiar. Jedna",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. Przymierzalnia",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + a gift + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Prezent. Bardzo dobre",
+      "items": [
+        "i047",
+        "i200",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"big\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "duży",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"small (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mały",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"red (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "czerwony",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"too expensive\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zbyt drogo",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'll take it\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Biorę to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rozmiar",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the fitting room\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "przymierzalnia",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a gift\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "prezent",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"at what time?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "O której godzinie?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the port\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "port",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a return ticket\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bilet powrotny",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the beach\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "plaża",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the pier / quay\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pomost",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the boat\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "łódź",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the island\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "wyspa",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"let's go!\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Chodźmy!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the rain\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "deszcz",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the sea\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "morze",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the wind\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "wiatr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"it is raining\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Pada deszcz",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the weather is nice\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jest ładna pogoda",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"shall we go?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Idziemy?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"have a good evening\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Miłego wieczoru",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"it is two o'clock\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jest druga",
+      "items": [
+        "i158"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"already\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "już",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the cheese\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ser",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the chocolate\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "czekolada",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the vegetables\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "warzywa",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 25. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

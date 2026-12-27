@@ -1,0 +1,1756 @@
+{
+  "lesson": 6,
+  "title": "At the bakery",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the bakery: I want, bread, a a pączek (Polish doughnut), one or two. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Biorę... Pączek",
+      "items": [
+        "i044",
+        "i041"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Biorę... Ciastko",
+      "items": [
+        "i044",
+        "i046"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "To jest bardzo dobre. Bardzo dobre",
+      "items": [
+        "i047",
+        "i048"
+      ],
+      "pause": 0.73
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"a pączek (Polish doughnut)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Pączek",
+      "items": [
+        "i001",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"a pączek (Polish doughnut)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"a pączek (Polish doughnut)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"four\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "cztery",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + a pączek (Polish doughnut) + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Pączek. Dziękuję",
+      "items": [
+        "i002",
+        "i041",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Pączek",
+      "items": [
+        "i004",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"a croissant\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"a pączek (Polish doughnut)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"five\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "pięć",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"a croissant\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try to say: you're welcome / here you are + a croissant + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Proszę. Rogalik. Tak",
+      "items": [
+        "i005",
+        "i042",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Polish review. Say \"one euro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "jedno euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Pączek",
+      "items": [
+        "i007",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"bread\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"a croissant\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"a newspaper\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "gazeta",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"bread\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: goodbye + bread + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Do widzenia. Chleb. Woda",
+      "items": [
+        "i008",
+        "i043",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: how much is it? + a pączek (Polish doughnut).",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Ile to kosztuje? Pączek",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Polish: \"I'll take...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Polish. How do you say \"a stamp\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "znaczek",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"bread\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"I'll take...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Combine these ideas: one + I'll take... + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Jeden. Biorę... I",
+      "items": [
+        "i011",
+        "i044",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"that's all\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "To wszystko",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Polish: a tea + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Herbata. Pączek",
+      "items": [
+        "i013",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"one / a (feminine)\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"I'll take...\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"one / a (feminine)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "dwa",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Polish, how do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Make a new sentence with: for you (polite) + one / a (feminine) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Dla pana. Jedna. Trochę",
+      "items": [
+        "i014",
+        "i045",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: one more + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Jeszcze jeden. Pączek",
+      "items": [
+        "i016",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "To express \"a pastry\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"a pączek (Polish doughnut)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"one / a (feminine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Polish phrase for \"a pastry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "How would you express \"a pastry\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"three\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "trzy",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try this combination: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Jak się pan nazywa? Ciastko. Nazywam się...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Polish: how do you say \"I am...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "The Polish phrase for \"it is very good\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"a croissant\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Polish word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"it is very good\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Say \"it is very good\" in Polish.",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"Polish (male)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now build a new sentence: nice to meet you + a pastry.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Miło mi. Ciastko",
+      "items": [
+        "i019",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + it is very good + you (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b055",
+      "target": "Ja. To jest bardzo dobre. Pan",
+      "items": [
+        "i020",
+        "i047",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "You say \"very good\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Bardzo dobre",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Bardzo dobre",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"bread\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Polish, how do you say \"it is very good\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"very good\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Bardzo dobre",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What is \"very good\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Bardzo dobre",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Polish review. Say \"English\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: a friend (male) + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Przyjaciel. To jest bardzo dobre",
+      "items": [
+        "i022",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"I live in...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + very good + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Oto. Bardzo dobre. Pani",
+      "items": [
+        "i023",
+        "i048",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Polish phrase for \"I'll take...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "How would you express \"very good\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Bardzo dobre",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Build a phrase: where are you from? (informal) + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Skąd jesteś? Pączek",
+      "items": [
+        "i025",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Polish. How do you say \"Warsaw\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Combine these ideas: I am from... + a croissant + London.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Jestem z... Rogalik. Londyn",
+      "items": [
+        "i026",
+        "i042",
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Polish: hello / good morning + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Dzień dobry. Chleb",
+      "items": [
+        "i001",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: a coffee, please + I'll take... + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Kawa, proszę. Biorę... Dziękuję",
+      "items": [
+        "i002",
+        "i044",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now put these together: I would like... + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Chciałbym... Jedna",
+      "items": [
+        "i004",
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"one / a (feminine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"thank you\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Dziękuję",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try this combination: you're welcome / here you are + a pastry + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Proszę. Ciastko. Tak",
+      "items": [
+        "i005",
+        "i046",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: no + it is very good.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Nie. To jest bardzo dobre",
+      "items": [
+        "i007",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Try to say: goodbye + very good + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Do widzenia. Bardzo dobre. Woda",
+      "items": [
+        "i008",
+        "i048",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Chciałbym...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: how much is it? + a pączek (Polish doughnut).",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Ile to kosztuje? Pączek",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What's the Polish word for \"a pastry\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: one + a croissant + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Jeden. Rogalik. I",
+      "items": [
+        "i011",
+        "i042",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: a tea + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Herbata. Chleb",
+      "items": [
+        "i013",
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Proszę",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: for you (polite) + I'll take... + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Dla pana. Biorę... Trochę",
+      "items": [
+        "i014",
+        "i044",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Say it in Polish: one more + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Jeszcze jeden. Jedna",
+      "items": [
+        "i016",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Make a new sentence with: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Jak się pan nazywa? Ciastko. Nazywam się...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Do you remember how to say \"it is very good\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Polish: how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Tak",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now put these together: nice to meet you + it is very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Miło mi. To jest bardzo dobre",
+      "items": [
+        "i019",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try this combination: I / me + very good + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Ja. Bardzo dobre. Pan",
+      "items": [
+        "i020",
+        "i048",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: a friend (male) + a pączek (Polish doughnut).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Przyjaciel. Pączek",
+      "items": [
+        "i022",
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: here is + a croissant + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Oto. Rogalik. Pani",
+      "items": [
+        "i023",
+        "i042",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Put it together: where are you from? (informal) + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Skąd jesteś? Chleb",
+      "items": [
+        "i025",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a pączek (Polish doughnut)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pączek",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a croissant\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rogalik",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"bread\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "chleb",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'll take...\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Biorę...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"one / a (feminine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedna",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a pastry\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ciastko",
+      "items": [
+        "i046"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"it is very good\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "to jest bardzo dobre",
+      "items": [
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"very good\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Bardzo dobre",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"four\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "cztery",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"five\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pięć",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"one euro\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jedno euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a newspaper\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "gazeta",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a stamp\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "znaczek",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"that's all\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "To wszystko",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"two\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dwa",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"three\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "trzy",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I am...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"Polish (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"English\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I live in...\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"Warsaw\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dziękuję",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"I would like...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Chciałbym...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"you're welcome / here you are\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Proszę",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"yes\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tak",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 6. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

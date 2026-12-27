@@ -1,0 +1,1681 @@
+{
+  "lesson": 3,
+  "title": "Meeting someone at the next table",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Meeting someone at the next table: names, nice to meet you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Du. En venn",
+      "items": [
+        "i021",
+        "i022"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"what is your name? (polite)\" in Norwegian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgen. Hva heter du?",
+      "items": [
+        "i001",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Norwegian word for \"what is your name? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"what is your name? (polite)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Let's look back at Norwegian. How do you say \"how much is it?\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b007",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + what is your name? (polite) + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, takk. Hva heter du? Takk",
+      "items": [
+        "i002",
+        "i017",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + what is your name? (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Jeg vil gjerne... Hva heter du?",
+      "items": [
+        "i004",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Norwegian phrase for \"my name is...\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"what is your name? (polite)\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"my name is...\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Earlier you learned \"one\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Norwegian, how do you say \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + my name is... + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b015",
+      "target": "Vær så god. Jeg heter... Ja",
+      "items": [
+        "i005",
+        "i018",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Build a phrase: no + what is your name? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Nei. Hva heter du?",
+      "items": [
+        "i007",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "You say \"nice to meet you\" in Norwegian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Refresh your memory: \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"my name is...\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"nice to meet you\" in Norwegian?",
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Give me the Norwegian phrase for \"nice to meet you\".",
+      "pause": 5
+    },
+    {
+      "beat": "b021",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "Combine these ideas: goodbye + nice to meet you + some water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b022",
+      "target": "Ha det. Hyggelig å møte deg. Vann",
+      "items": [
+        "i008",
+        "i019",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Say it in Norwegian: a tea + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "En te. Hva heter du?",
+      "items": [
+        "i013",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Here is the Norwegian phrase for \"I / me\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "From the previous lessons: \"a tea\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How would you express \"nice to meet you\" in Norwegian?",
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"I / me\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Norwegian word for \"I / me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Make a new sentence with: for you (polite) + I / me + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "target": "For deg. Jeg. Litt",
+      "items": [
+        "i014",
+        "i020",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Now put these together: one more + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "En til. Hva heter du?",
+      "items": [
+        "i016",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "For \"you (polite)\" in Norwegian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "From earlier lessons in Norwegian: how do you say \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Do you remember how to say \"I / me\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"you (polite)\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"you (polite)\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Try this combination: hello / good morning + you (polite) + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b036",
+      "target": "God morgen. Du. En kaffe, takk",
+      "items": [
+        "i001",
+        "i021",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now build a new sentence: thank you + what is your name? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Takk. Hva heter du?",
+      "items": [
+        "i003",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Listen in Norwegian: \"a friend (male)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Do you still remember how to say \"a little\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "In Norwegian, how do you say \"you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"a friend (male)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"what is your name? (polite)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Norwegian phrase for \"a friend (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Try to say: I would like... + a friend (male) + you're welcome / here you are.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b044",
+      "target": "Jeg vil gjerne... En venn. Vær så god",
+      "items": [
+        "i004",
+        "i022",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "A quick Norwegian review. Say \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "In Norwegian, to say \"here is\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"a friend (male)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"here is\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What's the Norwegian word for \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Do you remember how to say \"here is\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Put it together: yes + a friend (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Ja. En venn",
+      "items": [
+        "i006",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "What was \"some water\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Now a new sentence: no + here is + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b053",
+      "target": "Nei. Her er. Ha det",
+      "items": [
+        "i007",
+        "i023",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Here is how to say \"madam / Mrs\" in Norwegian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"here is\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Tell me \"madam / Mrs\" in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "In Norwegian, how do you say \"nice to meet you\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Can you say \"madam / Mrs\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Let's look back at Norwegian. How do you say \"a coffee, please\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "En kaffe, takk",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Build a phrase: how much is it? + here is.",
+      "pause": 6
+    },
+    {
+      "beat": "b060",
+      "target": "Hvor mye koster det? Her er",
+      "items": [
+        "i010",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Combine these ideas: one + madam / Mrs + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "En. Fru. Og",
+      "items": [
+        "i011",
+        "i024",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Say it in Norwegian: hello / good morning + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "God morgen. Hva heter du?",
+      "items": [
+        "i001",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Make a new sentence with: thank you + my name is... + I would like....",
+      "pause": 6
+    },
+    {
+      "beat": "b063",
+      "target": "Takk. Jeg heter... Jeg vil gjerne...",
+      "items": [
+        "i003",
+        "i018",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "What is \"madam / Mrs\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Norwegian phrase for \"I / me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Earlier you learned \"thank you\" in Norwegian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Takk",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now put these together: you're welcome / here you are + nice to meet you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b067",
+      "target": "Vær så god. Hyggelig å møte deg",
+      "items": [
+        "i005",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Try this combination: yes + I / me + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Ja. Jeg. Nei",
+      "items": [
+        "i006",
+        "i020",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Now build a new sentence: goodbye + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Ha det. Du",
+      "items": [
+        "i008",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Try to say: some water + a friend (male) + how much is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Vann. En venn. Hvor mye koster det?",
+      "items": [
+        "i009",
+        "i022",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "How would you express \"you (polite)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Refresh your memory: \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Jeg vil gjerne...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: one + here is.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "En. Her er",
+      "items": [
+        "i011",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: and + madam / Mrs + a tea.",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Og. Fru. En te",
+      "items": [
+        "i012",
+        "i024",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Build a phrase: for you (polite) + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "For deg. Hva heter du?",
+      "items": [
+        "i014",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Combine these ideas: a little + my name is... + one more.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Litt. Jeg heter... En til",
+      "items": [
+        "i015",
+        "i018",
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Say it in Norwegian: hello / good morning + nice to meet you.",
+      "pause": 6
+    },
+    {
+      "beat": "b077",
+      "target": "God morgen. Hyggelig å møte deg",
+      "items": [
+        "i001",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "How do you say \"a friend (male)\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "From the previous lessons: \"you're welcome / here you are\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Vær så god",
+      "items": [
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Make a new sentence with: a coffee, please + I / me + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "En kaffe, takk. Jeg. Ja",
+      "items": [
+        "i002",
+        "i020",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now put these together: no + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Nei. Du",
+      "items": [
+        "i007",
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Try this combination: goodbye + a friend (male) + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Ha det. En venn. Vann",
+      "items": [
+        "i008",
+        "i022",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: how much is it? + here is.",
+      "pause": 6
+    },
+    {
+      "beat": "b083",
+      "target": "Hvor mye koster det? Her er",
+      "items": [
+        "i010",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "From earlier lessons in Norwegian: how do you say \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Ja",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "What's the Norwegian word for \"here is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: one + madam / Mrs + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "En. Fru. Og",
+      "items": [
+        "i011",
+        "i024",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: a tea + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "En te. Hva heter du?",
+      "items": [
+        "i013",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now a new sentence: for you (polite) + my name is... + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "For deg. Jeg heter... Litt",
+      "items": [
+        "i014",
+        "i018",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Build a phrase: one more + nice to meet you.",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "En til. Hyggelig å møte deg",
+      "items": [
+        "i016",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Combine these ideas: hello / good morning + I / me + a coffee, please.",
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "target": "God morgen. Jeg. En kaffe, takk",
+      "items": [
+        "i001",
+        "i020",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Norwegian: thank you + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Takk. Du",
+      "items": [
+        "i003",
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Do you remember how to say \"madam / Mrs\" in Norwegian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Make a new sentence with: I would like... + a friend (male) + you're welcome / here you are.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b093",
+      "target": "Jeg vil gjerne... En venn. Vær så god",
+      "items": [
+        "i004",
+        "i022",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"what is your name? (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hva heter du?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg heter...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"nice to meet you\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hyggelig å møte deg",
+      "items": [
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"I / me\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jeg",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "du",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a friend (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en venn",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"here is\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "her er",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"madam / Mrs\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "fru",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"how much is it?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hvor mye koster det?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"one\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"and\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "og",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a tea\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En te",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "for deg",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a little\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "litt",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"one more\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "en til",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"some water\". Say it in Norwegian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vann",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a coffee, please\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "En kaffe, takk",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"thank you\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Takk",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"I would like...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jeg vil gjerne...",
+      "items": [
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Excellent. Lesson 3 is done. Ready for the next one?",
+      "pause": 1.6
+    }
+  ]
+}

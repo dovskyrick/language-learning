@@ -1,0 +1,1707 @@
+{
+  "lesson": 3,
+  "title": "Meeting someone at the next table",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Meeting someone at the next table: names, nice to meet you. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Já",
+      "items": [
+        "i020"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Vy. Přítel",
+      "items": [
+        "i021",
+        "i022"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"what is your name? (polite)\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Jak se jmenujete?",
+      "items": [
+        "i001",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"what is your name? (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"what is your name? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"how much is it?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Kolik to stojí?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + what is your name? (polite) + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Jak se jmenujete? Děkuji",
+      "items": [
+        "i002",
+        "i017",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Jak se jmenujete?",
+      "items": [
+        "i004",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"my name is...\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"what is your name? (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"my name is...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"one\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Put it together: you're welcome / here you are + my name is... + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Prosím. Jmenuji se... Ano",
+      "items": [
+        "i005",
+        "i018",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: no + what is your name? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Ne. Jak se jmenujete?",
+      "items": [
+        "i007",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Listen, then repeat in Czech: \"nice to meet you\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Let's look back at Czech. How do you say \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "a",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"my name is...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"nice to meet you\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Tell me \"nice to meet you\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Build a phrase: goodbye + nice to meet you + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b022",
+      "target": "Na shledanou. Těší mě. Voda",
+      "items": [
+        "i008",
+        "i019",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: a tea + what is your name? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Čaj. Jak se jmenujete?",
+      "items": [
+        "i013",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "This is how you say \"I / me\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Earlier you learned \"a tea\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Čaj",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "In Czech, how do you say \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"I / me\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"I / me\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Say it in Czech: for you (polite) + I / me + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "target": "Pro vás. Já. Trochu",
+      "items": [
+        "i014",
+        "i020",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one more + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "Ještě jeden. Jak se jmenujete?",
+      "items": [
+        "i016",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "To express \"you (polite)\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "pro vás",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Give me the Czech phrase for \"I / me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "How would you express \"you (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "How do you say \"you (polite)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Now put these together: hello / good morning + you (polite) + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "Dobrý den. Vy. Kávu, prosím",
+      "items": [
+        "i001",
+        "i021",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Try this combination: thank you + what is your name? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "target": "Děkuji. Jak se jmenujete?",
+      "items": [
+        "i003",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "The Czech phrase for \"a friend (male)\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From the previous lessons: \"a little\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "trochu",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "What's the Czech word for \"you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Do you remember how to say \"a friend (male)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Say \"what is your name? (polite)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Tell me \"a friend (male)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Now build a new sentence: I would like... + a friend (male) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Chtěl bych... Přítel. Prosím",
+      "items": [
+        "i004",
+        "i022",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "From earlier lessons in Czech: how do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "ještě jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "You say \"here is\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "In Czech, how do you say \"a friend (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Can you say \"here is\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "What is \"my name is...\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Give me the Czech phrase for \"here is\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Try to say: yes + a friend (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Ano. Přítel",
+      "items": [
+        "i006",
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you still remember how to say \"some water\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "voda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Put it together: no + here is + goodbye.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b053",
+      "target": "Ne. Tady je. Na shledanou",
+      "items": [
+        "i007",
+        "i023",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "Here is the Czech phrase for \"madam / Mrs\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"here is\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "How do you say \"madam / Mrs\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "What's the Czech word for \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Do you remember how to say \"madam / Mrs\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "A quick Czech review. Say \"a coffee, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now a new sentence: how much is it? + here is.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "Kolik to stojí? Tady je",
+      "items": [
+        "i010",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Build a phrase: one + madam / Mrs + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Jeden. Paní. A",
+      "items": [
+        "i011",
+        "i024",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Combine these ideas: hello / good morning + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Dobrý den. Jak se jmenujete?",
+      "items": [
+        "i001",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Say it in Czech: thank you + my name is... + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "Děkuji. Jmenuji se... Chtěl bych...",
+      "items": [
+        "i003",
+        "i018",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Say \"madam / Mrs\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Tell me \"I / me\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What was \"thank you\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Make a new sentence with: you're welcome / here you are + nice to meet you.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Prosím. Těší mě",
+      "items": [
+        "i005",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Now put these together: yes + I / me + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Ano. Já. Ne",
+      "items": [
+        "i006",
+        "i020",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Try this combination: goodbye + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Na shledanou. Vy",
+      "items": [
+        "i008",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: some water + a friend (male) + how much is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Voda. Přítel. Kolik to stojí?",
+      "items": [
+        "i009",
+        "i022",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "In Czech, how do you say \"you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Let's look back at Czech. How do you say \"I would like...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Try to say: one + here is.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Jeden. Tady je",
+      "items": [
+        "i011",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Put it together: and + madam / Mrs + a tea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "A. Paní. Čaj",
+      "items": [
+        "i012",
+        "i024",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: for you (polite) + what is your name? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Pro vás. Jak se jmenujete?",
+      "items": [
+        "i014",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Build a phrase: a little + my name is... + one more.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Trochu. Jmenuji se... Ještě jeden",
+      "items": [
+        "i015",
+        "i018",
+        "i016"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Combine these ideas: hello / good morning + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Dobrý den. Těší mě",
+      "items": [
+        "i001",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Can you say \"a friend (male)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Earlier you learned \"you're welcome / here you are\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Say it in Czech: a coffee, please + I / me + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Kávu, prosím. Já. Ano",
+      "items": [
+        "i002",
+        "i020",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Make a new sentence with: no + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Ne. Vy",
+      "items": [
+        "i007",
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Now put these together: goodbye + a friend (male) + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Na shledanou. Přítel. Voda",
+      "items": [
+        "i008",
+        "i022",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Try this combination: how much is it? + here is.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b083",
+      "target": "Kolik to stojí? Tady je",
+      "items": [
+        "i010",
+        "i023"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Refresh your memory: \"yes\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "What is \"here is\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Now build a new sentence: one + madam / Mrs + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Jeden. Paní. A",
+      "items": [
+        "i011",
+        "i024",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: a tea + what is your name? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Čaj. Jak se jmenujete?",
+      "items": [
+        "i013",
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Put it together: for you (polite) + my name is... + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Pro vás. Jmenuji se... Trochu",
+      "items": [
+        "i014",
+        "i018",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now a new sentence: one more + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Ještě jeden. Těší mě",
+      "items": [
+        "i016",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Build a phrase: hello / good morning + I / me + a coffee, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "Dobrý den. Já. Kávu, prosím",
+      "items": [
+        "i001",
+        "i020",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Combine these ideas: thank you + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Děkuji. Vy",
+      "items": [
+        "i003",
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Give me the Czech phrase for \"madam / Mrs\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Say it in Czech: I would like... + a friend (male) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "target": "Chtěl bych... Přítel. Prosím",
+      "items": [
+        "i004",
+        "i022",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"what is your name? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jak se jmenujete?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"my name is...\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jmenuji se...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"nice to meet you\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Těší mě",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I / me\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "já",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"you (polite)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vy",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a friend (male)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "přítel",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"here is\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tady je",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"madam / Mrs\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "paní",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"how much is it?\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kolik to stojí?",
+      "items": [
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"one\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jeden",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"and\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Čaj",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"for you (polite)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pro vás",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a little\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "trochu",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"one more\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ještě jeden",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"some water\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "voda",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a coffee, please\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Kávu, prosím",
+      "items": [
+        "i002"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"thank you\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Děkuji",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I would like...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Chtěl bych...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"you're welcome / here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Prosím",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"yes\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ano",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Nice work. You have finished lesson 3. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

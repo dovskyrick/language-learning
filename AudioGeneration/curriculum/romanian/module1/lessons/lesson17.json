@@ -1,0 +1,1781 @@
+{
+  "lesson": 17,
+  "title": "Food and drink",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Food and drink: fish, salad, wine, beer, something sweet. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"the wine\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Combine these ideas: hello / good morning + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bună dimineața. Vinul",
+      "items": [
+        "i001",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"the wine\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"the wine\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "What was \"the bill, please\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Nota, vă rog",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Say it in Romanian: a coffee, please + the wine + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "O cafea, vă rog. Vinul. Mulțumesc",
+      "items": [
+        "i002",
+        "i129",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Make a new sentence with: I would like... + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Aș dori... Vinul",
+      "items": [
+        "i004",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Romanian: \"the beer\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"the wine\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Romanian, how do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Let's look back at Romanian. How do you say \"a waiter\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "un ospătar",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"the beer\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Earlier you learned \"I would like to order...\" in Romanian. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Aș dori să comand...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now put these together: you're welcome / here you are + the beer + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Cu plăcere. Berea. Da",
+      "items": [
+        "i005",
+        "i130",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Try this combination: no + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nu. Vinul",
+      "items": [
+        "i007",
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"the salad\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"the beer\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Romanian phrase for \"the salad\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Refresh your memory: \"do you have...? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Aveți...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"the salad\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From the previous lessons: \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "o rezervare",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + the salad + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "La revedere. Salata. Apă",
+      "items": [
+        "i008",
+        "i131",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Try to say: how much is it? + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Cât costă? Vinul",
+      "items": [
+        "i010",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "To express \"the dessert\" in Romanian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"the salad\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Romanian word for \"the dessert\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From earlier lessons in Romanian: how do you say \"a table for two\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "target": "o masă pentru doi",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the dessert\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Put it together: one + the dessert + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Unu. Desertul. Și",
+      "items": [
+        "i011",
+        "i132",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Do you still remember how to say \"the menu\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "meniul",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now a new sentence: a tea + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Un ceai. Vinul",
+      "items": [
+        "i013",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "The Romanian phrase for \"the chicken\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the dessert\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the chicken\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "A quick Romanian review. Say \"the bill\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "nota",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Romanian, how do you say \"the chicken\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Build a phrase: for you (polite) + the chicken + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Pentru dumneavoastră. Puiul. Puțin",
+      "items": [
+        "i014",
+        "i133",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "What was \"the cheese\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "brânza",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Combine these ideas: one more + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Încă unul. Vinul",
+      "items": [
+        "i016",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"the wine\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "You say \"a carafe of water\" in Romanian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the chicken\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Romanian phrase for \"a carafe of water\".",
+      "pause": 5
+    },
+    {
+      "beat": "b045",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Let's look back at Romanian. How do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "ciocolata",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"a carafe of water\" in Romanian?",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Say it in Romanian: what is your name? (polite) + a carafe of water + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Cum vă numiți? Un ulcior cu apă. Mă numesc...",
+      "items": [
+        "i017",
+        "i134",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "Earlier you learned \"the vegetables\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "legumele",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"the beer\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Here is the Romanian phrase for \"the dish of the day\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Romanian word for \"a carafe of water\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"the dish of the day\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Refresh your memory: \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "carnea",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"the dish of the day\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Make a new sentence with: nice to meet you + a carafe of water.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Îmi pare bine. Un ulcior cu apă",
+      "items": [
+        "i019",
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now put these together: I / me + the dish of the day + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Eu. Felul zilei. Dumneavoastră",
+      "items": [
+        "i020",
+        "i135",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"the salad\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "For \"delicious (masculine)\" in Romanian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "os",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "cios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "licios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Romanian, how do you say \"the dish of the day\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"delicious (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From the previous lessons: \"the fish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "peștele",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"delicious (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "From earlier lessons in Romanian: how do you say \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Try this combination: a friend (male) + the dish of the day.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Un prieten. Felul zilei",
+      "items": [
+        "i022",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Romanian phrase for \"the dessert\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Do you still remember how to say \"this morning\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Now build a new sentence: here is + delicious (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Poftim. Delicios. Doamnă",
+      "items": [
+        "i023",
+        "i136",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"delicious (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Try to say: where are you from? (informal) + the wine.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "De unde ești? Vinul",
+      "items": [
+        "i025",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "A quick Romanian review. Say \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Put it together: I am from... + the beer + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Sunt din... Berea. Sunt...",
+      "items": [
+        "i026",
+        "i130",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now a new sentence: Romanian (male) + the salad.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Român. Salata",
+      "items": [
+        "i028",
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "How do you say \"the chicken\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Build a phrase: English + the dessert + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Engleză. Desertul. Locuiesc în...",
+      "items": [
+        "i029",
+        "i132",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "What was \"one o'clock / an hour\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Combine these ideas: Bucharest + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "București. Puiul",
+      "items": [
+        "i031",
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Say it in Romanian: London + a carafe of water + two.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Un ulcior cu apă. Doi",
+      "items": [
+        "i032",
+        "i134",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Make a new sentence with: three + the dish of the day.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Trei. Felul zilei",
+      "items": [
+        "i034",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Let's look back at Romanian. How do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Sunt bine",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Now put these together: four + delicious (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Patru. Delicios. Cinci",
+      "items": [
+        "i035",
+        "i136",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Romanian word for \"a carafe of water\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Try this combination: one euro + the wine.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Un euro. Vinul",
+      "items": [
+        "i037",
+        "i129"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Earlier you learned \"so-so\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Așa și așa",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: a newspaper + the beer + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un ziar. Berea. Un timbru",
+      "items": [
+        "i038",
+        "i130",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: that's all + the salad.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Atât. Salata",
+      "items": [
+        "i040",
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Put it together: a covrig (Romanian pretzel) + the dessert + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Un covrig. Desertul. Un croissant",
+      "items": [
+        "i041",
+        "i132",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Refresh your memory: \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Și tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"the dish of the day\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: bread + the chicken.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Pâine. Puiul",
+      "items": [
+        "i043",
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Build a phrase: I'll take... + a carafe of water + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Iau... Un ulcior cu apă. Una",
+      "items": [
+        "i044",
+        "i134",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Combine these ideas: a pastry + the dish of the day.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "O prăjitură. Felul zilei",
+      "items": [
+        "i046",
+        "i135"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Say it in Romanian: it is very good + delicious (masculine) + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Este foarte bun. Delicios. Foarte bun",
+      "items": [
+        "i047",
+        "i136",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Time for a short conversation. Respond aloud, then repeat the model.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the wine\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vinul",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the beer\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "berea",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the salad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the dessert\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "desertul",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the chicken\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "puiul",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a carafe of water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un ulcior cu apă",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the dish of the day\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "felul zilei",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"delicious (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "delicios",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the bill, please\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nota, vă rog",
+      "items": [
+        "i124"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a waiter\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "un ospătar",
+      "items": [
+        "i125"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"I would like to order...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Aș dori să comand...",
+      "items": [
+        "i126"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"do you have...? (polite)\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Aveți...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"a reservation\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o rezervare",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a table for two\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o masă pentru doi",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the menu\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "meniul",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the bill\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "nota",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the cheese\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "brânza",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the chocolate\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ciocolata",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "legumele",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the meat\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "carnea",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the fish\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "peștele",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"this evening / tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"this morning\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"in the evening\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"one o'clock / an hour\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Great work. That is the end of lesson 17. See you next time.",
+      "pause": 1.6
+    }
+  ]
+}

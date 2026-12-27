@@ -1,0 +1,1797 @@
+{
+  "lesson": 13,
+  "title": "Numbers six to ten, giving a phone number",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Numbers six to ten, giving a phone number. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"six\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Sześć",
+      "items": [
+        "i001",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"six\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"six\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "dwie godziny",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + six + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Sześć. Dziękuję",
+      "items": [
+        "i002",
+        "i097",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Sześć",
+      "items": [
+        "i004",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"seven\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"six\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"what time is it?\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Która godzina?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"seven\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"noon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "południe",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + seven + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Siedem. Tak",
+      "items": [
+        "i005",
+        "i098",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Sześć",
+      "items": [
+        "i007",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"eight\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"seven\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"eight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"later\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "później",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"eight\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "dziś wieczorem",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + eight + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Osiem. Woda",
+      "items": [
+        "i008",
+        "i099",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + six.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Sześć",
+      "items": [
+        "i010",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"nine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"eight\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"nine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"this morning\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "dziś rano",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"nine\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: one + nine + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Dziewięć. I",
+      "items": [
+        "i011",
+        "i100",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Refresh your memory: \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "wieczorem",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Sześć",
+      "items": [
+        "i013",
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"ten\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"nine\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"ten\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"one o'clock / an hour\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "godzina",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"ten\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: for you (polite) + ten + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Dla pana. Dziesięć. Trochę",
+      "items": [
+        "i014",
+        "i101",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "From earlier lessons in Polish: how do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Czy to daleko?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Now put these together: one more + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Jeszcze jeden. Sześć",
+      "items": [
+        "i016",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"six\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "To express \"zero\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"ten\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Polish phrase for \"zero\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Do you still remember how to say \"the bus\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"zero\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try this combination: what is your name? (polite) + zero + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Jak się pan nazywa? Zero. Nazywam się...",
+      "items": [
+        "i017",
+        "i102",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "A quick Polish review. Say \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"seven\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "The Polish phrase for \"my phone number\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Polish word for \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"my phone number\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "What was \"a ticket\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "bilet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"my phone number\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + zero.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Zero",
+      "items": [
+        "i019",
+        "i102"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Try to say: I / me + my phone number + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b057",
+      "target": "Ja. Mój numer telefonu. Pan",
+      "items": [
+        "i020",
+        "i103",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"eight\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "You say \"what is your number? (polite)\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "In Polish, how do you say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"what is your number? (polite)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Polish. How do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Który przystanek?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"what is your number? (polite)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Earlier you learned \"excuse me (polite)\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + my phone number.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. Mój numer telefonu",
+      "items": [
+        "i022",
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + what is your number? (polite) + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Oto. Jaki jest pana numer? Pani",
+      "items": [
+        "i023",
+        "i104",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Polish phrase for \"nine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"what is your number? (polite)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Sześć",
+      "items": [
+        "i025",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: I am from... + seven + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Jestem z... Siedem. Jestem...",
+      "items": [
+        "i026",
+        "i098",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "From the previous lessons: \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Osiem",
+      "items": [
+        "i028",
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: English + nine + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Angielski. Dziewięć. Mieszkam w...",
+      "items": [
+        "i029",
+        "i100",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"ten\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: Warsaw + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Warszawa. Dziesięć",
+      "items": [
+        "i031",
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "From earlier lessons in Polish: how do you say \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + zero + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Zero. Dwa",
+      "items": [
+        "i032",
+        "i102",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + my phone number.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. Mój numer telefonu",
+      "items": [
+        "i034",
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: four + what is your number? (polite) + five.",
+      "pause": 6
+    },
+    {
+      "beat": "b080",
+      "target": "Cztery. Jaki jest pana numer? Pięć",
+      "items": [
+        "i035",
+        "i104",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Do you still remember how to say \"madam / Mrs\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "pani",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: one euro + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Jedno euro. Sześć",
+      "items": [
+        "i037",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Polish word for \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a newspaper + seven + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Gazeta. Siedem. Znaczek",
+      "items": [
+        "i038",
+        "i098",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "A quick Polish review. Say \"what is your name? (polite)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Jak się pan nazywa?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Osiem",
+      "items": [
+        "i040",
+        "i099"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + nine + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Dziewięć. Rogalik",
+      "items": [
+        "i041",
+        "i100",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Polish: bread + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Chleb. Dziesięć",
+      "items": [
+        "i043",
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What was \"my name is...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Nazywam się...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"my phone number\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + zero + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Zero. Jedna",
+      "items": [
+        "i044",
+        "i102",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + my phone number.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. Mój numer telefonu",
+      "items": [
+        "i046",
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + what is your number? (polite) + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Jaki jest pana numer? Bardzo dobre",
+      "items": [
+        "i047",
+        "i104",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: good evening + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Dobry wieczór. Sześć",
+      "items": [
+        "i049",
+        "i097"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"six\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"seven\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"eight\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"nine\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"ten\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"zero\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"my phone number\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"what is your number? (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"two o'clock / two hours\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dwie godziny",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"what time is it?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Która godzina?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"noon\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "południe",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"later\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "później",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"this evening / tonight\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dziś wieczorem",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dziś rano",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"in the evening\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "wieczorem",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"one o'clock / an hour\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "godzina",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Czy to daleko?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the bus\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "autobus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the town centre\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a ticket\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bilet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"which stop?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Który przystanek?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"excuse me (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"where is...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the hotel\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the bus stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"madam / Mrs\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pani",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"what is your name? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jak się pan nazywa?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 13. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

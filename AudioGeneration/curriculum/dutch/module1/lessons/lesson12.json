@@ -1,0 +1,1702 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Één uur. Twee uur",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Later",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "In de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"what time is it?\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Hoe laat is het?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"what time is it?\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"what time is it?\" in Dutch.",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"I get on\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Ik stap in",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + what time is it? + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Hoe laat is het? Dank u wel",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + what time is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Hoe laat is het?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"noon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"what time is it?\" in Dutch.",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"noon\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"I get off\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Ik stap uit",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"noon\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"the next stop\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "de volgende halte",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + noon + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Graag gedaan. Twaalf uur 's middags. Ja",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b017",
+      "target": "Nee. Hoe laat is het?",
+      "items": [
+        "i007",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"later\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"noon\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b019",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"later\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Dutch. How do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Is het ver?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"later\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"the bus\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "de bus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + later + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Tot ziens. Later. Water",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Dutch: how much is it? + what time is it?.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b025",
+      "target": "Hoeveel kost het? Hoe laat is het?",
+      "items": [
+        "i010",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "To express \"this evening / tonight\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "vond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "navond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"later\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Dutch word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "het centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"this evening / tonight\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "From the previous lessons: \"a ticket\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "een kaartje",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Make a new sentence with: one + this evening / tonight + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Één. Vanavond. En",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + what time is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b033",
+      "target": "Een thee. Hoe laat is het?",
+      "items": [
+        "i013",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "The Dutch phrase for \"this morning\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "gen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "morgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"this evening / tonight\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"this morning\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Dutch: how do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Welke halte?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Dutch, how do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Do you still remember how to say \"good (masculine)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "goed",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Can you say \"what time is it?\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Try this combination: for you (polite) + this morning + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Voor u. Vanmorgen. Een beetje",
+      "items": [
+        "i014",
+        "i093",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "You say \"in the evening\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"this morning\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Dutch phrase for \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "A quick Dutch review. Say \"now\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "How would you express \"in the evening\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "What was \"today\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "vandaag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"noon\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Now build a new sentence: one more + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Nog één. Vanmorgen",
+      "items": [
+        "i016",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Here is the Dutch phrase for \"one o'clock / an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Dutch word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Let's look back at Dutch. How do you say \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say \"one o'clock / an hour\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: what is your name? (polite) + this morning + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b055",
+      "target": "Hoe heet u? Vanmorgen. Ik heet...",
+      "items": [
+        "i017",
+        "i093",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Tell me \"later\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Earlier you learned \"so / well\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Dus",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "For \"two o'clock / two hours\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "twee uur",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "twee uur",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Dutch, how do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"two o'clock / two hours\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "twee uur",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Refresh your memory: \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Zo zo",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "What is \"two o'clock / two hours\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "twee uur",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Put it together: nice to meet you + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Aangenaam. Vanmorgen",
+      "items": [
+        "i019",
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: I / me + in the evening + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Ik. In de avond. U",
+      "items": [
+        "i020",
+        "i094",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Een vriend. Één uur",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Dutch phrase for \"this evening / tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "From the previous lessons: \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "En jij?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "How would you express \"two o'clock / two hours\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "twee uur",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Combine these ideas: here is + two o'clock / two hours + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Alstublieft. Twee uur. Mevrouw",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "From earlier lessons in Dutch: how do you say \"thank you very much\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Dank u wel heel erg",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Say it in Dutch: where are you from? (informal) + what time is it?.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b071",
+      "target": "Waar komt u vandaan? Hoe laat is het?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Make a new sentence with: I am from... + noon + I am....",
+      "pause": 8
+    },
+    {
+      "beat": "b072",
+      "target": "Ik kom uit... Twaalf uur 's middags. Ik ben...",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Dutch (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Nederlands. Later",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Do you still remember how to say \"see you soon\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Tot binnenkort",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"this morning\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: English + this evening / tonight + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Engels. Vanavond. Ik woon in...",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: Amsterdam + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Amsterdam. Vanmorgen",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + in the evening + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Londen. In de avond. Twee",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "A quick Dutch review. Say \"a tea\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "een thee",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Put it together: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Drie. Één uur",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now a new sentence: four + two o'clock / two hours + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Vier. Twee uur. Vijf",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Dutch word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What was \"for you (polite)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "voor u",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Build a phrase: one euro + what time is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Één euro. Hoe laat is het?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: a newspaper + noon + a stamp.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b085",
+      "target": "Een krant. Twaalf uur 's middags. Een postzegel",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Dutch: that's all + later.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Dat is alles. Later",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Let's look back at Dutch. How do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "een beetje",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Make a new sentence with: a stroopwafel (Dutch waffle biscuit) + this evening / tonight + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Een stroopwafel. Vanavond. Een croissant",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Now put these together: bread + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Het brood. Vanmorgen",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + in the evening + the (common gender).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Ik neem... In de avond. De",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Een gebakje. Één uur",
+      "items": [
+        "i046",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"what time is it?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Hoe laat is het?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"noon\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "twaalf uur 's middags",
+      "items": [
+        "i090"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"later\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "later",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"this evening / tonight\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "vanavond",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"this morning\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "vanmorgen",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"in the evening\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "in de avond",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"one o'clock / an hour\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "één uur",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"two o'clock / two hours\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "twee uur",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"I get on\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Ik stap in",
+      "items": [
+        "i085"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"I get off\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Ik stap uit",
+      "items": [
+        "i086"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"the next stop\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "de volgende halte",
+      "items": [
+        "i087"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"is it far?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Is het ver?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"the bus\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "de bus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"the town centre\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "het centrum",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"a ticket\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "een kaartje",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"which stop?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Welke halte?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"good (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "goed",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"now\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"today\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "vandaag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"tomorrow\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "That is the end of lesson 12. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

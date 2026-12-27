@@ -1,0 +1,1722 @@
+{
+  "lesson": 18,
+  "title": "Learning the language",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Learning the language: do you speak, slowly please, say it again, I don't understand. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Nasıl denir...? Anlıyorum",
+      "items": [
+        "i141",
+        "i143"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"do you speak Turkish? (polite)\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + do you speak Turkish? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Türkçe konuşuyor musunuz?",
+      "items": [
+        "i001",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"do you speak Turkish? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"do you speak Turkish? (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"the dish of the day\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + do you speak Turkish? (polite) + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Türkçe konuşuyor musunuz? Teşekkür ederim",
+      "items": [
+        "i002",
+        "i137",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + do you speak Turkish? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Türkçe konuşuyor musunuz?",
+      "items": [
+        "i004",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"I don't understand\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"do you speak Turkish? (polite)\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"I don't understand\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"delicious (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"I don't understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"the wine\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + I don't understand + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Anlamıyorum. Evet",
+      "items": [
+        "i005",
+        "i138",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + do you speak Turkish? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Türkçe konuşuyor musunuz?",
+      "items": [
+        "i007",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"more slowly, please\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"I don't understand\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"more slowly, please\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"the beer\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"more slowly, please\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"the salad\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + more slowly, please + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Daha yavaş, lütfen. Su",
+      "items": [
+        "i008",
+        "i139",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Now put these together: how much is it? + do you speak Turkish? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Ne kadar? Türkçe konuşuyor musunuz?",
+      "items": [
+        "i010",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Turkish phrase for \"can you repeat? (polite)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"more slowly, please\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"can you repeat? (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"the dessert\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What's the Turkish word for \"can you repeat? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Try this combination: one + can you repeat? (polite) + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Bir. Tekrar edebilir misiniz? Ve",
+      "items": [
+        "i011",
+        "i140",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"the chicken\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now build a new sentence: a tea + do you speak Turkish? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "Bir çay. Türkçe konuşuyor musunuz?",
+      "items": [
+        "i013",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "For \"how do you say...?\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Do you remember how to say \"can you repeat? (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b036",
+      "say": "Say \"how do you say...?\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Turkish: how do you say \"a carafe of water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "Tell me \"how do you say...?\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try to say: for you (polite) + how do you say...? + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Sizin için. Nasıl denir...? Biraz",
+      "items": [
+        "i014",
+        "i141",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"do you have...? (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Var mı...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Put it together: one more + do you speak Turkish? (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b041",
+      "target": "Bir tane daha. Türkçe konuşuyor musunuz?",
+      "items": [
+        "i016",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"do you speak Turkish? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Turkish: \"in Turkish\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Can you say \"how do you say...?\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What is \"in Turkish\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"a reservation\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Give me the Turkish phrase for \"in Turkish\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now a new sentence: what is your name? (polite) + in Turkish + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b048",
+      "target": "Adınız ne? Türkçe. Benim adım...",
+      "items": [
+        "i017",
+        "i142",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"a table for two\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"I don't understand\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "In Turkish, to say \"I understand\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "rum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "orum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "ıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "How do you say \"in Turkish\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "What's the Turkish word for \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"the menu\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "menü",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Do you remember how to say \"I understand\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Build a phrase: nice to meet you + in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Memnun oldum. Türkçe",
+      "items": [
+        "i019",
+        "i142"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Say \"more slowly, please\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Earlier you learned \"the bill\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "hesap",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"a word\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Tell me \"I understand\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "In Turkish, how do you say \"a word\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Refresh your memory: \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "telefon numaram",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Can you say \"a word\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: I / me + in Turkish + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Ben. Türkçe. Siz",
+      "items": [
+        "i020",
+        "i142",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Turkish: a friend (male) + I understand.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Bir arkadaş. Anlıyorum",
+      "items": [
+        "i022",
+        "i143"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "What is \"can you repeat? (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "From the previous lessons: \"what is your number? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Numaranız ne?",
+      "items": [
+        "i104"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Make a new sentence with: here is + a word + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Buyurun. Bir kelime. Hanımefendi",
+      "items": [
+        "i023",
+        "i144",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Give me the Turkish phrase for \"a word\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: where are you from? (informal) + do you speak Turkish? (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Nerelisin? Türkçe konuşuyor musunuz?",
+      "items": [
+        "i025",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From earlier lessons in Turkish: how do you say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "altı",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Try this combination: I am from... + I don't understand + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Ben ...lıyım... Anlamıyorum. Ben ...yım...",
+      "items": [
+        "i026",
+        "i138",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now build a new sentence: Turkish (male) + more slowly, please.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Türk. Daha yavaş, lütfen",
+      "items": [
+        "i028",
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "How would you express \"how do you say...?\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: English + can you repeat? (polite) + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "İngilizce. Tekrar edebilir misiniz? ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i140",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Do you still remember how to say \"seven\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "yedi",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Put it together: Istanbul + how do you say...?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "İstanbul. Nasıl denir...?",
+      "items": [
+        "i031",
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now a new sentence: London + in Turkish + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londra. Türkçe. Iki",
+      "items": [
+        "i032",
+        "i142",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: three + I understand.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Üç. Anlıyorum",
+      "items": [
+        "i034",
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "A quick Turkish review. Say \"straight ahead\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "dümdüz",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: four + a word + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Dört. Bir kelime. Beş",
+      "items": [
+        "i035",
+        "i144",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "How do you say \"in Turkish\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Say it in Turkish: one euro + do you speak Turkish? (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b083",
+      "target": "Bir euro. Türkçe konuşuyor musunuz?",
+      "items": [
+        "i037",
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "What was \"excuse me (polite)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Affedersiniz",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Make a new sentence with: a newspaper + I don't understand + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Bir gazete. Anlamıyorum. Bir pul",
+      "items": [
+        "i038",
+        "i138",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: that's all + more slowly, please.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Hepsi bu. Daha yavaş, lütfen",
+      "items": [
+        "i040",
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + can you repeat? (polite) + a croissant.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bir simit. Tekrar edebilir misiniz? Bir kruvasan",
+      "items": [
+        "i041",
+        "i140",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Let's look back at Turkish. How do you say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Nerede...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: bread + how do you say...?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Ekmek. Nasıl denir...?",
+      "items": [
+        "i043",
+        "i141"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "What's the Turkish word for \"I understand\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try to say: I'll take... + in Turkish + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Alıyorum... Türkçe. Bir adet",
+      "items": [
+        "i044",
+        "i142",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Put it together: a pastry + I understand.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Bir hamur işi. Anlıyorum",
+      "items": [
+        "i046",
+        "i143"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a new sentence: it is very good + a word + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Çok lezzetli. Bir kelime. Çok iyi",
+      "items": [
+        "i047",
+        "i144",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"do you speak Turkish? (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Türkçe konuşuyor musunuz?",
+      "items": [
+        "i137"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"I don't understand\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Anlamıyorum",
+      "items": [
+        "i138"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"more slowly, please\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Daha yavaş, lütfen",
+      "items": [
+        "i139"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"can you repeat? (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tekrar edebilir misiniz?",
+      "items": [
+        "i140"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"how do you say...?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Nasıl denir...?",
+      "items": [
+        "i141"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"in Turkish\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Türkçe",
+      "items": [
+        "i142"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"I understand\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Anlıyorum",
+      "items": [
+        "i143"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a word\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir kelime",
+      "items": [
+        "i144"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the dish of the day\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "günün yemeği",
+      "items": [
+        "i135"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"delicious (masculine)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "lezzetli",
+      "items": [
+        "i136"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the wine\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "şarap",
+      "items": [
+        "i129"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the beer\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bira",
+      "items": [
+        "i130"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the salad\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "salata",
+      "items": [
+        "i131"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the dessert\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tatlı",
+      "items": [
+        "i132"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the chicken\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tavuk",
+      "items": [
+        "i133"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a carafe of water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir sürahi su",
+      "items": [
+        "i134"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"do you have...? (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Var mı...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a reservation\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a table for two\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the menu\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "menü",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the bill\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hesap",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 18. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

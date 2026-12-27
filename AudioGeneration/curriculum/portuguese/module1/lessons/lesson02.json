@@ -1,0 +1,1612 @@
+{
+  "lesson": 2,
+  "title": "Ordering more",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Ordering more: water, a coffee for a friend, yes and no, how much it costs. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Água",
+      "items": [
+        "i009"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Um chá. Para si",
+      "items": [
+        "i013",
+        "i014"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Um",
+      "items": [
+        "i011"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"some water\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. Água",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"some water\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Make a new sentence with: a coffee, please + some water + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b007",
+      "target": "Um café, por favor. Água. Obrigado",
+      "items": [
+        "i002",
+        "i009",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "From earlier lessons in Portuguese: how do you say \"no\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "target": "Não",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... Água",
+      "items": [
+        "i004",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"how much is it?\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"some water\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"how much is it?\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Try this combination: you're welcome / here you are + how much is it? + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b013",
+      "target": "De nada. Quanto custa? Sim",
+      "items": [
+        "i005",
+        "i010",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"how much is it?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: goodbye + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "Adeus. Água",
+      "items": [
+        "i008",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: hello / good morning + how much is it? + a coffee, please.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b016",
+      "target": "Bom dia. Quanto custa? Um café, por favor",
+      "items": [
+        "i001",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Here is how to say \"one\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "How would you express \"how much is it?\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How do you say \"one\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Do you still remember how to say \"goodbye\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Adeus",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What's the Portuguese word for \"one\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Put it together: thank you + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Obrigado. Água",
+      "items": [
+        "i003",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: I would like... + how much is it? + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Gostaria... Quanto custa? De nada",
+      "items": [
+        "i004",
+        "i010",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Listen, then repeat in Portuguese: \"and\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: yes + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Sim. Água",
+      "items": [
+        "i006",
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Do you remember how to say \"one\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "Say \"and\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me \"and\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick Portuguese review. Say \"hello / good morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Bom dia",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Combine these ideas: no + how much is it? + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b030",
+      "target": "Não. Quanto custa? Um café, por favor",
+      "items": [
+        "i007",
+        "i010",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "This is how you say \"a tea\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Portuguese: a tea + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Um chá. Água",
+      "items": [
+        "i013",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "In Portuguese, how do you say \"and\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Can you say \"a tea\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What is \"a tea\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Make a new sentence with: thank you + how much is it? + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "target": "Obrigado. Quanto custa? Gostaria...",
+      "items": [
+        "i003",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Now put these together: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "De nada. Um",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "To express \"for you (polite)\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Give me the Portuguese phrase for \"a tea\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "How would you express \"some water\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "How do you say \"for you (polite)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Portuguese word for \"for you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What was \"a coffee, please\" in Portuguese?",
+      "pause": 5
+    },
+    {
+      "beat": "b043",
+      "target": "Um café, por favor",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Try this combination: yes + how much is it? + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "target": "Sim. Quanto custa? Não",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "Now build a new sentence: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Adeus. Um",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "The Portuguese phrase for \"a little\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"for you (polite)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"how much is it?\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Tell me \"a little\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Portuguese, how do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Let's look back at Portuguese. How do you say \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Obrigado",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Try to say: hello / good morning + how much is it? + I would like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b052",
+      "target": "Bom dia. Quanto custa? Gostaria...",
+      "items": [
+        "i001",
+        "i010",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Put it together: you're welcome / here you are + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "De nada. Um",
+      "items": [
+        "i005",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "You say \"one more\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Can you say \"a little\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "What is \"one\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Give me the Portuguese phrase for \"one more\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"one more\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Earlier you learned \"I would like...\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Gostaria...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now a new sentence: yes + how much is it? + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Sim. Quanto custa? Não",
+      "items": [
+        "i006",
+        "i010",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Build a phrase: goodbye + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Adeus. Um",
+      "items": [
+        "i008",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Combine these ideas: one more + and + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Mais um. E. Bom dia",
+      "items": [
+        "i016",
+        "i012",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "How do you say \"and\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "What's the Portuguese word for \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Say it in Portuguese: a coffee, please + a tea.",
+      "pause": 6
+    },
+    {
+      "beat": "b065",
+      "target": "Um café, por favor. Um chá",
+      "items": [
+        "i002",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Make a new sentence with: thank you + for you (polite) + you're welcome / here you are.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Obrigado. Para si. De nada",
+      "items": [
+        "i003",
+        "i014",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Now put these together: yes + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Sim. Um pouco",
+      "items": [
+        "i006",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Refresh your memory: \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "De nada",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try this combination: no + one more + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Não. Mais um. Adeus",
+      "items": [
+        "i007",
+        "i016",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Do you remember how to say \"a tea\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Now build a new sentence: hello / good morning + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "Bom dia. Água",
+      "items": [
+        "i001",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Try to say: a coffee, please + how much is it? + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Um café, por favor. Quanto custa? Obrigado",
+      "items": [
+        "i002",
+        "i010",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Put it together: I would like... + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Gostaria... Um",
+      "items": [
+        "i004",
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now a new sentence: yes + and + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Sim. E. Não",
+      "items": [
+        "i006",
+        "i012",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Build a phrase: goodbye + a tea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Adeus. Um chá",
+      "items": [
+        "i008",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Combine these ideas: for you (polite) + a little + hello / good morning.",
+      "pause": 6
+    },
+    {
+      "beat": "b076",
+      "target": "Para si. Um pouco. Bom dia",
+      "items": [
+        "i014",
+        "i015",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Say \"for you (polite)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"yes\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Sim",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Say it in Portuguese: a coffee, please + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b079",
+      "target": "Um café, por favor. Um pouco",
+      "items": [
+        "i002",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Make a new sentence with: thank you + one more + I would like....",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Obrigado. Mais um. Gostaria...",
+      "items": [
+        "i003",
+        "i016",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Now put these together: you're welcome / here you are + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "De nada. Água",
+      "items": [
+        "i005",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Try this combination: no + how much is it? + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Não. Quanto custa? Adeus",
+      "items": [
+        "i007",
+        "i010",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Now build a new sentence: hello / good morning + one.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Bom dia. Um",
+      "items": [
+        "i001",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Tell me \"a little\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Try to say: a coffee, please + and + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "target": "Um café, por favor. E. Obrigado",
+      "items": [
+        "i002",
+        "i012",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Put it together: I would like... + a tea.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Gostaria... Um chá",
+      "items": [
+        "i004",
+        "i013"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now a new sentence: you're welcome / here you are + for you (polite) + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "De nada. Para si. Sim",
+      "items": [
+        "i005",
+        "i014",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Build a phrase: no + a little.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Não. Um pouco",
+      "items": [
+        "i007",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Combine these ideas: goodbye + one more + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Adeus. Mais um. Bom dia",
+      "items": [
+        "i008",
+        "i016",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Say it in Portuguese: a coffee, please + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "Um café, por favor. Água",
+      "items": [
+        "i002",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "In Portuguese, how do you say \"one more\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"some water\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"how much is it?\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Quanto custa?",
+      "items": [
+        "i010"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"one\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "um",
+      "items": [
+        "i011"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"and\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "e",
+      "items": [
+        "i012"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"a tea\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"for you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"a little\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"one more\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"no\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Não",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"goodbye\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Adeus",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"hello / good morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Bom dia",
+      "items": [
+        "i001"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"a coffee, please\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Um café, por favor",
+      "items": [
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"thank you\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Obrigado",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"I would like...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Gostaria...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"you're welcome / here you are\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "De nada",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"yes\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sim",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 2. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

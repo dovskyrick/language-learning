@@ -1,0 +1,1743 @@
+{
+  "lesson": 6,
+  "title": "At the bakery",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the bakery: I want, bread, a a simit (Turkish sesame bread ring), one or two. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Alıyorum... Bir simit",
+      "items": [
+        "i044",
+        "i041"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Alıyorum... Bir hamur işi",
+      "items": [
+        "i044",
+        "i046"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Çok lezzetli. Çok iyi",
+      "items": [
+        "i047",
+        "i048"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"a simit (Turkish sesame bread ring)\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + a simit (Turkish sesame bread ring).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Bir simit",
+      "items": [
+        "i001",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"a simit (Turkish sesame bread ring)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"a simit (Turkish sesame bread ring)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"four\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "dört",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + a simit (Turkish sesame bread ring) + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Bir simit. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i041",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Build a phrase: I would like... + a simit (Turkish sesame bread ring).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "İstiyorum... Bir simit",
+      "items": [
+        "i004",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"a croissant\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"a simit (Turkish sesame bread ring)\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"a croissant\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Turkish review. Say \"five\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "beş",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"a croissant\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Combine these ideas: you're welcome / here you are + a croissant + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "Rica ederim. Bir kruvasan. Evet",
+      "items": [
+        "i005",
+        "i042",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "What was \"one euro\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "bir euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it in Turkish: no + a simit (Turkish sesame bread ring).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Hayır. Bir simit",
+      "items": [
+        "i007",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"bread\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"a croissant\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"bread\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Turkish. How do you say \"a newspaper\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "bir gazete",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Turkish phrase for \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Make a new sentence with: goodbye + bread + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Hoşça kalın. Ekmek. Su",
+      "items": [
+        "i008",
+        "i043",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now put these together: how much is it? + a simit (Turkish sesame bread ring).",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Ne kadar? Bir simit",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Turkish phrase for \"I'll take...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Earlier you learned \"a stamp\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "bir pul",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"bread\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"I'll take...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What's the Turkish word for \"I'll take...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Try this combination: one + I'll take... + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Bir. Alıyorum... Ve",
+      "items": [
+        "i011",
+        "i044",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Hepsi bu",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now build a new sentence: a tea + a simit (Turkish sesame bread ring).",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Bir çay. Bir simit",
+      "items": [
+        "i013",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "For \"one / a (feminine)\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"I'll take...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"one / a (feminine)\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From the previous lessons: \"two\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "iki",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me \"one / a (feminine)\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try to say: for you (polite) + one / a (feminine) + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Sizin için. Bir adet. Biraz",
+      "items": [
+        "i014",
+        "i045",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Put it together: one more + a simit (Turkish sesame bread ring).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Bir tane daha. Bir simit",
+      "items": [
+        "i016",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Listen in Turkish: \"a pastry\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "In Turkish, how do you say \"a simit (Turkish sesame bread ring)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"one / a (feminine)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"a pastry\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Turkish phrase for \"a pastry\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "From earlier lessons in Turkish: how do you say \"three\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "üç",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Now a new sentence: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b046",
+      "target": "Adınız ne? Bir hamur işi. Benim adım...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Do you still remember how to say \"I am...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Ben ...yım...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "In Turkish, to say \"it is very good\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How would you express \"a croissant\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"a pastry\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Turkish word for \"it is very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"it is very good\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "A quick Turkish review. Say \"Turkish (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Türk",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Build a phrase: nice to meet you + a pastry.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b054",
+      "target": "Memnun oldum. Bir hamur işi",
+      "items": [
+        "i019",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Combine these ideas: I / me + it is very good + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Ben. Çok lezzetli. Siz",
+      "items": [
+        "i020",
+        "i047",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"very good\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Çok iyi",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Çok iyi",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say \"bread\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"it is very good\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Turkish, how do you say \"very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Çok iyi",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"very good\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Çok iyi",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"English\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "İngilizce",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Say it in Turkish: a friend (male) + it is very good.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Bir arkadaş. Çok lezzetli",
+      "items": [
+        "i022",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Let's look back at Turkish. How do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "...da yaşıyorum...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Make a new sentence with: here is + very good + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Buyurun. Çok iyi. Hanımefendi",
+      "items": [
+        "i023",
+        "i048",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What is \"I'll take...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Turkish phrase for \"very good\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Çok iyi",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Now put these together: where are you from? (informal) + a simit (Turkish sesame bread ring).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Nerelisin? Bir simit",
+      "items": [
+        "i025",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Earlier you learned \"Istanbul\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "İstanbul",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Try this combination: I am from... + a croissant + London.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Ben ...lıyım... Bir kruvasan. Londra",
+      "items": [
+        "i026",
+        "i042",
+        "i032"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: hello / good morning + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Günaydın. Ekmek",
+      "items": [
+        "i001",
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: a coffee, please + I'll take... + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Bir kahve, lütfen. Alıyorum... Teşekkür ederim",
+      "items": [
+        "i002",
+        "i044",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Put it together: I would like... + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "İstiyorum... Bir adet",
+      "items": [
+        "i004",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "How would you express \"one / a (feminine)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Refresh your memory: \"thank you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: you're welcome / here you are + a pastry + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "Rica ederim. Bir hamur işi. Evet",
+      "items": [
+        "i005",
+        "i046",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Build a phrase: no + it is very good.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Hayır. Çok lezzetli",
+      "items": [
+        "i007",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Combine these ideas: goodbye + very good + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "Hoşça kalın. Çok iyi. Su",
+      "items": [
+        "i008",
+        "i048",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "From the previous lessons: \"I would like...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Say it in Turkish: how much is it? + a simit (Turkish sesame bread ring).",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Ne kadar? Bir simit",
+      "items": [
+        "i010",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "How do you say \"a pastry\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Make a new sentence with: one + a croissant + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "target": "Bir. Bir kruvasan. Ve",
+      "items": [
+        "i011",
+        "i042",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Now put these together: a tea + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Bir çay. Ekmek",
+      "items": [
+        "i013",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From earlier lessons in Turkish: how do you say \"you're welcome / here you are\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Try this combination: for you (polite) + I'll take... + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "target": "Sizin için. Alıyorum... Biraz",
+      "items": [
+        "i014",
+        "i044",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: one more + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Bir tane daha. Bir adet",
+      "items": [
+        "i016",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Try to say: what is your name? (polite) + a pastry + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Adınız ne? Bir hamur işi. Benim adım...",
+      "items": [
+        "i017",
+        "i046",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What's the Turkish word for \"it is very good\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Do you still remember how to say \"yes\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Evet",
+      "items": [
+        "i006"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: nice to meet you + it is very good.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Memnun oldum. Çok lezzetli",
+      "items": [
+        "i019",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: I / me + very good + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Ben. Çok iyi. Siz",
+      "items": [
+        "i020",
+        "i048",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Build a phrase: a friend (male) + a simit (Turkish sesame bread ring).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Bir arkadaş. Bir simit",
+      "items": [
+        "i022",
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Combine these ideas: here is + a croissant + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Buyurun. Bir kruvasan. Hanımefendi",
+      "items": [
+        "i023",
+        "i042",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Say it in Turkish: where are you from? (informal) + bread.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Nerelisin? Ekmek",
+      "items": [
+        "i025",
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a simit (Turkish sesame bread ring)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir simit",
+      "items": [
+        "i041"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"a croissant\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir kruvasan",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"bread\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ekmek",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I'll take...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Alıyorum...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"one / a (feminine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir adet",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"a pastry\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir hamur işi",
+      "items": [
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"it is very good\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "çok lezzetli",
+      "items": [
+        "i047"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"very good\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Çok iyi",
+      "items": [
+        "i048"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"four\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dört",
+      "items": [
+        "i035"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"five\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "beş",
+      "items": [
+        "i036"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"one euro\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir euro",
+      "items": [
+        "i037"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a newspaper\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir gazete",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"a stamp\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "bir pul",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"that's all\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hepsi bu",
+      "items": [
+        "i040"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"two\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "iki",
+      "items": [
+        "i033"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"three\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "üç",
+      "items": [
+        "i034"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I am...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ben ...yım...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"Turkish (male)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Türk",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"English\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "İngilizce",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"I live in...\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "...da yaşıyorum...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"Istanbul\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "İstanbul",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"thank you\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Teşekkür ederim",
+      "items": [
+        "i003"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"I would like...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "İstiyorum...",
+      "items": [
+        "i004"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"you're welcome / here you are\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Rica ederim",
+      "items": [
+        "i005"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 6. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

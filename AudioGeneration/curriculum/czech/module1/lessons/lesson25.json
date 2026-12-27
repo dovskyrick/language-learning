@@ -1,0 +1,1810 @@
+{
+  "lesson": 25,
+  "title": "Shopping",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Today: Shopping: big, small, a colour, too expensive, I'll take it. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Here is a short conversation. Just listen.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Velký. Malý",
+      "items": [
+        "i193",
+        "i194"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "In Czech, to say \"big\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Try this combination: hello / good morning + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dobrý den. Velký",
+      "items": [
+        "i001",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What is \"big\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Give me the Czech phrase for \"big\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "A quick Czech review. Say \"at what time?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "V kolik hodin?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b008",
+      "say": "Now build a new sentence: a coffee, please + big + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kávu, prosím. Velký. Děkuji",
+      "items": [
+        "i002",
+        "i193",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Try to say: I would like... + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chtěl bych... Velký",
+      "items": [
+        "i004",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Here is how to say \"small (masculine)\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "How would you express \"big\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "How do you say \"small (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "What was \"the port\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "přístav",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "What's the Czech word for \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Let's look back at Czech. How do you say \"a return ticket\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "zpáteční jízdenka",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Put it together: you're welcome / here you are + small (masculine) + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Prosím. Malý. Ano",
+      "items": [
+        "i005",
+        "i194",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Now a new sentence: no + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Ne. Velký",
+      "items": [
+        "i007",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Listen, then repeat in Czech: \"red (masculine)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "vený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Do you remember how to say \"small (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Say \"red (masculine)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Earlier you learned \"the beach\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "pláž",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Tell me \"red (masculine)\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Refresh your memory: \"the pier / quay\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: goodbye + red (masculine) + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Na shledanou. Červený. Voda",
+      "items": [
+        "i008",
+        "i195",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Combine these ideas: how much is it? + big.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Kolik to stojí? Velký",
+      "items": [
+        "i010",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "This is how you say \"too expensive\" in Czech.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "In Czech, how do you say \"red (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Can you say \"too expensive\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "From the previous lessons: \"the boat\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "loď",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "What is \"too expensive\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "From earlier lessons in Czech: how do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "ostrov",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Czech: one + too expensive + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Příliš drahé. A",
+      "items": [
+        "i011",
+        "i196",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Make a new sentence with: a tea + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Čaj. Velký",
+      "items": [
+        "i013",
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "To express \"I'll take it\" in Czech, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Give me the Czech phrase for \"too expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "How would you express \"I'll take it\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Do you still remember how to say \"let's go!\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Jdeme!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "How do you say \"I'll take it\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "A quick Czech review. Say \"the rain\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Now put these together: for you (polite) + I'll take it + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b040",
+      "target": "Pro vás. Vezmu to. Trochu",
+      "items": [
+        "i014",
+        "i197",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "What's the Czech word for \"big\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "The Czech phrase for \"the size\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Do you remember how to say \"I'll take it\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"the size\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "What was \"the sea\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Tell me \"the size\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Try this combination: one more + I'll take it.",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "Ještě jeden. Vezmu to",
+      "items": [
+        "i016",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Let's look back at Czech. How do you say \"the wind\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "In Czech, how do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "You say \"the fitting room\" in Czech like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Can you say \"the size\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"the fitting room\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Earlier you learned \"it is raining\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Give me the Czech phrase for \"the fitting room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: what is your name? (polite) + I'll take it + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b055",
+      "target": "Jak se jmenujete? Vezmu to. Jmenuji se...",
+      "items": [
+        "i017",
+        "i197",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: nice to meet you + the size.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Těší mě. Velikost",
+      "items": [
+        "i019",
+        "i198"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Here is the Czech phrase for \"a gift\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"red (masculine)\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "How do you say \"the fitting room\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Czech word for \"a gift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"a gift\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Refresh your memory: \"the weather is nice\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "From the previous lessons: \"shall we go?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Půjdeme?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Put it together: I / me + the size + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Já. Velikost. Vy",
+      "items": [
+        "i020",
+        "i198",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Now a new sentence: a friend (male) + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "Přítel. Zkušební kabinka",
+      "items": [
+        "i022",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Build a phrase: here is + a gift + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Tady je. Dárek. Paní",
+      "items": [
+        "i023",
+        "i200",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Say \"too expensive\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Tell me \"a gift\" in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "From earlier lessons in Czech: how do you say \"have a good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Hezký večer",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: where are you from? (informal) + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Odkud jsi? Velký",
+      "items": [
+        "i025",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Do you still remember how to say \"it is two o'clock\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "jsou dvě hodiny",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Czech: I am from... + small (masculine) + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Jsem z... Malý. Jsem...",
+      "items": [
+        "i026",
+        "i194",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Make a new sentence with: Czech (male) + red (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Čech. Červený",
+      "items": [
+        "i028",
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now put these together: English + too expensive + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "Angličtina. Příliš drahé. Bydlím v...",
+      "items": [
+        "i029",
+        "i196",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "In Czech, how do you say \"I'll take it\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "A quick Czech review. Say \"already\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "už",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: Prague + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Praha. Vezmu to",
+      "items": [
+        "i031",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: London + the size + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londýn. Velikost. Dva",
+      "items": [
+        "i032",
+        "i198",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: three + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tři. Zkušební kabinka",
+      "items": [
+        "i034",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "What was \"the cheese\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "sýr",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: four + a gift + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Čtyři. Dárek. Pět",
+      "items": [
+        "i035",
+        "i200",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Can you say \"the size\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Now a new sentence: one euro + big.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jedno euro. Velký",
+      "items": [
+        "i037",
+        "i193"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Let's look back at Czech. How do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "čokoláda",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: a newspaper + small (masculine) + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Noviny. Malý. Známka",
+      "items": [
+        "i038",
+        "i194",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: that's all + red (masculine).",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "To je vše. Červený",
+      "items": [
+        "i040",
+        "i195"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Say it in Czech: a koláč (Czech sweet pastry) + too expensive + a croissant.",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "Koláč. Příliš drahé. Croissant",
+      "items": [
+        "i041",
+        "i196",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Earlier you learned \"the vegetables\" in Czech. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "zelenina",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "What is \"the fitting room\" in Czech?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Make a new sentence with: bread + I'll take it.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chléb. Vezmu to",
+      "items": [
+        "i043",
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: I'll take... + the size + one / a (feminine).",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Vezmu si... Velikost. Jedna",
+      "items": [
+        "i044",
+        "i198",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: a pastry + the fitting room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Zákusek. Zkušební kabinka",
+      "items": [
+        "i046",
+        "i199"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: it is very good + a gift + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Je to moc dobré. Dárek. Moc dobré",
+      "items": [
+        "i047",
+        "i200",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Let's try a short scene. Answer in the pause and repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"big\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "velký",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"small (masculine)\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "malý",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"red (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "červený",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"too expensive\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "příliš drahé",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"I'll take it\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vezmu to",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the size\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "velikost",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the fitting room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zkušební kabinka",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a gift\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dárek",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"at what time?\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "V kolik hodin?",
+      "items": [
+        "i188"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the port\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "přístav",
+      "items": [
+        "i189"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"a return ticket\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zpáteční jízdenka",
+      "items": [
+        "i190"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the beach\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "pláž",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the pier / quay\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "molo",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the boat\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "loď",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the island\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ostrov",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"let's go!\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jdeme!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the rain\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "déšť",
+      "items": [
+        "i180"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the sea\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "moře",
+      "items": [
+        "i181"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the wind\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "vítr",
+      "items": [
+        "i182"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"it is raining\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Prší",
+      "items": [
+        "i183"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the weather is nice\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Je hezké počasí",
+      "items": [
+        "i184"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"shall we go?\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Půjdeme?",
+      "items": [
+        "i156"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"have a good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Hezký večer",
+      "items": [
+        "i157"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"it is two o'clock\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jsou dvě hodiny",
+      "items": [
+        "i158"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"already\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "už",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the cheese\". Say it in Czech.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sýr",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the chocolate\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "čokoláda",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the vegetables\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zelenina",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Nice work. You have finished lesson 25. See you soon.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "lesson": 13,
+  "title": "Numbers six to ten, giving a phone number",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Numbers six to ten, giving a phone number. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"six\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Sáu",
+      "items": [
+        "i001",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"six\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"six\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"two o'clock / two hours\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "hai giờ",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + six + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Sáu. Cảm ơn",
+      "items": [
+        "i002",
+        "i097",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Sáu",
+      "items": [
+        "i004",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"seven\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"six\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"seven\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"what time is it?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Mấy giờ rồi?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"seven\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b015",
+      "say": "From earlier lessons in Vietnamese: how do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "buổi trưa",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: you're welcome / here you are + seven + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Không có gì. Bảy. Vâng",
+      "items": [
+        "i005",
+        "i098",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Sáu",
+      "items": [
+        "i007",
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"eight\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"seven\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"eight\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"later\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "lát nữa",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "A quick Vietnamese review. Say \"this evening / tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "tối nay",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: goodbye + eight + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Tạm biệt. Tám. Nước",
+      "items": [
+        "i008",
+        "i099",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: how much is it? + six.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Bao nhiêu tiền? Sáu",
+      "items": [
+        "i010",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Vietnamese phrase for \"nine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"eight\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"nine\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"this morning\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "sáng nay",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Give me the Vietnamese phrase for \"nine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: one + nine + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Một. Chín. Và",
+      "items": [
+        "i011",
+        "i100",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Vietnamese. How do you say \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "buổi tối",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b033",
+      "say": "Combine these ideas: a tea + six.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Một ly trà. Sáu",
+      "items": [
+        "i013",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "For \"ten\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"nine\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "How do you say \"ten\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b037",
+      "say": "Earlier you learned \"one o'clock / an hour\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "một giờ",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "What's the Vietnamese word for \"ten\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Vietnamese: for you (polite) + ten + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "Cho quý khách. Mười. Một chút",
+      "items": [
+        "i014",
+        "i101",
+        "i015"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "say": "Refresh your memory: \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "say": "Make a new sentence with: one more + six.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Thêm một cái nữa. Sáu",
+      "items": [
+        "i016",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"six\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Vietnamese: \"zero\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"ten\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"zero\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b046",
+      "say": "From the previous lessons: \"the bus\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b047",
+      "say": "In Vietnamese, how do you say \"zero\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: what is your name? (polite) + zero + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Ông tên là gì? Số không. Tôi tên là...",
+      "items": [
+        "i017",
+        "i102",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "From earlier lessons in Vietnamese: how do you say \"the town centre\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"seven\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "In Vietnamese, to say \"my phone number\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"zero\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Vietnamese phrase for \"my phone number\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b053",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "say": "Do you still remember how to say \"a ticket\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"my phone number\" in Vietnamese?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: nice to meet you + zero.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rất vui được gặp bạn. Số không",
+      "items": [
+        "i019",
+        "i102"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: I / me + my phone number + you (polite).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi. Số điện thoại của tôi. Ông",
+      "items": [
+        "i020",
+        "i103",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"eight\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"what is your number? (polite)\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Vietnamese word for \"my phone number\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"what is your number? (polite)\" in Vietnamese?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b061",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "say": "A quick Vietnamese review. Say \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b063",
+      "say": "Say \"what is your number? (polite)\" in Vietnamese.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"excuse me (polite)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Xin lỗi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: a friend (male) + my phone number.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b065",
+      "target": "Một người bạn. Số điện thoại của tôi",
+      "items": [
+        "i022",
+        "i103"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: here is + what is your number? (polite) + madam / Mrs.",
+      "pause": 8
+    },
+    {
+      "beat": "b066",
+      "target": "Đây là. Số của ông là gì? Quý bà",
+      "items": [
+        "i023",
+        "i104",
+        "i024"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"nine\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Vietnamese. How do you say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "... ở đâu?",
+      "items": [
+        "i057"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "say": "In Vietnamese, how do you say \"what is your number? (polite)\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: where are you from? (informal) + six.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Bạn đến từ đâu? Sáu",
+      "items": [
+        "i025",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: I am from... + seven + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Tôi đến từ... Bảy. Tôi là...",
+      "items": [
+        "i026",
+        "i098",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"the hotel\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "khách sạn",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: Vietnamese (male) + eight.",
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "target": "Người Việt Nam. Tám",
+      "items": [
+        "i028",
+        "i099"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Say it in Vietnamese: English + nine + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Tiếng Anh. Chín. Tôi sống ở...",
+      "items": [
+        "i029",
+        "i100",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Can you say \"ten\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Hanoi + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Hà Nội. Mười",
+      "items": [
+        "i031",
+        "i101"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"the bus stop\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "trạm xe buýt",
+      "items": [
+        "i059"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: London + zero + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Luân Đôn. Số không. Hai",
+      "items": [
+        "i032",
+        "i102",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: three + my phone number.",
+      "pause": 6
+    },
+    {
+      "beat": "b079",
+      "target": "Ba. Số điện thoại của tôi",
+      "items": [
+        "i034",
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + what is your number? (polite) + five.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b080",
+      "target": "Bốn. Số của ông là gì? Năm",
+      "items": [
+        "i035",
+        "i104",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "From the previous lessons: \"madam / Mrs\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "quý bà",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: one euro + six.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Một euro. Sáu",
+      "items": [
+        "i037",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "What is \"zero\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a newspaper + seven + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Một tờ báo. Bảy. Một con tem",
+      "items": [
+        "i038",
+        "i098",
+        "i039"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons in Vietnamese: how do you say \"what is your name? (polite)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "target": "Ông tên là gì?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: that's all + eight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Hết rồi. Tám",
+      "items": [
+        "i040",
+        "i099"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a pastry + nine + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Bánh ngọt. Chín. Bánh sừng bò",
+      "items": [
+        "i041",
+        "i100",
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: bread + ten.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Bánh mì. Mười",
+      "items": [
+        "i043",
+        "i101"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"my name is...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Tôi tên là...",
+      "items": [
+        "i018"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "say": "Give me the Vietnamese phrase for \"my phone number\".",
+      "pause": 5.5
+    },
+    {
+      "beat": "b090",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Vietnamese: I'll take... + zero + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Tôi lấy... Số không. Một cái",
+      "items": [
+        "i044",
+        "i102",
+        "i045"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: a pastry + my phone number.",
+      "pause": 8
+    },
+    {
+      "beat": "b092",
+      "target": "Một cái bánh ngọt. Số điện thoại của tôi",
+      "items": [
+        "i046",
+        "i103"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: it is very good + what is your number? (polite) + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b093",
+      "target": "Rất ngon. Số của ông là gì? Rất tốt",
+      "items": [
+        "i047",
+        "i104",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: good evening + six.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Chào buổi tối. Sáu",
+      "items": [
+        "i049",
+        "i097"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"six\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "sáu",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"seven\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bảy",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"eight\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "tám",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"nine\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "chín",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"ten\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "mười",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"zero\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "số không",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"my phone number\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "số điện thoại của tôi",
+      "items": [
+        "i103"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"what is your number? (polite)\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Số của ông là gì?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"two o'clock / two hours\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "hai giờ",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"what time is it?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Mấy giờ rồi?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"noon\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "buổi trưa",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"later\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "lát nữa",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"this evening / tonight\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "tối nay",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"this morning\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "sáng nay",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"in the evening\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "buổi tối",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"one o'clock / an hour\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một giờ",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"is it far?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the bus\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"the town centre\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"a ticket\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một vé",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"which stop?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Trạm nào?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"excuse me (polite)\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Xin lỗi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"where is...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "... ở đâu?",
+      "items": [
+        "i057"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"the hotel\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "khách sạn",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"the bus stop\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "trạm xe buýt",
+      "items": [
+        "i059"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"madam / Mrs\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "quý bà",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"what is your name? (polite)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Ông tên là gì?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"my name is...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Tôi tên là...",
+      "items": [
+        "i018"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b096",
+      "say": "You have reached the end of lesson 13. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

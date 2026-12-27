@@ -1,0 +1,1678 @@
+{
+  "lesson": 26,
+  "title": "Feeling unwell",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Feeling unwell: I am tired, my head hurts, the pharmacy. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Een medicijn. De dokter",
+      "items": [
+        "i204",
+        "i205"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Ik heb... nodig. Rust",
+      "items": [
+        "i206",
+        "i207"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "De apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"I am tired (male)\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I am tired (male).",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Ik ben moe",
+      "items": [
+        "i001",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"I am tired (male)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"I am tired (male)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"the fitting room\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "de paskamer",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I am tired (male) + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Ik ben moe. Dank u wel",
+      "items": [
+        "i002",
+        "i201",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "A quick Dutch review. Say \"a gift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "een cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"I have a headache\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Put it together: I would like... + I am tired (male).",
+      "pause": 6
+    },
+    {
+      "beat": "b011",
+      "target": "Ik wil graag... Ik ben moe",
+      "items": [
+        "i004",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"I am tired (male)\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "In Dutch, how do you say \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I have a headache\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"big\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "groot",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + I have a headache + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b016",
+      "target": "Graag gedaan. Ik heb hoofdpijn. Ja",
+      "items": [
+        "i005",
+        "i202",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "This is how you say \"the pharmacy\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Let's look back at Dutch. How do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "klein",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I have a headache\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"the pharmacy\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "How would you express \"the pharmacy\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Earlier you learned \"red (masculine)\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "rood",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Build a phrase: no + I have a headache.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Nee. Ik heb hoofdpijn",
+      "items": [
+        "i007",
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + the pharmacy + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Tot ziens. De apotheek. Water",
+      "items": [
+        "i008",
+        "i203",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"a medicine\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"the pharmacy\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Dutch word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Refresh your memory: \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "te duur",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"a medicine\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "From the previous lessons: \"I'll take it\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Ik neem het",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Say it in Dutch: how much is it? + the pharmacy.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b031",
+      "target": "Hoeveel kost het? De apotheek",
+      "items": [
+        "i010",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Make a new sentence with: one + a medicine + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Één. Een medicijn. En",
+      "items": [
+        "i011",
+        "i204",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Dutch phrase for \"the doctor\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"a medicine\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"the doctor\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From earlier lessons in Dutch: how do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "de maat",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Dutch, how do you say \"the doctor\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Do you still remember how to say \"the beach\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "het strand",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: a tea + a medicine.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Een thee. Een medicijn",
+      "items": [
+        "i013",
+        "i204"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try this combination: for you (polite) + the doctor + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b040",
+      "target": "Voor u. De dokter. Een beetje",
+      "items": [
+        "i014",
+        "i205",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "You say \"I need...\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"I am tired (male)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"the doctor\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Dutch phrase for \"I need...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"I need...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Dutch review. Say \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "de steiger",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "What was \"the boat\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "de boot",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: one more + the doctor.",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Nog één. De dokter",
+      "items": [
+        "i016",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Here is the Dutch phrase for \"rest\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"I have a headache\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Dutch word for \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"rest\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Say \"rest\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Dutch. How do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "het eiland",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Earlier you learned \"let's go!\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Laten we gaan!",
+      "items": [
+        "i187"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Try to say: what is your name? (polite) + the doctor + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Hoe heet u? De dokter. Ik heet...",
+      "items": [
+        "i017",
+        "i205",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "For \"I'm not well\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"the pharmacy\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Dutch, how do you say \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"I'm not well\" in Dutch?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b060",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "What is \"I'm not well\" in Dutch?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b061",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Refresh your memory: \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "de badkamer",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "From the previous lessons: \"available / free (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "vrij",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Put it together: nice to meet you + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Aangenaam. De dokter",
+      "items": [
+        "i019",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Now a new sentence: I / me + I need... + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Ik. Ik heb... nodig. U",
+      "items": [
+        "i020",
+        "i206",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Dutch phrase for \"a medicine\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "How would you express \"I'm not well\" in Dutch?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "From earlier lessons in Dutch: how do you say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "een kamer",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Build a phrase: a friend (male) + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Een vriend. Rust",
+      "items": [
+        "i022",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: here is + I'm not well + madam / Mrs.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Alstublieft. Ik voel me niet goed. Mevrouw",
+      "items": [
+        "i023",
+        "i208",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Do you still remember how to say \"the key\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "de sleutel",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Dutch: where are you from? (informal) + I am tired (male).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b072",
+      "target": "Waar komt u vandaan? Ik ben moe",
+      "items": [
+        "i025",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Make a new sentence with: I am from... + I have a headache + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b073",
+      "target": "Ik kom uit... Ik heb hoofdpijn. Ik ben...",
+      "items": [
+        "i026",
+        "i202",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "How do you say \"the doctor\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "A quick Dutch review. Say \"do you have...? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Heeft u...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: Dutch (male) + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Nederlands. De apotheek",
+      "items": [
+        "i028",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: English + a medicine + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b077",
+      "target": "Engels. Een medicijn. Ik woon in...",
+      "items": [
+        "i029",
+        "i204",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Now build a new sentence: Amsterdam + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Amsterdam. De dokter",
+      "items": [
+        "i031",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "What was \"a reservation\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "een reservering",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Try to say: London + I need... + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b080",
+      "target": "Londen. Ik heb... nodig. Twee",
+      "items": [
+        "i032",
+        "i206",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: three + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Drie. Rust",
+      "items": [
+        "i034",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Dutch word for \"I need...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Let's look back at Dutch. How do you say \"a table for two\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "een tafel voor twee",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: four + I'm not well + five.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Vier. Ik voel me niet goed. Vijf",
+      "items": [
+        "i035",
+        "i208",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: one euro + I am tired (male).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Één euro. Ik ben moe",
+      "items": [
+        "i037",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: a newspaper + I have a headache + a stamp.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Een krant. Ik heb hoofdpijn. Een postzegel",
+      "items": [
+        "i038",
+        "i202",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Earlier you learned \"no\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Nee",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "Say it in Dutch: that's all + the pharmacy.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b088",
+      "target": "Dat is alles. De apotheek",
+      "items": [
+        "i040",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"rest\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Make a new sentence with: a stroopwafel (Dutch waffle biscuit) + a medicine + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "target": "Een stroopwafel. Een medicijn. Een croissant",
+      "items": [
+        "i041",
+        "i204",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Refresh your memory: \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Tot ziens",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: bread + the doctor.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Het brood. De dokter",
+      "items": [
+        "i043",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: I'll take... + I need... + the (common gender).",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Ik neem... Ik heb... nodig. De",
+      "items": [
+        "i044",
+        "i206",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now build a new sentence: a pastry + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Een gebakje. Rust",
+      "items": [
+        "i046",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Try to say: it is very good + I'm not well + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b095",
+      "target": "Het is heel lekker. Ik voel me niet goed. Heel lekker",
+      "items": [
+        "i047",
+        "i208",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b096",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"I am tired (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Ik ben moe",
+      "items": [
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"I have a headache\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Ik heb hoofdpijn",
+      "items": [
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"the pharmacy\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "de apotheek",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"a medicine\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "een medicijn",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"the doctor\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "de dokter",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"I need...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Ik heb... nodig",
+      "items": [
+        "i206"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"rest\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "rust",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"I'm not well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Ik voel me niet goed",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"the fitting room\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "de paskamer",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"a gift\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "een cadeau",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "The other person wants this: \"big\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "groot",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They say: \"small (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "klein",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Listen to the cue: \"red (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "rood",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Your partner says: \"too expensive\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "te duur",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "They ask for \"I'll take it\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "Ik neem het",
+      "items": [
+        "i197"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b096",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "de maat",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Someone asks for this: \"the beach\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "het strand",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "You hear: \"the pier / quay\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "target": "de steiger",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b097",
+      "say": "That is the end of lesson 26. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

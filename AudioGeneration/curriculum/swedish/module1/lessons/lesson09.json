@@ -1,0 +1,1754 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "First, listen to this exchange.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Nära. Långt borta",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "I hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"to the left\" in Swedish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "God morgon. Till vänster",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Swedish word for \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"to the left\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Swedish: how do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "torget",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + to the left + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "En kaffe, tack. Till vänster. Tack",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Jag skulle vilja... Till vänster",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "The Swedish phrase for \"to the right\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Say \"to the left\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Tell me \"to the right\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"here\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "här",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Swedish, how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Now a new sentence: you're welcome / here you are + to the right + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Varsågod. Till höger. Ja",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Swedish review. Say \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "där",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nej. Till vänster",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"near\" in Swedish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"to the right\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"near\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"straight ahead\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "rakt fram",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Give me the Swedish phrase for \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Combine these ideas: goodbye + near + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Hej då. Nära. Vatten",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Say it in Swedish: how much is it? + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b024",
+      "target": "Hur mycket kostar det? Till vänster",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Swedish phrase for \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Swedish. How do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Ursäkta",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How would you express \"near\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "How do you say \"far\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What's the Swedish word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Make a new sentence with: one + far + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "En. Långt borta. Och",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"where is...\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Var ligger...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Now put these together: a tea + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Ett te. Till vänster",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "For \"the metro\" in Swedish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"far\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the metro\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "hotellet",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me \"the metro\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Try this combination: for you (polite) + the metro + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "För er. Tunnelbanan. Lite",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: one more + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "En till. Till vänster",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Listen in Swedish: \"the street\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "In Swedish, how do you say \"to the left\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"the metro\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"the street\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Swedish phrase for \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "busshållplatsen",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try to say: what is your name? (polite) + the street + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b046",
+      "target": "Vad heter ni? Gatan. Jag heter...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Swedish: how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "In Swedish, to say \"at the corner\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How would you express \"to the right\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"the street\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Swedish word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"at the corner\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"so-so\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Put it together: nice to meet you + the street.",
+      "pause": 5
+    },
+    {
+      "beat": "b054",
+      "target": "Trevligt att träffas. Gatan",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Now a new sentence: I / me + at the corner + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Jag. I hörnet. Ni",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"turn right (polite command)\" in Swedish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say \"near\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"at the corner\" in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Swedish, how do you say \"turn right (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"turn right (polite command)\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Swedish review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Build a phrase: a friend (male) + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "En vän. I hörnet",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"thank you very much\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Combine these ideas: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b064",
+      "target": "Här är. Sväng höger. Fru",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What is \"far\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Give me the Swedish phrase for \"turn right (polite command)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Say it in Swedish: where are you from? (informal) + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Var kommer du ifrån? Till vänster",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Swedish. How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: I am from... + to the right + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Jag kommer från... Till höger. Jag är...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: Swedish (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Svensk. Nära",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Try this combination: English + far + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Engelska. Långt borta. Jag bor i...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now build a new sentence: Stockholm + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Stockholm. Tunnelbanan",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How would you express \"the metro\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"Swedish (male)\" in Swedish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "svensk",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: London + the street + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "London. Gatan. Två",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Tre. I hörnet",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: four + turn right (polite command) + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Fyra. Sväng höger. Fem",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "engelska",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Build a phrase: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "En euro. Till vänster",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "How do you say \"the street\" in Swedish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: a newspaper + to the right + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "En tidning. Till höger. Ett frimärke",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Swedish: that's all + near.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Det är allt. Nära",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jag bor i...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Make a new sentence with: a cinnamon bun + far + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "En kanelbulle. Långt borta. En croissant",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now put these together: bread + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Bröd. Tunnelbanan",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Try this combination: I'll take... + the street + one / a (neuter).",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Jag tar... Gatan. Ett",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "What's the Swedish word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Swedish: how do you say \"Stockholm\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Stockholm",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: a pastry + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "En bakelse. I hörnet",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: it is very good + turn right (polite command) + very good.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b090",
+      "target": "Det är mycket gott. Sväng höger. Mycket gott",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: good evening + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "God kväll. Till vänster",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now a new sentence: good night + to the right + how are you? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b092",
+      "target": "God natt. Till höger. Hur mår du?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "God morgon. Nära",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "It is time for a short scene. Answer aloud, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "till vänster",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"to the right\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "till höger",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"near\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "nära",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"far\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "långt borta",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"the metro\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tunnelbanan",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "gatan",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"at the corner\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "i hörnet",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"turn right (polite command)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sväng höger",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "torget",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"here\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "här",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"there\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "där",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"straight ahead\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "rakt fram",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"excuse me (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Ursäkta",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Var ligger...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"the hotel\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "hotellet",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the bus stop\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "busshållplatsen",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jag mår bra",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"so-so\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Sådär",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"and you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Och du?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"thank you very much\". Say it in Swedish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Tack så mycket",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"see you soon\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Vi ses snart",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"Swedish (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "svensk",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"English\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "engelska",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"I live in...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jag bor i...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"Stockholm\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Stockholm",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 9. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

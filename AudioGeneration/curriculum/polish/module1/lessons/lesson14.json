@@ -1,0 +1,1799 @@
+{
+  "lesson": 14,
+  "title": "At the market",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the market: fruit, a kilo of, this one, that one, how much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Kilo... Jabłka",
+      "items": [
+        "i108",
+        "i106"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Kilo... Truskawki",
+      "items": [
+        "i108",
+        "i107"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Ten. Tamten",
+      "items": [
+        "i109",
+        "i110"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "To jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"the market\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. Targ",
+      "items": [
+        "i001",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"the market\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"the market\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"eight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + the market + thank you.",
+      "pause": 5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. Targ. Dziękuję",
+      "items": [
+        "i002",
+        "i105",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... Targ",
+      "items": [
+        "i004",
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"apples\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"the market\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"apples\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"nine\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"apples\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "A quick Polish review. Say \"ten\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: you're welcome / here you are + apples + yes.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Proszę. Jabłka. Tak",
+      "items": [
+        "i005",
+        "i106",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. Targ",
+      "items": [
+        "i007",
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"strawberries\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "ki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "kawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"apples\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"strawberries\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"zero\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"strawberries\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Let's look back at Polish. How do you say \"my phone number\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: goodbye + strawberries + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Do widzenia. Truskawki. Woda",
+      "items": [
+        "i008",
+        "i107",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Build a phrase: how much is it? + the market.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Ile to kosztuje? Targ",
+      "items": [
+        "i010",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Listen, then repeat in Polish: \"a kilo of...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"strawberries\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Polish word for \"a kilo of...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Earlier you learned \"what is your number? (polite)\" in Polish. Say it again.",
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"a kilo of...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Refresh your memory: \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: one + a kilo of... + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Jeden. Kilo... I",
+      "items": [
+        "i011",
+        "i108",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "Say it in Polish: a tea + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "Herbata. Targ",
+      "items": [
+        "i013",
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "This is how you say \"this one (masculine)\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"a kilo of...\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"this one (masculine)\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From the previous lessons: \"seven\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Polish, how do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "From earlier lessons in Polish: how do you say \"later\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "później",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Make a new sentence with: for you (polite) + this one (masculine) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Dla pana. Ten. Trochę",
+      "items": [
+        "i014",
+        "i109",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Can you say \"the market\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "To express \"that one (masculine)\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b042",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b042",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "What is \"this one (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Give me the Polish phrase for \"that one (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Do you still remember how to say \"this evening / tonight\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "dziś wieczorem",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "How would you express \"that one (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Now put these together: one more + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Jeszcze jeden. Ten",
+      "items": [
+        "i016",
+        "i109"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "A quick Polish review. Say \"this morning\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "dziś rano",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"apples\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "The Polish phrase for \"it's expensive\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Polish word for \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"it's expensive\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "What was \"in the evening\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "wieczorem",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say \"it's expensive\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try this combination: what is your name? (polite) + this one (masculine) + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b055",
+      "target": "Jak się pan nazywa? Ten. Nazywam się...",
+      "items": [
+        "i017",
+        "i109",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Now build a new sentence: nice to meet you + that one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Miło mi. Tamten",
+      "items": [
+        "i019",
+        "i110"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "You say \"cheap / inexpensive (masculine)\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"strawberries\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "In Polish, how do you say \"it's expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"cheap / inexpensive (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What is \"cheap / inexpensive (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Let's look back at Polish. How do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "godzina",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "Earlier you learned \"near\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: I / me + that one (masculine) + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Ja. Tamten. Pan",
+      "items": [
+        "i020",
+        "i110",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Put it together: a friend (male) + it's expensive.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Przyjaciel. To jest drogie",
+      "items": [
+        "i022",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Now a new sentence: here is + cheap / inexpensive (masculine) + madam / Mrs.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Oto. Tani. Pani",
+      "items": [
+        "i023",
+        "i112",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Polish phrase for \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "How would you express \"cheap / inexpensive (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Refresh your memory: \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: where are you from? (informal) + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Skąd jesteś? Targ",
+      "items": [
+        "i025",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "From the previous lessons: \"the metro\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "Combine these ideas: I am from... + apples + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Jestem z... Jabłka. Jestem...",
+      "items": [
+        "i026",
+        "i106",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Say it in Polish: Polish (male) + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Polak. Truskawki",
+      "items": [
+        "i028",
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Make a new sentence with: English + a kilo of... + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "target": "Angielski. Kilo... Mieszkam w...",
+      "items": [
+        "i029",
+        "i108",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"this one (masculine)\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "From earlier lessons in Polish: how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Now put these together: Warsaw + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Warszawa. Ten",
+      "items": [
+        "i031",
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try this combination: London + that one (masculine) + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Londyn. Tamten. Dwa",
+      "items": [
+        "i032",
+        "i110",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: three + it's expensive.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Trzy. To jest drogie",
+      "items": [
+        "i034",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Do you still remember how to say \"I am...\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: four + cheap / inexpensive (masculine) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Cztery. Tani. Pięć",
+      "items": [
+        "i035",
+        "i112",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "What's the Polish word for \"that one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Put it together: one euro + the market.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Jedno euro. Targ",
+      "items": [
+        "i037",
+        "i105"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "A quick Polish review. Say \"Polish (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Now a new sentence: a newspaper + apples + a stamp.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Gazeta. Jabłka. Znaczek",
+      "items": [
+        "i038",
+        "i106",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Build a phrase: that's all + strawberries.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "To wszystko. Truskawki",
+      "items": [
+        "i040",
+        "i107"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + a kilo of... + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Pączek. Kilo... Rogalik",
+      "items": [
+        "i041",
+        "i108",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "What was \"English\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"it's expensive\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Say it in Polish: bread + this one (masculine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Chleb. Ten",
+      "items": [
+        "i043",
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Make a new sentence with: I'll take... + that one (masculine) + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Biorę... Tamten. Jedna",
+      "items": [
+        "i044",
+        "i110",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now put these together: a pastry + it's expensive.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Ciastko. To jest drogie",
+      "items": [
+        "i046",
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try this combination: it is very good + cheap / inexpensive (masculine) + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "To jest bardzo dobre. Tani. Bardzo dobre",
+      "items": [
+        "i047",
+        "i112",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the market\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "targ",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"apples\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "jabłka",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"strawberries\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "truskawki",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"a kilo of...\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"this one (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ten",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"that one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tamten",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"it's expensive\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "to jest drogie",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"cheap / inexpensive (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "tani",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"eight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "osiem",
+      "items": [
+        "i099"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"nine\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dziewięć",
+      "items": [
+        "i100"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"ten\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dziesięć",
+      "items": [
+        "i101"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"zero\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "zero",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"my phone number\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "mój numer telefonu",
+      "items": [
+        "i103"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"what is your number? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jaki jest pana numer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"six\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sześć",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"seven\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "siedem",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "później",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"this evening / tonight\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dziś wieczorem",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"this morning\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "dziś rano",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"in the evening\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "wieczorem",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"one o'clock / an hour\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "godzina",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"near\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"far\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"the metro\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"I am...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Jestem...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"Polish (male)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"English\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "That is the end of lesson 14. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

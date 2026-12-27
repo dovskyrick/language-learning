@@ -1,0 +1,1725 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Welcome to the lesson. Today: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen carefully to this dialogue.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Satu jam. Dua jam",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "For \"what time is it?\" in Indonesian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Selamat pagi. Jam berapa?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"what time is it?\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"what time is it?\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Earlier you learned \"I get on\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Saya naik",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + what time is it? + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Satu kopi, tolong. Jam berapa? Terima kasih",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Saya ingin... Jam berapa?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen in Indonesian: \"noon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"what time is it?\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Indonesian, how do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Refresh your memory: \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Saya turun",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"noon\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "From the previous lessons: \"the next stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "halte berikutnya",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + noon + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Sama-sama. Tengah hari. Ya",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + what time is it?.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Tidak. Jam berapa?",
+      "items": [
+        "i007",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "In Indonesian, to say \"later\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"noon\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Indonesian phrase for \"later\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "From earlier lessons in Indonesian: how do you say \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Apakah jauh?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"later\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Do you still remember how to say \"the bus\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "bus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + later + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Selamat tinggal. Nanti. Air",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Indonesian: how much is it? + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "target": "Berapa harganya? Jam berapa?",
+      "items": [
+        "i010",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "Here is how to say \"this evening / tonight\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"later\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Indonesian word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "A quick Indonesian review. Say \"the town centre\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "pusat kota",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"this evening / tonight\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + this evening / tonight + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Satu. Malam ini. Dan",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "What was \"a ticket\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "sebuah tiket",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "target": "Satu teh. Jam berapa?",
+      "items": [
+        "i013",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "Listen, then repeat in Indonesian: \"this morning\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"this evening / tonight\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"this morning\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Let's look back at Indonesian. How do you say \"which stop?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "Halte mana?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Indonesian, how do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + this morning + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "target": "Untuk Anda. Pagi ini. Sedikit",
+      "items": [
+        "i014",
+        "i093",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Earlier you learned \"good (masculine)\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "baik",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b041",
+      "target": "Satu lagi. Jam berapa?",
+      "items": [
+        "i016",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"what time is it?\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "This is how you say \"in the evening\" in Indonesian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"this morning\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Indonesian phrase for \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "Refresh your memory: \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "sekarang",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"in the evening\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + in the evening + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b048",
+      "target": "Siapa nama Anda? Pada malam hari. Nama saya...",
+      "items": [
+        "i017",
+        "i094",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "From the previous lessons: \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "hari ini",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"noon\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "To express \"one o'clock / an hour\" in Indonesian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Indonesian word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "From earlier lessons in Indonesian: how do you say \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "besok",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"one o'clock / an hour\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + in the evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Senang berkenalan. Pada malam hari",
+      "items": [
+        "i019",
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + one o'clock / an hour + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Saya. Satu jam. Anda",
+      "items": [
+        "i020",
+        "i095",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"later\" in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "The Indonesian phrase for \"two o'clock / two hours\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "dua jam",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "dua jam",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Indonesian, how do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"two o'clock / two hours\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "dua jam",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Do you still remember how to say \"so / well\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Jadi",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"two o'clock / two hours\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "dua jam",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "A quick Indonesian review. Say \"so-so\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Biasa saja",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Seorang teman. Satu jam",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + two o'clock / two hours + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b066",
+      "target": "Ini dia. Dua jam. Bu",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Indonesian phrase for \"this evening / tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "What was \"and you? (informal)\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Bagaimana denganmu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"two o'clock / two hours\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "dua jam",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Indonesian: where are you from? (informal) + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Anda dari mana? Jam berapa?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + noon + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Saya dari... Tengah hari. Saya adalah...",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Let's look back at Indonesian. How do you say \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Terima kasih banyak",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Indonesian (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Orang Indonesia. Nanti",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + this evening / tonight + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Bahasa Inggris. Malam ini. Saya tinggal di...",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"this morning\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Jakarta + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Jakarta. Pagi ini",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Earlier you learned \"see you soon\" in Indonesian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Sampai jumpa lagi",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + in the evening + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "London. Pada malam hari. Dua",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Tiga. Satu jam",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + two o'clock / two hours + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Empat. Dua jam. Lima",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Refresh your memory: \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Satu teh",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Satu euro. Jam berapa?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Indonesian word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a newspaper + noon + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Sebuah koran. Tengah hari. Sebuah perangko",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "From the previous lessons: \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "untuk Anda",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Indonesian: that's all + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Itu saja. Nanti",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a local cake or pastry + this evening / tonight + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Kue. Malam ini. Sebuah croissant",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: bread + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Roti. Pagi ini",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "From earlier lessons in Indonesian: how do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "sedikit",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Indonesian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: I'll take... + in the evening + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Saya ambil... Pada malam hari. Sebuah",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: a pastry + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Kue kecil. Satu jam",
+      "items": [
+        "i046",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: it is very good + two o'clock / two hours + very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Ini sangat enak. Dua jam. Sangat enak",
+      "items": [
+        "i047",
+        "i096",
+        "i048"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good evening + what time is it?.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Selamat malam. Jam berapa?",
+      "items": [
+        "i049",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"what time is it?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jam berapa?",
+      "items": [
+        "i089"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"noon\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tengah hari",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"later\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nanti",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this evening / tonight\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "malam ini",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"this morning\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pagi ini",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"in the evening\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pada malam hari",
+      "items": [
+        "i094"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"one o'clock / an hour\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "satu jam",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"two o'clock / two hours\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dua jam",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"I get on\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya naik",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"I get off\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Saya turun",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the next stop\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "halte berikutnya",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"is it far?\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Apakah jauh?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the bus\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bus",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the town centre\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "pusat kota",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a ticket\". Say it in Indonesian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sebuah tiket",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"which stop?\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Halte mana?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"good (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "baik",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"now\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "sekarang",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"today\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "hari ini",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"tomorrow\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "besok",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"so / well\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Jadi",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"so-so\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Biasa saja",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "Very good. Lesson 12 is complete. Continue to the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

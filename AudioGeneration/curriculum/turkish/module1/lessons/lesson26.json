@@ -1,0 +1,1796 @@
+{
+  "lesson": 26,
+  "title": "Feeling unwell",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Feeling unwell: I am tired, my head hurts, the pharmacy. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Start by listening to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bir ilaç. Doktor",
+      "items": [
+        "i204",
+        "i205"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "İhtiyacım var... Dinlenme",
+      "items": [
+        "i206",
+        "i207"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"I am tired (male)\" in Turkish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Put it together: hello / good morning + I am tired (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "target": "Günaydın. Yorgunum",
+      "items": [
+        "i001",
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "say": "What's the Turkish word for \"I am tired (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Do you remember how to say \"I am tired (male)\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"the fitting room\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "deneme kabini",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Now a new sentence: a coffee, please + I am tired (male) + thank you.",
+      "pause": 6
+    },
+    {
+      "beat": "b008",
+      "target": "Bir kahve, lütfen. Yorgunum. Teşekkür ederim",
+      "items": [
+        "i002",
+        "i201",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "A quick Turkish review. Say \"a gift\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "bir hediye",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "The Turkish phrase for \"I have a headache\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Build a phrase: I would like... + I am tired (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "İstiyorum... Yorgunum",
+      "items": [
+        "i004",
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "Say \"I am tired (male)\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Tell me \"I have a headache\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "In Turkish, how do you say \"I have a headache\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"big\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "büyük",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Combine these ideas: you're welcome / here you are + I have a headache + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Rica ederim. Başım ağrıyor. Evet",
+      "items": [
+        "i005",
+        "i202",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "You say \"the pharmacy\" in Turkish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Let's look back at Turkish. How do you say \"small (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "küçük",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "Can you say \"I have a headache\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "What is \"the pharmacy\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Give me the Turkish phrase for \"the pharmacy\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Earlier you learned \"red (masculine)\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "kırmızı",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Say it in Turkish: no + I have a headache.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "Hayır. Başım ağrıyor",
+      "items": [
+        "i007",
+        "i202"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Make a new sentence with: goodbye + the pharmacy + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Hoşça kalın. Eczane. Su",
+      "items": [
+        "i008",
+        "i203",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Turkish phrase for \"a medicine\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How would you express \"the pharmacy\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"a medicine\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Refresh your memory: \"too expensive\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "çok pahalı",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "What's the Turkish word for \"a medicine\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "From the previous lessons: \"I'll take it\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Bunu alıyorum",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Now put these together: how much is it? + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Ne kadar? Eczane",
+      "items": [
+        "i010",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Try this combination: one + a medicine + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Bir. Bir ilaç. Ve",
+      "items": [
+        "i011",
+        "i204",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "For \"the doctor\" in Turkish, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Do you remember how to say \"a medicine\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the doctor\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "From earlier lessons in Turkish: how do you say \"the size\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "beden",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "Tell me \"the doctor\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Do you still remember how to say \"the beach\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Now build a new sentence: a tea + a medicine.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Bir çay. Bir ilaç",
+      "items": [
+        "i013",
+        "i204"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Try to say: for you (polite) + the doctor + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "target": "Sizin için. Doktor. Biraz",
+      "items": [
+        "i014",
+        "i205",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "Listen in Turkish: \"I need...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "In Turkish, how do you say \"I am tired (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Can you say \"the doctor\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"I need...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Turkish phrase for \"I need...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Turkish review. Say \"the pier / quay\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "What was \"the boat\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Put it together: one more + the doctor.",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Bir tane daha. Doktor",
+      "items": [
+        "i016",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "In Turkish, to say \"rest\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "me",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "lenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"I have a headache\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "How do you say \"I need...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Turkish word for \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"rest\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Turkish. How do you say \"the island\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Earlier you learned \"let's go!\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Now a new sentence: what is your name? (polite) + the doctor + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b056",
+      "target": "Adınız ne? Doktor. Benim adım...",
+      "items": [
+        "i017",
+        "i205",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Say \"the pharmacy\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "Here is how to say \"I'm not well\" in Turkish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Tell me \"rest\" in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Turkish, how do you say \"I'm not well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Refresh your memory: \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Can you say \"I'm not well\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "From the previous lessons: \"available / free (masculine)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Build a phrase: nice to meet you + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Memnun oldum. Doktor",
+      "items": [
+        "i019",
+        "i205"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "What is \"a medicine\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "From earlier lessons in Turkish: how do you say \"a room\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Combine these ideas: I / me + I need... + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "target": "Ben. İhtiyacım var... Siz",
+      "items": [
+        "i020",
+        "i206",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Give me the Turkish phrase for \"I'm not well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Say it in Turkish: a friend (male) + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Bir arkadaş. Dinlenme",
+      "items": [
+        "i022",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Do you still remember how to say \"the key\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: here is + I'm not well + madam / Mrs.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Buyurun. Kendimi iyi hissetmiyorum. Hanımefendi",
+      "items": [
+        "i023",
+        "i208",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Now put these together: where are you from? (informal) + I am tired (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Nerelisin? Yorgunum",
+      "items": [
+        "i025",
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How would you express \"the doctor\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "A quick Turkish review. Say \"do you have...? (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Var mı...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try this combination: I am from... + I have a headache + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "Ben ...lıyım... Başım ağrıyor. Ben ...yım...",
+      "items": [
+        "i026",
+        "i202",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Turkish (male) + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Türk. Eczane",
+      "items": [
+        "i028",
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "say": "Try to say: English + a medicine + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b077",
+      "target": "İngilizce. Bir ilaç. ...Da yaşıyorum...",
+      "items": [
+        "i029",
+        "i204",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "What was \"a reservation\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: Istanbul + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "İstanbul. Doktor",
+      "items": [
+        "i031",
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: London + I need... + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Londra. İhtiyacım var... Iki",
+      "items": [
+        "i032",
+        "i206",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "How do you say \"I need...\" in Turkish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Let's look back at Turkish. How do you say \"a table for two\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "iki kişilik masa",
+      "items": [
+        "i121"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: three + rest.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Üç. Dinlenme",
+      "items": [
+        "i034",
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: four + I'm not well + five.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Dört. Kendimi iyi hissetmiyorum. Beş",
+      "items": [
+        "i035",
+        "i208",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Say it in Turkish: one euro + I am tired (male).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Bir euro. Yorgunum",
+      "items": [
+        "i037",
+        "i201"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Earlier you learned \"no\" in Turkish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Hayır",
+      "items": [
+        "i007"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a newspaper + I have a headache + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Bir gazete. Başım ağrıyor. Bir pul",
+      "items": [
+        "i038",
+        "i202",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: that's all + the pharmacy.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Hepsi bu. Eczane",
+      "items": [
+        "i040",
+        "i203"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "What's the Turkish word for \"rest\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Refresh your memory: \"goodbye\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Hoşça kalın",
+      "items": [
+        "i008"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: a simit (Turkish sesame bread ring) + a medicine + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Bir simit. Bir ilaç. Bir kruvasan",
+      "items": [
+        "i041",
+        "i204",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: bread + the doctor.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ekmek. Doktor",
+      "items": [
+        "i043",
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: I'll take... + I need... + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Alıyorum... İhtiyacım var... Bir adet",
+      "items": [
+        "i044",
+        "i206",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: a pastry + rest.",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Bir hamur işi. Dinlenme",
+      "items": [
+        "i046",
+        "i207"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Here is a little role-play. Answer the voice, then repeat what you hear.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"I am tired (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Yorgunum",
+      "items": [
+        "i201"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I have a headache\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Başım ağrıyor",
+      "items": [
+        "i202"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the pharmacy\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "eczane",
+      "items": [
+        "i203"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"a medicine\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir ilaç",
+      "items": [
+        "i204"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the doctor\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "doktor",
+      "items": [
+        "i205"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"I need...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "İhtiyacım var...",
+      "items": [
+        "i206"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"rest\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "dinlenme",
+      "items": [
+        "i207"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"I'm not well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Kendimi iyi hissetmiyorum",
+      "items": [
+        "i208"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the fitting room\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deneme kabini",
+      "items": [
+        "i199"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"a gift\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir hediye",
+      "items": [
+        "i200"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"big\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "büyük",
+      "items": [
+        "i193"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"small (masculine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "küçük",
+      "items": [
+        "i194"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"red (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "kırmızı",
+      "items": [
+        "i195"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"too expensive\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "çok pahalı",
+      "items": [
+        "i196"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"I'll take it\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Bunu alıyorum",
+      "items": [
+        "i197"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the size\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "beden",
+      "items": [
+        "i198"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the beach\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "plaj",
+      "items": [
+        "i191"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"the pier / quay\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "iskele",
+      "items": [
+        "i192"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"the boat\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "tekne",
+      "items": [
+        "i185"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the island\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "ada",
+      "items": [
+        "i186"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"let's go!\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Hadi gidelim!",
+      "items": [
+        "i187"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the bathroom\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "banyo",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"available / free (masculine)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "müsait",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"a room\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir oda",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"the key\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "anahtar",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"do you have...? (polite)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Var mı...?",
+      "items": [
+        "i127"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"a reservation\". Say it in Turkish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "bir rezervasyon",
+      "items": [
+        "i128"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 26. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

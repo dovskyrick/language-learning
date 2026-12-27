@@ -1,0 +1,1719 @@
+{
+  "lesson": 15,
+  "title": "Likes and dislikes",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Likes and dislikes: I like, I don't like, very much. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Ik hou van... De kaas",
+      "items": [
+        "i113",
+        "i116"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Ik hou niet van... De vis",
+      "items": [
+        "i114",
+        "i120"
+      ],
+      "pause": 0.73
+    },
+    {
+      "beat": "b002",
+      "target": "Ik hou van... De chocolade",
+      "items": [
+        "i113",
+        "i117"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "De groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"I like...\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Now build a new sentence: hello / good morning + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Goedemorgen. Ik hou van...",
+      "items": [
+        "i001",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"I like...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"I like...\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "Do you still remember how to say \"that one (masculine)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "die",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try to say: a coffee, please + I like... + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Een koffie, alstublieft. Ik hou van... Dank u wel",
+      "items": [
+        "i002",
+        "i113",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Put it together: I would like... + I like....",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Ik wil graag... Ik hou van...",
+      "items": [
+        "i004",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Dutch: \"I don't like...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"I like...\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "In Dutch, how do you say \"I don't like...\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b013",
+      "say": "A quick Dutch review. Say \"it's expensive\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "het is duur",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"I don't like...\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b015",
+      "say": "What was \"cheap / inexpensive (masculine)\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "goedkoop",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now a new sentence: you're welcome / here you are + I don't like... + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b016",
+      "target": "Graag gedaan. Ik hou niet van... Ja",
+      "items": [
+        "i005",
+        "i114",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Build a phrase: no + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "target": "Nee. Ik hou van...",
+      "items": [
+        "i007",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"very / a lot\" in Dutch.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"I don't like...\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b019",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Dutch phrase for \"very / a lot\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Let's look back at Dutch. How do you say \"the market\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "de markt",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"very / a lot\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Earlier you learned \"apples\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "appels",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Combine these ideas: goodbye + very / a lot + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Tot ziens. Heel. Water",
+      "items": [
+        "i008",
+        "i115",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Say it in Dutch: how much is it? + I like....",
+      "pause": 6
+    },
+    {
+      "beat": "b025",
+      "target": "Hoeveel kost het? Ik hou van...",
+      "items": [
+        "i010",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b026",
+      "say": "To express \"the cheese\" in Dutch, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "How do you say \"very / a lot\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "What's the Dutch word for \"the cheese\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Refresh your memory: \"strawberries\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "aardbeien",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you remember how to say \"the cheese\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Make a new sentence with: one + the cheese + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Één. De kaas. En",
+      "items": [
+        "i011",
+        "i116",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "From the previous lessons: \"a kilo of...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "een kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Now put these together: a tea + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "Een thee. Ik hou van...",
+      "items": [
+        "i013",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b034",
+      "say": "The Dutch phrase for \"the chocolate\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Say \"the cheese\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Tell me \"the chocolate\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "From earlier lessons in Dutch: how do you say \"this one (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "deze",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "In Dutch, how do you say \"the chocolate\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Try this combination: for you (polite) + the chocolate + a little.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "Voor u. De chocolade. Een beetje",
+      "items": [
+        "i014",
+        "i117",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Do you still remember how to say \"zero\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "nul",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Now build a new sentence: one more + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b041",
+      "target": "Nog één. Ik hou van...",
+      "items": [
+        "i016",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b042",
+      "say": "Can you say \"I like...\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b043",
+      "say": "You say \"the vegetables\" in Dutch like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What is \"the chocolate\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Give me the Dutch phrase for \"the vegetables\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "A quick Dutch review. Say \"my phone number\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "mijn telefoonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "How would you express \"the vegetables\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Try to say: what is your name? (polite) + the vegetables + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b048",
+      "target": "Hoe heet u? De groenten. Ik heet...",
+      "items": [
+        "i017",
+        "i118",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "What was \"what is your number? (polite)\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "target": "Wat is uw nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b050",
+      "say": "How do you say \"I don't like...\" in Dutch?",
+      "pause": 5
+    },
+    {
+      "beat": "b050",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b051",
+      "say": "Here is the Dutch phrase for \"the meat\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "What's the Dutch word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you remember how to say \"the meat\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Let's look back at Dutch. How do you say \"six\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "zes",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Say \"the meat\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Put it together: nice to meet you + the vegetables.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Aangenaam. De groenten",
+      "items": [
+        "i019",
+        "i118"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b057",
+      "say": "Now a new sentence: I / me + the meat + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Ik. Het vlees. U",
+      "items": [
+        "i020",
+        "i119",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Tell me \"very / a lot\" in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "For \"the fish\" in Dutch, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "de vis",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "de vis",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "In Dutch, how do you say \"the meat\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "Can you say \"the fish\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "de vis",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Earlier you learned \"seven\" in Dutch. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "zeven",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "say": "What is \"the fish\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "de vis",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Refresh your memory: \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "Build a phrase: a friend (male) + the meat.",
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "target": "Een vriend. Het vlees",
+      "items": [
+        "i022",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b066",
+      "say": "Combine these ideas: here is + the fish + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Alstublieft. De vis. Mevrouw",
+      "items": [
+        "i023",
+        "i120",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Give me the Dutch phrase for \"the cheese\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "From the previous lessons: \"today\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "vandaag",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "How would you express \"the fish\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "de vis",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Dutch: where are you from? (informal) + I like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b070",
+      "target": "Waar komt u vandaan? Ik hou van...",
+      "items": [
+        "i025",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: I am from... + I don't like... + I am....",
+      "pause": 8
+    },
+    {
+      "beat": "b071",
+      "target": "Ik kom uit... Ik hou niet van... Ik ben...",
+      "items": [
+        "i026",
+        "i114",
+        "i027"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons in Dutch: how do you say \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "morgen",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: Dutch (male) + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Nederlands. Heel",
+      "items": [
+        "i028",
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: English + the cheese + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Engels. De kaas. Ik woon in...",
+      "items": [
+        "i029",
+        "i116",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "How do you say \"the chocolate\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: Amsterdam + the chocolate.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Amsterdam. De chocolade",
+      "items": [
+        "i031",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Do you still remember how to say \"so / well\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Dus",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: London + the vegetables + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "target": "Londen. De groenten. Twee",
+      "items": [
+        "i032",
+        "i118",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: three + the meat.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Drie. Het vlees",
+      "items": [
+        "i034",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: four + the fish + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Vier. De vis. Vijf",
+      "items": [
+        "i035",
+        "i120",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "A quick Dutch review. Say \"a newspaper\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "een krant",
+      "items": [
+        "i038"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Build a phrase: one euro + I like....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Één euro. Ik hou van...",
+      "items": [
+        "i037",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "What's the Dutch word for \"the vegetables\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a stamp + I don't like... + that's all.",
+      "pause": 8
+    },
+    {
+      "beat": "b084",
+      "target": "Een postzegel. Ik hou niet van... Dat is alles",
+      "items": [
+        "i039",
+        "i114",
+        "i040"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b085",
+      "say": "What was \"a stamp\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "een postzegel",
+      "items": [
+        "i039"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Dutch: a stroopwafel (Dutch waffle biscuit) + very / a lot.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Een stroopwafel. Heel",
+      "items": [
+        "i041",
+        "i115"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: a croissant + the cheese + bread.",
+      "pause": 6
+    },
+    {
+      "beat": "b087",
+      "target": "Een croissant. De kaas. Het brood",
+      "items": [
+        "i042",
+        "i116",
+        "i043"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: I'll take... + the chocolate.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Ik neem... De chocolade",
+      "items": [
+        "i044",
+        "i117"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Let's look back at Dutch. How do you say \"that's all\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "Dat is alles",
+      "items": [
+        "i040"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Do you remember how to say \"the meat\" in Dutch?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: the (common gender) + the vegetables + a pastry.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "De. De groenten. Een gebakje",
+      "items": [
+        "i045",
+        "i118",
+        "i046"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: it is very good + the meat.",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Het is heel lekker. Het vlees",
+      "items": [
+        "i047",
+        "i119"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: very good + the fish + good evening.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Heel lekker. De vis. Goedenavond",
+      "items": [
+        "i048",
+        "i120",
+        "i049"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Put it together: good night + I like....",
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "target": "Goedenacht. Ik hou van...",
+      "items": [
+        "i050",
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "Now let's practise a conversation. Reply in the pause, then repeat the answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"I like...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ik hou van...",
+      "items": [
+        "i113"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"I don't like...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Ik hou niet van...",
+      "items": [
+        "i114"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"very / a lot\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "heel",
+      "items": [
+        "i115"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the cheese\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "de kaas",
+      "items": [
+        "i116"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"the chocolate\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "de chocolade",
+      "items": [
+        "i117"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"the vegetables\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "de groenten",
+      "items": [
+        "i118"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"the meat\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "het vlees",
+      "items": [
+        "i119"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"the fish\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "de vis",
+      "items": [
+        "i120"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"that one (masculine)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "die",
+      "items": [
+        "i110"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"it's expensive\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "het is duur",
+      "items": [
+        "i111"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"cheap / inexpensive (masculine)\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "goedkoop",
+      "items": [
+        "i112"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"the market\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "de markt",
+      "items": [
+        "i105"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"apples\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "appels",
+      "items": [
+        "i106"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"strawberries\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "aardbeien",
+      "items": [
+        "i107"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "They ask for \"a kilo of...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "een kilo...",
+      "items": [
+        "i108"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person says: \"this one (masculine)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "deze",
+      "items": [
+        "i109"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Someone asks for this: \"zero\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nul",
+      "items": [
+        "i102"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "You hear: \"my phone number\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "mijn telefoonnummer",
+      "items": [
+        "i103"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "The other person wants this: \"what is your number? (polite)\". Say it in Dutch.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "Wat is uw nummer?",
+      "items": [
+        "i104"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b095",
+      "say": "They say: \"six\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zes",
+      "items": [
+        "i097"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Listen to the cue: \"seven\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "zeven",
+      "items": [
+        "i098"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Your partner says: \"now\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "target": "nu",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b096",
+      "say": "That is the end of lesson 15. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

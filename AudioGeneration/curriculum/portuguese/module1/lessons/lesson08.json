@@ -1,0 +1,1730 @@
+{
+  "lesson": 8,
+  "title": "Asking the way",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Asking the way: where is the hotel, the bus stop, the square. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Onde fica...? O hotel",
+      "items": [
+        "i057",
+        "i058"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Onde fica...? A paragem do autocarro",
+      "items": [
+        "i057",
+        "i059"
+      ],
+      "pause": 0.73
+    },
+    {
+      "beat": "b002",
+      "target": "Onde fica...? A praça",
+      "items": [
+        "i057",
+        "i060"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"where is...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. Onde fica...?",
+      "items": [
+        "i001",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"where is...\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"where is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"good evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + where is... + thank you.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. Onde fica...? Obrigado",
+      "items": [
+        "i002",
+        "i057",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... Onde fica...?",
+      "items": [
+        "i004",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"the hotel\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"where is...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"the hotel\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"good night\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"the hotel\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try this combination: you're welcome / here you are + the hotel + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "De nada. O hotel. Sim",
+      "items": [
+        "i005",
+        "i058",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Portuguese review. Say \"how are you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Now build a new sentence: no + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Não. Onde fica...?",
+      "items": [
+        "i007",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"the bus stop\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"the hotel\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"the bus stop\" in Portuguese?",
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"I'm well\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "What's the Portuguese word for \"the bus stop\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Try to say: goodbye + the bus stop + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b023",
+      "target": "Adeus. A paragem do autocarro. Água",
+      "items": [
+        "i008",
+        "i059",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: how much is it? + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "target": "Quanto custa? Onde fica...?",
+      "items": [
+        "i010",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Portuguese: \"the square\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Let's look back at Portuguese. How do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b027",
+      "say": "Do you remember how to say \"the bus stop\" in Portuguese?",
+      "pause": 5
+    },
+    {
+      "beat": "b027",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b028",
+      "say": "Say \"the square\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Tell me \"the square\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Now a new sentence: one + the square + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "target": "Um. A praça. E",
+      "items": [
+        "i011",
+        "i060",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "Earlier you learned \"and you? (informal)\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Build a phrase: a tea + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Um chá. Onde fica...?",
+      "items": [
+        "i013",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"here\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "In Portuguese, how do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Can you say \"here\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"thank you very much\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "What is \"here\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Combine these ideas: for you (polite) + here + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "target": "Para si. Aqui. Um pouco",
+      "items": [
+        "i014",
+        "i061",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Portuguese: one more + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Mais um. Onde fica...?",
+      "items": [
+        "i016",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "To express \"there\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Give me the Portuguese phrase for \"where is...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "How would you express \"here\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "How do you say \"there\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "What's the Portuguese word for \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "From the previous lessons: \"see you soon\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Make a new sentence with: what is your name? (polite) + there + my name is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b046",
+      "target": "Como se chama? Ali. Chamo-me...",
+      "items": [
+        "i017",
+        "i062",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "From earlier lessons in Portuguese: how do you say \"a pastel de nata (Portuguese custard tart)\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "um pastel de nata",
+      "items": [
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "The Portuguese phrase for \"straight ahead\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "Do you remember how to say \"the hotel\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Say \"there\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Tell me \"straight ahead\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b052",
+      "say": "In Portuguese, how do you say \"straight ahead\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"a croissant\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "um croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Now put these together: nice to meet you + there.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Muito prazer. Ali",
+      "items": [
+        "i019",
+        "i062"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Try this combination: I / me + straight ahead + you (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b055",
+      "target": "Eu. Sempre em frente. O senhor",
+      "items": [
+        "i020",
+        "i063",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "You say \"excuse me (polite)\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Can you say \"the bus stop\" in Portuguese?",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "What is \"straight ahead\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "Give me the Portuguese phrase for \"excuse me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "How would you express \"excuse me (polite)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "A quick Portuguese review. Say \"bread\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "o pão",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "Now build a new sentence: a friend (male) + straight ahead.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Um amigo. Sempre em frente",
+      "items": [
+        "i022",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "What was \"I'll take...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Levo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "say": "Try to say: here is + excuse me (polite) + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "Aqui está. Desculpe. Senhora",
+      "items": [
+        "i023",
+        "i064",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "How do you say \"the square\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "What's the Portuguese word for \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Put it together: where are you from? (informal) + where is....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "De onde és? Onde fica...?",
+      "items": [
+        "i025",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Portuguese. How do you say \"one / a (feminine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "target": "uma",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "say": "Now a new sentence: I am from... + the hotel + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Sou de... O hotel. Sou...",
+      "items": [
+        "i026",
+        "i058",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Build a phrase: Portuguese (male) + the bus stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b070",
+      "target": "Português. A paragem do autocarro",
+      "items": [
+        "i028",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Combine these ideas: English + the square + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b071",
+      "target": "Inglês. A praça. Moro em...",
+      "items": [
+        "i029",
+        "i060",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Say it in Portuguese: Lisbon + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Lisboa. Aqui",
+      "items": [
+        "i031",
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Do you remember how to say \"here\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Earlier you learned \"what is your name? (polite)\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Como se chama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Make a new sentence with: London + there + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londres. Ali. Dois",
+      "items": [
+        "i032",
+        "i062",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now put these together: three + straight ahead.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Três. Sempre em frente",
+      "items": [
+        "i034",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Try this combination: four + excuse me (polite) + five.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "Quatro. Desculpe. Cinco",
+      "items": [
+        "i035",
+        "i064",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b078",
+      "say": "Refresh your memory: \"my name is...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Chamo-me...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Now build a new sentence: one euro + where is....",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Um euro. Onde fica...?",
+      "items": [
+        "i037",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Say \"there\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "say": "Try to say: a newspaper + the hotel + a stamp.",
+      "pause": 6
+    },
+    {
+      "beat": "b081",
+      "target": "Um jornal. O hotel. Um selo",
+      "items": [
+        "i038",
+        "i058",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Put it together: that's all + the bus stop.",
+      "pause": 6
+    },
+    {
+      "beat": "b082",
+      "target": "É tudo. A paragem do autocarro",
+      "items": [
+        "i040",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "From the previous lessons: \"nice to meet you\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Muito prazer",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Now a new sentence: a pastry + the square + it is very good.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b084",
+      "target": "Um pastel. A praça. É muito bom",
+      "items": [
+        "i046",
+        "i060",
+        "i047"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Build a phrase: very good + here.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Muito bom. Aqui",
+      "items": [
+        "i048",
+        "i061"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Combine these ideas: hello / good morning + there + a coffee, please.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b086",
+      "target": "Bom dia. Ali. Um café, por favor",
+      "items": [
+        "i001",
+        "i062",
+        "i002"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Tell me \"straight ahead\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "From earlier lessons in Portuguese: how do you say \"I / me\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "eu",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Say it in Portuguese: thank you + straight ahead.",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Obrigado. Sempre em frente",
+      "items": [
+        "i003",
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Make a new sentence with: I would like... + excuse me (polite) + you're welcome / here you are.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Gostaria... Desculpe. De nada",
+      "items": [
+        "i004",
+        "i064",
+        "i005"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Now put these together: yes + where is....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Sim. Onde fica...?",
+      "items": [
+        "i006",
+        "i057"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try this combination: no + the hotel + goodbye.",
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "target": "Não. O hotel. Adeus",
+      "items": [
+        "i007",
+        "i058",
+        "i008"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now build a new sentence: some water + the bus stop.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b093",
+      "target": "Água. A paragem do autocarro",
+      "items": [
+        "i009",
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Onde fica...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"the hotel\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"the bus stop\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a paragem do autocarro",
+      "items": [
+        "i059"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"the square\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "a praça",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"here\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "aqui",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"there\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "ali",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"straight ahead\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "sempre em frente",
+      "items": [
+        "i063"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"excuse me (polite)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Desculpe",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"good evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Boa tarde",
+      "items": [
+        "i049"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"good night\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Boa noite",
+      "items": [
+        "i050"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"how are you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Como estás?",
+      "items": [
+        "i051"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'm well\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Estou bem",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"so-so\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Mais ou menos",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"and you? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "E tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"thank you very much\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Muito obrigado",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They ask for \"see you soon\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Até breve",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person says: \"a pastel de nata (Portuguese custard tart)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um pastel de nata",
+      "items": [
+        "i041"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Someone asks for this: \"a croissant\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "um croissant",
+      "items": [
+        "i042"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "You hear: \"bread\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "o pão",
+      "items": [
+        "i043"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "The other person wants this: \"I'll take...\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Levo...",
+      "items": [
+        "i044"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "They say: \"one / a (feminine)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "uma",
+      "items": [
+        "i045"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "Listen to the cue: \"what is your name? (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Como se chama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b094",
+      "say": "Your partner says: \"my name is...\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "target": "Chamo-me...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b095",
+      "say": "Well done. You have finished lesson 8. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}

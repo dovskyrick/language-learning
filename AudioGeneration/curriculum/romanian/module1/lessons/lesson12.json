@@ -1,0 +1,1793 @@
+{
+  "lesson": 12,
+  "title": "Time",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "In this lesson: Time: what time is it, now, later, today, tomorrow. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Let's listen to a short scene.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "O oră. Două ore",
+      "items": [
+        "i095",
+        "i096"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Here is how to say \"what time is it?\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Combine these ideas: hello / good morning + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Bună dimineața. Cât este ceasul?",
+      "items": [
+        "i001",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"what time is it?\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"what time is it?\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "What was \"I get on\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "Urc",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Say it in Romanian: a coffee, please + what time is it? + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "O cafea, vă rog. Cât este ceasul? Mulțumesc",
+      "items": [
+        "i002",
+        "i089",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Make a new sentence with: I would like... + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b009",
+      "target": "Aș dori... Cât este ceasul?",
+      "items": [
+        "i004",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "Listen, then repeat in Romanian: \"noon\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "ază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "miază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"what time is it?\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "In Romanian, how do you say \"noon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Let's look back at Romanian. How do you say \"I get off\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "Cobor",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"noon\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Earlier you learned \"the next stop\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "următoarea stație",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "say": "Now put these together: you're welcome / here you are + noon + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Cu plăcere. Amiază. Da",
+      "items": [
+        "i005",
+        "i090",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Refresh your memory: \"is it far?\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Este departe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "This is how you say \"later\" in Romanian.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"noon\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Romanian phrase for \"later\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "Try this combination: no + noon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Nu. Amiază",
+      "items": [
+        "i007",
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"later\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "From the previous lessons: \"the bus\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "target": "autobuzul",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Now build a new sentence: goodbye + later + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "La revedere. Mai târziu. Apă",
+      "items": [
+        "i008",
+        "i091",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "To express \"this evening / tonight\" in Romanian, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "ară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "seară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"later\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Romanian word for \"this evening / tonight\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "From earlier lessons in Romanian: how do you say \"the town centre\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "centrul orașului",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"this evening / tonight\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Do you still remember how to say \"a ticket\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "un bilet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Try to say: how much is it? + later.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Cât costă? Mai târziu",
+      "items": [
+        "i010",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Put it together: one + this evening / tonight + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Unu. Diseară. Și",
+      "items": [
+        "i011",
+        "i092",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "The Romanian phrase for \"this morning\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "ață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "neață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "mineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "zi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"this evening / tonight\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"this morning\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "A quick Romanian review. Say \"which stop?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "Ce stație?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Romanian, how do you say \"this morning\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "What was \"good (masculine)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "bun",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Can you say \"what time is it?\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Now a new sentence: a tea + this evening / tonight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "Un ceai. Diseară",
+      "items": [
+        "i013",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b041",
+      "say": "You say \"in the evening\" in Romanian like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"this morning\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Romanian phrase for \"in the evening\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Let's look back at Romanian. How do you say \"now\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "acum",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"in the evening\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Earlier you learned \"today\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "astăzi",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Build a phrase: for you (polite) + this evening / tonight + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b047",
+      "target": "Pentru dumneavoastră. Diseară. Puțin",
+      "items": [
+        "i014",
+        "i092",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "How do you say \"noon\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Here is the Romanian phrase for \"one o'clock / an hour\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b049",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b049",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "What's the Romanian word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Refresh your memory: \"tomorrow\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "mâine",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Say \"one o'clock / an hour\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Combine these ideas: one more + this evening / tonight.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "Încă unul. Diseară",
+      "items": [
+        "i016",
+        "i092"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b055",
+      "say": "Say it in Romanian: what is your name? (polite) + this morning + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b055",
+      "target": "Cum vă numiți? Azi-dimineață. Mă numesc...",
+      "items": [
+        "i017",
+        "i093",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "Tell me \"later\" in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "For \"two o'clock / two hours\" in Romanian, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b057",
+      "target": "două ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b057",
+      "target": "două ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "In Romanian, how do you say \"one o'clock / an hour\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "Can you say \"two o'clock / two hours\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "două ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "From the previous lessons: \"so / well\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Deci",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "say": "What is \"two o'clock / two hours\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "două ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "From earlier lessons in Romanian: how do you say \"so-so\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "Așa și așa",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Make a new sentence with: nice to meet you + this morning.",
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "target": "Îmi pare bine. Azi-dimineață",
+      "items": [
+        "i019",
+        "i093"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Now put these together: I / me + in the evening + you (polite).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Eu. Seara. Dumneavoastră",
+      "items": [
+        "i020",
+        "i094",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Romanian phrase for \"this evening / tonight\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you still remember how to say \"and you? (informal)\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Și tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "How would you express \"two o'clock / two hours\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "două ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Try this combination: a friend (male) + one o'clock / an hour.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Un prieten. O oră",
+      "items": [
+        "i022",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "A quick Romanian review. Say \"thank you very much\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Mulțumesc foarte mult",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Now build a new sentence: here is + two o'clock / two hours + madam / Mrs.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Poftim. Două ore. Doamnă",
+      "items": [
+        "i023",
+        "i096",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Try to say: where are you from? (informal) + what time is it?.",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "De unde ești? Cât este ceasul?",
+      "items": [
+        "i025",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Put it together: I am from... + noon + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "target": "Sunt din... Amiază. Sunt...",
+      "items": [
+        "i026",
+        "i090",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b073",
+      "say": "What was \"see you soon\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Pe curând",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "How do you say \"this morning\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Now a new sentence: Romanian (male) + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Român. Mai târziu",
+      "items": [
+        "i028",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Build a phrase: English + this evening / tonight + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Engleză. Diseară. Locuiesc în...",
+      "items": [
+        "i029",
+        "i092",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Combine these ideas: Bucharest + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "București. Azi-dimineață",
+      "items": [
+        "i031",
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Let's look back at Romanian. How do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Un ceai",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Say it in Romanian: London + in the evening + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Londra. Seara. Doi",
+      "items": [
+        "i032",
+        "i094",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Make a new sentence with: three + one o'clock / an hour.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Trei. O oră",
+      "items": [
+        "i034",
+        "i095"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "What's the Romanian word for \"in the evening\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "Earlier you learned \"for you (polite)\" in Romanian. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "pentru dumneavoastră",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Now put these together: four + two o'clock / two hours + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Patru. Două ore. Cinci",
+      "items": [
+        "i035",
+        "i096",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Try this combination: one euro + what time is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b084",
+      "target": "Un euro. Cât este ceasul?",
+      "items": [
+        "i037",
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Now build a new sentence: a newspaper + noon + a stamp.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Un ziar. Amiază. Un timbru",
+      "items": [
+        "i038",
+        "i090",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b086",
+      "say": "Refresh your memory: \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "puțin",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Try to say: that's all + later.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Atât. Mai târziu",
+      "items": [
+        "i040",
+        "i091"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Do you remember how to say \"one o'clock / an hour\" in Romanian?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "say": "Put it together: a covrig (Romanian pretzel) + this evening / tonight + a croissant.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b089",
+      "target": "Un covrig. Diseară. Un croissant",
+      "items": [
+        "i041",
+        "i092",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Now a new sentence: bread + this morning.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "Pâine. Azi-dimineață",
+      "items": [
+        "i043",
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "say": "Build a phrase: I'll take... + in the evening + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Iau... Seara. Una",
+      "items": [
+        "i044",
+        "i094",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Time for a short conversation. Respond aloud, then repeat the model.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"what time is it?\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Cât este ceasul?",
+      "items": [
+        "i089"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"noon\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "amiază",
+      "items": [
+        "i090"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"later\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "mai târziu",
+      "items": [
+        "i091"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"this evening / tonight\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "diseară",
+      "items": [
+        "i092"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"this morning\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "azi-dimineață",
+      "items": [
+        "i093"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"in the evening\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "seara",
+      "items": [
+        "i094"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"one o'clock / an hour\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "o oră",
+      "items": [
+        "i095"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"two o'clock / two hours\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "două ore",
+      "items": [
+        "i096"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"I get on\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Urc",
+      "items": [
+        "i085"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"I get off\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Cobor",
+      "items": [
+        "i086"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"the next stop\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "următoarea stație",
+      "items": [
+        "i087"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"is it far?\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Este departe?",
+      "items": [
+        "i088"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"the bus\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "autobuzul",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"the town centre\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "centrul orașului",
+      "items": [
+        "i082"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"a ticket\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "un bilet",
+      "items": [
+        "i083"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"which stop?\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Ce stație?",
+      "items": [
+        "i084"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"good (masculine)\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "bun",
+      "items": [
+        "i077"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"now\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "acum",
+      "items": [
+        "i078"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"today\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "astăzi",
+      "items": [
+        "i079"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"tomorrow\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "mâine",
+      "items": [
+        "i080"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"so / well\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Deci",
+      "items": [
+        "i073"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"so-so\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Așa și așa",
+      "items": [
+        "i053"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"and you? (informal)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Și tu?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"thank you very much\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Mulțumesc foarte mult",
+      "items": [
+        "i055"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"see you soon\". Say it in Romanian.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Pe curând",
+      "items": [
+        "i056"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Great work. That is the end of lesson 12. See you next time.",
+      "pause": 1.6
+    }
+  ]
+}

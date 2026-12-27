@@ -1,0 +1,1754 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Gần. Xa",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"to the left\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Bên trái",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"to the left\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"to the left\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "quảng trường",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + to the left + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Bên trái. Cảm ơn",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Bên trái",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"to the right\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"to the left\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"here\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "ở đây",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"to the right\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: you're welcome / here you are + to the right + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b015",
+      "target": "Không có gì. Bên phải. Vâng",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "say": "From earlier lessons in Vietnamese: how do you say \"there\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "ở kia",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Bên trái",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"near\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"to the right\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"near\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"straight ahead\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "đi thẳng",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"near\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: goodbye + near + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Tạm biệt. Gần. Nước",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "say": "Now a new sentence: how much is it? + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Bao nhiêu tiền? Bên trái",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Here is the Vietnamese phrase for \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b025",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "A quick Vietnamese review. Say \"excuse me (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Xin lỗi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"near\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"far\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "Give me the Vietnamese phrase for \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b030",
+      "say": "Build a phrase: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Một. Xa. Và",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "say": "What was \"where is...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "... ở đâu?",
+      "items": [
+        "i057"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Combine these ideas: a tea + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b032",
+      "target": "Một ly trà. Bên trái",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "say": "For \"the metro\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "How would you express \"far\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b035",
+      "say": "How do you say \"the metro\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b036",
+      "say": "Let's look back at Vietnamese. How do you say \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "khách sạn",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b037",
+      "say": "What's the Vietnamese word for \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "say": "Say it in Vietnamese: for you (polite) + the metro + a little.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b038",
+      "target": "Cho quý khách. Tàu điện ngầm. Một chút",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b039",
+      "say": "Make a new sentence with: one more + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b039",
+      "target": "Thêm một cái nữa. Bên trái",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "say": "Listen in Vietnamese: \"the street\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b040",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b040",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b040",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Do you remember how to say \"to the left\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b042",
+      "say": "Say \"the metro\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b043",
+      "say": "Tell me \"the street\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b044",
+      "say": "In Vietnamese, how do you say \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b045",
+      "say": "Earlier you learned \"the bus stop\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "trạm xe buýt",
+      "items": [
+        "i059"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b046",
+      "say": "Now put these together: what is your name? (polite) + the street + my name is....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b046",
+      "target": "Ông tên là gì? Đường. Tôi tên là...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b047",
+      "say": "Refresh your memory: \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b048",
+      "say": "In Vietnamese, to say \"at the corner\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b048",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b048",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b049",
+      "say": "Can you say \"to the right\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b050",
+      "say": "What is \"the street\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "Give me the Vietnamese phrase for \"at the corner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "say": "How would you express \"at the corner\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b053",
+      "say": "From the previous lessons: \"so-so\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b054",
+      "say": "Try this combination: nice to meet you + the street.",
+      "pause": 6
+    },
+    {
+      "beat": "b054",
+      "target": "Rất vui được gặp bạn. Đường",
+      "items": [
+        "i019",
+        "i070"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "say": "Now build a new sentence: I / me + at the corner + you (polite).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b055",
+      "target": "Tôi. Ở góc phố. Ông",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b056",
+      "say": "Here is how to say \"turn right (polite command)\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b056",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b056",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b056",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b057",
+      "say": "How do you say \"near\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b058",
+      "say": "What's the Vietnamese word for \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b059",
+      "say": "Do you remember how to say \"turn right (polite command)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b060",
+      "say": "Say \"turn right (polite command)\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b061",
+      "say": "From earlier lessons in Vietnamese: how do you say \"and you? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b062",
+      "say": "Try to say: a friend (male) + at the corner.",
+      "pause": 6
+    },
+    {
+      "beat": "b062",
+      "target": "Một người bạn. Ở góc phố",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "say": "Do you still remember how to say \"thank you very much\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "say": "Put it together: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b064",
+      "target": "Đây là. Rẽ phải. Quý bà",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "say": "Tell me \"far\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b066",
+      "say": "In Vietnamese, how do you say \"turn right (polite command)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b067",
+      "say": "Now a new sentence: where are you from? (informal) + to the left.",
+      "pause": 6
+    },
+    {
+      "beat": "b067",
+      "target": "Bạn đến từ đâu? Bên trái",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "say": "A quick Vietnamese review. Say \"see you soon\".",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "say": "Build a phrase: I am from... + to the right + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b069",
+      "target": "Tôi đến từ... Bên phải. Tôi là...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "say": "Combine these ideas: Vietnamese (male) + near.",
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "target": "Người Việt Nam. Gần",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Say it in Vietnamese: English + far + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "target": "Tiếng Anh. Xa. Tôi sống ở...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "say": "Make a new sentence with: Hanoi + the metro.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b072",
+      "target": "Hà Nội. Tàu điện ngầm",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b073",
+      "say": "Can you say \"the metro\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "What was \"Vietnamese (male)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Now put these together: London + the street + two.",
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "target": "Luân Đôn. Đường. Hai",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "say": "Try this combination: three + at the corner.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Ba. Ở góc phố",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Now build a new sentence: four + turn right (polite command) + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "target": "Bốn. Rẽ phải. Năm",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b078",
+      "say": "Let's look back at Vietnamese. How do you say \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b079",
+      "say": "Try to say: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Một euro. Bên trái",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "What is \"the street\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b081",
+      "say": "Put it together: a newspaper + to the right + a stamp.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b081",
+      "target": "Một tờ báo. Bên phải. Một con tem",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "say": "Now a new sentence: that's all + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Hết rồi. Gần",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "Earlier you learned \"I live in...\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "say": "Build a phrase: a pastry + far + a croissant.",
+      "pause": 6
+    },
+    {
+      "beat": "b084",
+      "target": "Bánh ngọt. Xa. Bánh sừng bò",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b085",
+      "say": "Combine these ideas: bread + the metro.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "target": "Bánh mì. Tàu điện ngầm",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "say": "Say it in Vietnamese: I'll take... + the street + one / a (feminine).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b086",
+      "target": "Tôi lấy... Đường. Một cái",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Give me the Vietnamese phrase for \"at the corner\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Refresh your memory: \"Hanoi\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b089",
+      "say": "Make a new sentence with: a pastry + at the corner.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b089",
+      "target": "Một cái bánh ngọt. Ở góc phố",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "say": "Now put these together: it is very good + turn right (polite command) + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b090",
+      "target": "Rất ngon. Rẽ phải. Rất tốt",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "say": "Try this combination: good evening + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b091",
+      "target": "Chào buổi tối. Bên trái",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Now build a new sentence: good night + to the right + how are you? (informal).",
+      "pause": 8
+    },
+    {
+      "beat": "b092",
+      "target": "Chúc ngủ ngon. Bên phải. Bạn có khỏe không?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "say": "Try to say: hello / good morning + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Xin chào. Gần",
+      "items": [
+        "i001",
+        "i067"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"to the left\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "bên trái",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"to the right\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "bên phải",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"near\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "gần",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"far\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "xa",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"the metro\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "tàu điện ngầm",
+      "items": [
+        "i069"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"the street\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "đường",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"at the corner\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "ở góc phố",
+      "items": [
+        "i071"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"turn right (polite command)\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Rẽ phải",
+      "items": [
+        "i072"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"the square\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "quảng trường",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"here\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "ở đây",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"there\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "ở kia",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"straight ahead\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "đi thẳng",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"excuse me (polite)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Xin lỗi",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"where is...\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "... ở đâu?",
+      "items": [
+        "i057"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"the hotel\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "khách sạn",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"the bus stop\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "trạm xe buýt",
+      "items": [
+        "i059"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"I'm well\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi khỏe",
+      "items": [
+        "i052"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"so-so\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tàm tạm",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"and you? (informal)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Còn bạn?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"thank you very much\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Cảm ơn nhiều",
+      "items": [
+        "i055"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"see you soon\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Hẹn gặp lại sớm",
+      "items": [
+        "i056"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"Vietnamese (male)\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"English\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"I live in...\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"Hanoi\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "You have reached the end of lesson 9. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

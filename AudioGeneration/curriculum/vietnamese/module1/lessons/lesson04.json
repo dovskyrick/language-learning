@@ -1,0 +1,1701 @@
+{
+  "lesson": 4,
+  "title": "Where are you from? Cities and countries, I live in…",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Where are you from? Cities and countries, I live in…. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi đến từ... Hà Nội",
+      "items": [
+        "i026",
+        "i031"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi là... Người Việt Nam",
+      "items": [
+        "i027",
+        "i028"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Tôi sống ở... Hà Nội",
+      "items": [
+        "i030",
+        "i031"
+      ],
+      "pause": 0.65
+    },
+    {
+      "beat": "b002",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"where are you from? (informal)\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + where are you from? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Bạn đến từ đâu?",
+      "items": [
+        "i001",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"where are you from? (informal)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"where are you from? (informal)\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b006",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "ông",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + where are you from? (informal) + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Bạn đến từ đâu? Cảm ơn",
+      "items": [
+        "i002",
+        "i025",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + where are you from? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Bạn đến từ đâu?",
+      "items": [
+        "i004",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"I am from...\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"where are you from? (informal)\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b011",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"I am from...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"a friend (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "một người bạn",
+      "items": [
+        "i022"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"I am from...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "say": "Now build a new sentence: you're welcome / here you are + I am from... + yes.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b015",
+      "target": "Không có gì. Tôi đến từ... Vâng",
+      "items": [
+        "i005",
+        "i026",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "say": "Try to say: no + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b016",
+      "target": "Không. Bạn đến từ đâu?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "say": "You say \"I am...\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b017",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "From earlier lessons in Vietnamese: how do you say \"here is\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "đây là",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"I am from...\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"I am...\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "In Vietnamese, how do you say \"I am...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b022",
+      "say": "Put it together: goodbye + I am... + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b022",
+      "target": "Tạm biệt. Tôi là... Nước",
+      "items": [
+        "i008",
+        "i027",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: how much is it? + where are you from? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b023",
+      "target": "Bao nhiêu tiền? Bạn đến từ đâu?",
+      "items": [
+        "i010",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "say": "Here is the Vietnamese phrase for \"Vietnamese (male)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Do you still remember how to say \"madam / Mrs\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "quý bà",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "Can you say \"I am...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "What is \"Vietnamese (male)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b028",
+      "say": "Give me the Vietnamese phrase for \"Vietnamese (male)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b029",
+      "say": "Build a phrase: one + Vietnamese (male) + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b029",
+      "target": "Một. Người Việt Nam. Và",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "say": "Combine these ideas: a tea + where are you from? (informal).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b030",
+      "target": "Một ly trà. Bạn đến từ đâu?",
+      "items": [
+        "i013",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "say": "For \"English\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b031",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b032",
+      "say": "A quick Vietnamese review. Say \"what is your name? (polite)\".",
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "target": "Ông tên là gì?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "say": "How would you express \"Vietnamese (male)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "How do you say \"English\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b035",
+      "say": "What's the Vietnamese word for \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "Say it in Vietnamese: for you (polite) + English + a little.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b036",
+      "target": "Cho quý khách. Tiếng Anh. Một chút",
+      "items": [
+        "i014",
+        "i029",
+        "i015"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b037",
+      "say": "Make a new sentence with: one more + where are you from? (informal).",
+      "pause": 7.5
+    },
+    {
+      "beat": "b037",
+      "target": "Thêm một cái nữa. Bạn đến từ đâu?",
+      "items": [
+        "i016",
+        "i025"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b038",
+      "say": "Listen in Vietnamese: \"I live in...\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "say": "What was \"my name is...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "Tôi tên là...",
+      "items": [
+        "i018"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "say": "Do you remember how to say \"English\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Say \"I live in...\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Tell me \"where are you from? (informal)\" in Vietnamese.",
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b043",
+      "say": "In Vietnamese, how do you say \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b044",
+      "say": "Now put these together: nice to meet you + I live in... + I / me.",
+      "pause": 8
+    },
+    {
+      "beat": "b044",
+      "target": "Rất vui được gặp bạn. Tôi sống ở... Tôi",
+      "items": [
+        "i019",
+        "i030",
+        "i020"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b045",
+      "say": "Let's look back at Vietnamese. How do you say \"nice to meet you\"?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b045",
+      "target": "Rất vui được gặp bạn",
+      "items": [
+        "i019"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b046",
+      "say": "In Vietnamese, to say \"Hanoi\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b046",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b047",
+      "say": "Can you say \"I live in...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "say": "What is \"Hanoi\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b049",
+      "say": "Give me the Vietnamese phrase for \"I am from...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b050",
+      "say": "How would you express \"Hanoi\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "Try this combination: hello / good morning + I live in....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b051",
+      "target": "Xin chào. Tôi sống ở...",
+      "items": [
+        "i001",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b052",
+      "say": "Earlier you learned \"I / me\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "tôi",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b053",
+      "say": "Now build a new sentence: a coffee, please + Hanoi + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b053",
+      "target": "Một ly cà phê, làm ơn. Hà Nội. Cảm ơn",
+      "items": [
+        "i002",
+        "i031",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b054",
+      "say": "Here is how to say \"London\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b054",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b055",
+      "say": "How do you say \"Hanoi\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b056",
+      "say": "What's the Vietnamese word for \"London\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b057",
+      "say": "Do you remember how to say \"I am...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b058",
+      "say": "Say \"London\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Refresh your memory: \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Một ly trà",
+      "items": [
+        "i013"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "say": "Try to say: I would like... + Hanoi.",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Tôi muốn... Hà Nội",
+      "items": [
+        "i004",
+        "i031"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b061",
+      "say": "Put it together: you're welcome / here you are + London + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b061",
+      "target": "Không có gì. Luân Đôn. Vâng",
+      "items": [
+        "i005",
+        "i032",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "say": "Now a new sentence: no + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b062",
+      "target": "Không. Bạn đến từ đâu?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "say": "Build a phrase: goodbye + I am from... + some water.",
+      "pause": 6
+    },
+    {
+      "beat": "b063",
+      "target": "Tạm biệt. Tôi đến từ... Nước",
+      "items": [
+        "i008",
+        "i026",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "say": "Tell me \"London\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b065",
+      "say": "In Vietnamese, how do you say \"Vietnamese (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "say": "From the previous lessons: \"for you (polite)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "cho quý khách",
+      "items": [
+        "i014"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Combine these ideas: how much is it? + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b067",
+      "target": "Bao nhiêu tiền? Tôi là...",
+      "items": [
+        "i010",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "say": "Say it in Vietnamese: one + Vietnamese (male) + and.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b068",
+      "target": "Một. Người Việt Nam. Và",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "say": "Make a new sentence with: a little + English.",
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "target": "Một chút. Tiếng Anh",
+      "items": [
+        "i015",
+        "i029"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b070",
+      "say": "Now put these together: one more + I live in... + what is your name? (polite).",
+      "pause": 8
+    },
+    {
+      "beat": "b070",
+      "target": "Thêm một cái nữa. Tôi sống ở... Ông tên là gì?",
+      "items": [
+        "i016",
+        "i030",
+        "i017"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b071",
+      "say": "Can you say \"English\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b072",
+      "say": "From earlier lessons in Vietnamese: how do you say \"a little\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "một chút",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b073",
+      "say": "Try this combination: my name is... + Hanoi.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Tôi tên là... Hà Nội",
+      "items": [
+        "i018",
+        "i031"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Now build a new sentence: you (polite) + London + a friend (male).",
+      "pause": 6
+    },
+    {
+      "beat": "b074",
+      "target": "Ông. Luân Đôn. Một người bạn",
+      "items": [
+        "i021",
+        "i032",
+        "i022"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Try to say: here is + where are you from? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b075",
+      "target": "Đây là. Bạn đến từ đâu?",
+      "items": [
+        "i023",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "say": "Put it together: madam / Mrs + I am from... + hello / good morning.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b076",
+      "target": "Quý bà. Tôi đến từ... Xin chào",
+      "items": [
+        "i024",
+        "i026",
+        "i001"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Now a new sentence: a coffee, please + I am....",
+      "pause": 7.5
+    },
+    {
+      "beat": "b077",
+      "target": "Một ly cà phê, làm ơn. Tôi là...",
+      "items": [
+        "i002",
+        "i027"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "say": "What is \"I live in...\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Do you still remember how to say \"one more\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "thêm một cái nữa",
+      "items": [
+        "i016"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "Build a phrase: thank you + Vietnamese (male) + I would like....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b080",
+      "target": "Cảm ơn. Người Việt Nam. Tôi muốn...",
+      "items": [
+        "i003",
+        "i028",
+        "i004"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "Combine these ideas: you're welcome / here you are + English.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b081",
+      "target": "Không có gì. Tiếng Anh",
+      "items": [
+        "i005",
+        "i029"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "say": "Say it in Vietnamese: yes + I live in... + no.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b082",
+      "target": "Vâng. Tôi sống ở... Không",
+      "items": [
+        "i006",
+        "i030",
+        "i007"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "Make a new sentence with: goodbye + Hanoi.",
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "target": "Tạm biệt. Hà Nội",
+      "items": [
+        "i008",
+        "i031"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b084",
+      "say": "A quick Vietnamese review. Say \"some water\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "nước",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b085",
+      "say": "Give me the Vietnamese phrase for \"Hanoi\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b086",
+      "say": "Now put these together: how much is it? + London + one.",
+      "pause": 6
+    },
+    {
+      "beat": "b086",
+      "target": "Bao nhiêu tiền? Luân Đôn. Một",
+      "items": [
+        "i010",
+        "i032",
+        "i011"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Try this combination: and + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b087",
+      "target": "Và. Bạn đến từ đâu?",
+      "items": [
+        "i012",
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Now build a new sentence: a tea + I am from... + for you (polite).",
+      "pause": 8
+    },
+    {
+      "beat": "b088",
+      "target": "Một ly trà. Tôi đến từ... Cho quý khách",
+      "items": [
+        "i013",
+        "i026",
+        "i014"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "say": "Try to say: what is your name? (polite) + I am....",
+      "pause": 6
+    },
+    {
+      "beat": "b089",
+      "target": "Ông tên là gì? Tôi là...",
+      "items": [
+        "i017",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "say": "Put it together: my name is... + Vietnamese (male) + nice to meet you.",
+      "pause": 8
+    },
+    {
+      "beat": "b090",
+      "target": "Tôi tên là... Người Việt Nam. Rất vui được gặp bạn",
+      "items": [
+        "i018",
+        "i028",
+        "i019"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "say": "Now a new sentence: I / me + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Tôi. Tiếng Anh",
+      "items": [
+        "i020",
+        "i029"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "How would you express \"London\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b093",
+      "say": "Build a phrase: you (polite) + I live in... + a friend (male).",
+      "pause": 6.5
+    },
+    {
+      "beat": "b093",
+      "target": "Ông. Tôi sống ở... Một người bạn",
+      "items": [
+        "i021",
+        "i030",
+        "i022"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"where are you from? (informal)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Bạn đến từ đâu?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"I am from...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi đến từ...",
+      "items": [
+        "i026"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"I am...\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi là...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"Vietnamese (male)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "người Việt Nam",
+      "items": [
+        "i028"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"English\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "tiếng Anh",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"I live in...\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi sống ở...",
+      "items": [
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"Hanoi\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Hà Nội",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"London\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Luân Đôn",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"you (polite)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "ông",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"a friend (male)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một người bạn",
+      "items": [
+        "i022"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"here is\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "đây là",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"madam / Mrs\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "quý bà",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"what is your name? (polite)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Ông tên là gì?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Hear: \"my name is...\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Tôi tên là...",
+      "items": [
+        "i018"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Prompt: \"nice to meet you\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Rất vui được gặp bạn",
+      "items": [
+        "i019"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Cue: \"I / me\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "tôi",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Repeat: \"a tea\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "Một ly trà",
+      "items": [
+        "i013"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer in Vietnamese: \"for you (polite)\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "cho quý khách",
+      "items": [
+        "i014"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Say: \"a little\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "một chút",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b094",
+      "say": "Answer: \"one more\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "thêm một cái nữa",
+      "items": [
+        "i016"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Reply: \"some water\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b094",
+      "target": "nước",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "You have reached the end of lesson 4. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

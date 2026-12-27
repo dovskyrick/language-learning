@@ -1,0 +1,1810 @@
+{
+  "lesson": 21,
+  "title": "At the hotel",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: At the hotel: a room, the key, for three nights, breakfast. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "To express \"a room\" in Vietnamese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b003",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b004",
+      "say": "Make a new sentence with: hello / good morning + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Xin chào. Một phòng",
+      "items": [
+        "i001",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b005",
+      "say": "Give me the Vietnamese phrase for \"a room\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b006",
+      "say": "How would you express \"a room\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b007",
+      "say": "Refresh your memory: \"late\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "muộn",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b008",
+      "say": "Now put these together: a coffee, please + a room + thank you.",
+      "pause": 8
+    },
+    {
+      "beat": "b008",
+      "target": "Một ly cà phê, làm ơn. Một phòng. Cảm ơn",
+      "items": [
+        "i002",
+        "i161",
+        "i003"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b009",
+      "say": "Try this combination: I would like... + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Tôi muốn... Một phòng",
+      "items": [
+        "i004",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b010",
+      "say": "The Vietnamese phrase for \"the key\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b010",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b011",
+      "say": "How do you say \"a room\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b012",
+      "say": "What's the Vietnamese word for \"the key\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b013",
+      "say": "From the previous lessons: \"together\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "cùng nhau",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b014",
+      "say": "Do you remember how to say \"the key\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b015",
+      "say": "From earlier lessons in Vietnamese: how do you say \"of course\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "target": "tất nhiên",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: you're welcome / here you are + the key + yes.",
+      "pause": 6
+    },
+    {
+      "beat": "b016",
+      "target": "Không có gì. Chìa khóa. Vâng",
+      "items": [
+        "i005",
+        "i162",
+        "i006"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b017",
+      "say": "Try to say: no + a room.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Không. Một phòng",
+      "items": [
+        "i007",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b018",
+      "say": "You say \"for three nights\" in Vietnamese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b018",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b019",
+      "say": "Say \"the key\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b020",
+      "say": "Tell me \"for three nights\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b021",
+      "say": "Do you still remember how to say \"a glass\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "một cái ly",
+      "items": [
+        "i155"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b022",
+      "say": "In Vietnamese, how do you say \"for three nights\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b023",
+      "say": "A quick Vietnamese review. Say \"shall we go?\".",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Chúng ta đi nhé?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b024",
+      "say": "Put it together: goodbye + for three nights + some water.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Tạm biệt. Ba đêm. Nước",
+      "items": [
+        "i008",
+        "i163",
+        "i009"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b025",
+      "say": "Now a new sentence: how much is it? + a room.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b025",
+      "target": "Bao nhiêu tiền? Một phòng",
+      "items": [
+        "i010",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b026",
+      "say": "Here is the Vietnamese phrase for \"breakfast\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b026",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b026",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b026",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b027",
+      "say": "Can you say \"for three nights\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b028",
+      "say": "What is \"breakfast\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b029",
+      "say": "What was \"have a good evening\" in Vietnamese?",
+      "pause": 5.5
+    },
+    {
+      "beat": "b029",
+      "target": "Chúc buổi tối vui vẻ",
+      "items": [
+        "i157"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b030",
+      "say": "Give me the Vietnamese phrase for \"breakfast\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b031",
+      "say": "Build a phrase: one + breakfast + and.",
+      "pause": 5
+    },
+    {
+      "beat": "b031",
+      "target": "Một. Bữa sáng. Và",
+      "items": [
+        "i011",
+        "i164",
+        "i012"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Vietnamese. How do you say \"it is two o'clock\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "là hai giờ",
+      "items": [
+        "i158"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b033",
+      "say": "Combine these ideas: a tea + a room.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b033",
+      "target": "Một ly trà. Một phòng",
+      "items": [
+        "i013",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b034",
+      "say": "For \"the reception\" in Vietnamese, use this phrase:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b034",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b034",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b034",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b035",
+      "say": "How would you express \"breakfast\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b036",
+      "say": "How do you say \"the reception\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b037",
+      "say": "Earlier you learned \"already\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "rồi",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b038",
+      "say": "What's the Vietnamese word for \"the reception\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b039",
+      "say": "Say it in Vietnamese: for you (polite) + the reception + a little.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b039",
+      "target": "Cho quý khách. Lễ tân. Một chút",
+      "items": [
+        "i014",
+        "i165",
+        "i015"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b040",
+      "say": "Refresh your memory: \"the family\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "gia đình",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b041",
+      "say": "Make a new sentence with: one more + a room.",
+      "pause": 6
+    },
+    {
+      "beat": "b041",
+      "target": "Thêm một cái nữa. Một phòng",
+      "items": [
+        "i016",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b042",
+      "say": "Do you remember how to say \"a room\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Listen in Vietnamese: \"a lift\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b043",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b043",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b043",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b044",
+      "say": "Say \"the reception\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b045",
+      "say": "Tell me \"a lift\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b046",
+      "say": "From the previous lessons: \"my wife\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "vợ tôi",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b047",
+      "say": "In Vietnamese, how do you say \"a lift\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b048",
+      "say": "Now put these together: what is your name? (polite) + a lift + my name is....",
+      "pause": 8
+    },
+    {
+      "beat": "b048",
+      "target": "Ông tên là gì? Thang máy. Tôi tên là...",
+      "items": [
+        "i017",
+        "i166",
+        "i018"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b049",
+      "say": "From earlier lessons in Vietnamese: how do you say \"my husband\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "chồng tôi",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b050",
+      "say": "Can you say \"the key\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "In Vietnamese, to say \"the bathroom\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b051",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b051",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b051",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b052",
+      "say": "What is \"a lift\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b053",
+      "say": "Give me the Vietnamese phrase for \"the bathroom\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b054",
+      "say": "Do you still remember how to say \"my children\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "con tôi",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b055",
+      "say": "How would you express \"the bathroom\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b056",
+      "say": "Try this combination: nice to meet you + a lift.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b056",
+      "target": "Rất vui được gặp bạn. Thang máy",
+      "items": [
+        "i019",
+        "i166"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "say": "Now build a new sentence: I / me + the bathroom + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b057",
+      "target": "Tôi. Phòng tắm. Ông",
+      "items": [
+        "i020",
+        "i167",
+        "i021"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b058",
+      "say": "How do you say \"for three nights\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Here is how to say \"available / free (masculine)\" in Vietnamese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b059",
+      "target": "còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b059",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b059",
+      "target": "còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b060",
+      "say": "What's the Vietnamese word for \"the bathroom\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b061",
+      "say": "Do you remember how to say \"available / free (masculine)\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b062",
+      "say": "A quick Vietnamese review. Say \"my brother\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "target": "anh trai tôi",
+      "items": [
+        "i148"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b063",
+      "say": "Say \"available / free (masculine)\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b064",
+      "say": "What was \"a reservation\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b064",
+      "target": "một chỗ đặt trước",
+      "items": [
+        "i128"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b065",
+      "say": "Try to say: a friend (male) + the bathroom.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b065",
+      "target": "Một người bạn. Phòng tắm",
+      "items": [
+        "i022",
+        "i167"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "say": "Put it together: here is + available / free (masculine) + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b066",
+      "target": "Đây là. Còn trống. Quý bà",
+      "items": [
+        "i023",
+        "i168",
+        "i024"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b067",
+      "say": "Tell me \"breakfast\" in Vietnamese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b068",
+      "say": "Let's look back at Vietnamese. How do you say \"a table for two\"?",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "bàn cho hai người",
+      "items": [
+        "i121"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b069",
+      "say": "In Vietnamese, how do you say \"available / free (masculine)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b070",
+      "say": "Now a new sentence: where are you from? (informal) + a room.",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Bạn đến từ đâu? Một phòng",
+      "items": [
+        "i025",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "say": "Build a phrase: I am from... + the key + I am....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b071",
+      "target": "Tôi đến từ... Chìa khóa. Tôi là...",
+      "items": [
+        "i026",
+        "i162",
+        "i027"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"the menu\" in Vietnamese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "thực đơn",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b073",
+      "say": "Combine these ideas: Vietnamese (male) + for three nights.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b073",
+      "target": "Người Việt Nam. Ba đêm",
+      "items": [
+        "i028",
+        "i163"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b074",
+      "say": "Say it in Vietnamese: English + breakfast + I live in....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b074",
+      "target": "Tiếng Anh. Bữa sáng. Tôi sống ở...",
+      "items": [
+        "i029",
+        "i164",
+        "i030"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b075",
+      "say": "Can you say \"the reception\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b076",
+      "say": "Make a new sentence with: Hanoi + the reception.",
+      "pause": 5
+    },
+    {
+      "beat": "b076",
+      "target": "Hà Nội. Lễ tân",
+      "items": [
+        "i031",
+        "i165"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"the bill\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "hóa đơn",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b078",
+      "say": "Now put these together: London + a lift + two.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b078",
+      "target": "Luân Đôn. Thang máy. Hai",
+      "items": [
+        "i032",
+        "i166",
+        "i033"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "say": "Try this combination: three + the bathroom.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "target": "Ba. Phòng tắm",
+      "items": [
+        "i034",
+        "i167"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "say": "Now build a new sentence: four + available / free (masculine) + five.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Bốn. Còn trống. Năm",
+      "items": [
+        "i035",
+        "i168",
+        "i036"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b081",
+      "say": "From the previous lessons: \"is it far?\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "say": "Try to say: one euro + a room.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Một euro. Một phòng",
+      "items": [
+        "i037",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b083",
+      "say": "What is \"a lift\" in Vietnamese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b084",
+      "say": "Put it together: a newspaper + the key + a stamp.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b084",
+      "target": "Một tờ báo. Chìa khóa. Một con tem",
+      "items": [
+        "i038",
+        "i162",
+        "i039"
+      ],
+      "pause": 5.5
+    },
+    {
+      "beat": "b085",
+      "say": "From earlier lessons in Vietnamese: how do you say \"the bus\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b086",
+      "say": "Now a new sentence: that's all + for three nights.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Hết rồi. Ba đêm",
+      "items": [
+        "i040",
+        "i163"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "say": "Build a phrase: a pastry + breakfast + a croissant.",
+      "pause": 6.5
+    },
+    {
+      "beat": "b087",
+      "target": "Bánh ngọt. Bữa sáng. Bánh sừng bò",
+      "items": [
+        "i041",
+        "i164",
+        "i042"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "say": "Combine these ideas: bread + the reception.",
+      "pause": 5
+    },
+    {
+      "beat": "b088",
+      "target": "Bánh mì. Lễ tân",
+      "items": [
+        "i043",
+        "i165"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "say": "Do you still remember how to say \"the town centre\" in Vietnamese?",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "say": "Give me the Vietnamese phrase for \"the bathroom\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b091",
+      "say": "Say it in Vietnamese: I'll take... + a lift + one / a (feminine).",
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "target": "Tôi lấy... Thang máy. Một cái",
+      "items": [
+        "i044",
+        "i166",
+        "i045"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b092",
+      "say": "Make a new sentence with: a pastry + the bathroom.",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Một cái bánh ngọt. Phòng tắm",
+      "items": [
+        "i046",
+        "i167"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b093",
+      "say": "Now put these together: it is very good + available / free (masculine) + very good.",
+      "pause": 6
+    },
+    {
+      "beat": "b093",
+      "target": "Rất ngon. Còn trống. Rất tốt",
+      "items": [
+        "i047",
+        "i168",
+        "i048"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b094",
+      "say": "Try this combination: good evening + a room.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b094",
+      "target": "Chào buổi tối. Một phòng",
+      "items": [
+        "i049",
+        "i161"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Time for a short scene. Reply, then repeat.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"a room\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một phòng",
+      "items": [
+        "i161"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"the key\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "chìa khóa",
+      "items": [
+        "i162"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"for three nights\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "ba đêm",
+      "items": [
+        "i163"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"breakfast\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bữa sáng",
+      "items": [
+        "i164"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"the reception\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "lễ tân",
+      "items": [
+        "i165"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"a lift\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thang máy",
+      "items": [
+        "i166"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"the bathroom\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "phòng tắm",
+      "items": [
+        "i167"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"available / free (masculine)\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "còn trống",
+      "items": [
+        "i168"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"late\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "muộn",
+      "items": [
+        "i160"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"together\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "cùng nhau",
+      "items": [
+        "i153"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"of course\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "tất nhiên",
+      "items": [
+        "i154"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"a glass\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một cái ly",
+      "items": [
+        "i155"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"shall we go?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Chúng ta đi nhé?",
+      "items": [
+        "i156"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"have a good evening\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Chúc buổi tối vui vẻ",
+      "items": [
+        "i157"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"it is two o'clock\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "là hai giờ",
+      "items": [
+        "i158"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"already\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "rồi",
+      "items": [
+        "i159"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"the family\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "gia đình",
+      "items": [
+        "i152"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"my wife\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "vợ tôi",
+      "items": [
+        "i145"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"my husband\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "chồng tôi",
+      "items": [
+        "i146"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"my children\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "con tôi",
+      "items": [
+        "i147"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Reply: \"my brother\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "anh trai tôi",
+      "items": [
+        "i148"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Hear: \"a reservation\". Say it.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "một chỗ đặt trước",
+      "items": [
+        "i128"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Prompt: \"a table for two\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "bàn cho hai người",
+      "items": [
+        "i121"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Cue: \"the menu\". Answer.",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "thực đơn",
+      "items": [
+        "i122"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Repeat: \"the bill\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "hóa đơn",
+      "items": [
+        "i123"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer in Vietnamese: \"is it far?\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "Có xa không?",
+      "items": [
+        "i088"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b095",
+      "say": "Say: \"the bus\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "xe buýt",
+      "items": [
+        "i081"
+      ],
+      "pause": 4.5
+    },
+    {
+      "beat": "b095",
+      "say": "Answer: \"the town centre\".",
+      "pause": 2.2
+    },
+    {
+      "beat": "b095",
+      "target": "trung tâm thành phố",
+      "items": [
+        "i082"
+      ],
+      "pause": 5
+    },
+    {
+      "beat": "b096",
+      "say": "You have reached the end of lesson 21. Well done.",
+      "pause": 1.6
+    }
+  ]
+}

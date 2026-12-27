@@ -1,0 +1,1756 @@
+{
+  "lesson": 9,
+  "title": "Directions",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Directions: left, right, straight on, near, far. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 0.5700000000000001
+    },
+    {
+      "beat": "b002",
+      "target": "W lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "W prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Blisko. Daleko",
+      "items": [
+        "i067",
+        "i068"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Polish: \"to the left\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b003",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b004",
+      "say": "Now put these together: hello / good morning + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b004",
+      "target": "Dzień dobry. W lewo",
+      "items": [
+        "i001",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Do you remember how to say \"to the left\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "say": "Say \"to the left\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Polish: how do you say \"the square\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Try this combination: a coffee, please + to the left + thank you.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b008",
+      "target": "Kawa, proszę. W lewo. Dziękuję",
+      "items": [
+        "i002",
+        "i065",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now build a new sentence: I would like... + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b009",
+      "target": "Chciałbym... W lewo",
+      "items": [
+        "i004",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Polish, to say \"to the right\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Tell me \"to the left\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "say": "In Polish, how do you say \"to the right\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"here\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Can you say \"to the right\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try to say: you're welcome / here you are + to the right + yes.",
+      "pause": 5
+    },
+    {
+      "beat": "b015",
+      "target": "Proszę. W prawo. Tak",
+      "items": [
+        "i005",
+        "i066",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "A quick Polish review. Say \"there\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b016",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Put it together: no + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "target": "Nie. W lewo",
+      "items": [
+        "i007",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b018",
+      "say": "Here is how to say \"near\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b018",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b018",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "What is \"to the right\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "Give me the Polish phrase for \"near\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What was \"straight ahead\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "How would you express \"near\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b023",
+      "say": "Now a new sentence: goodbye + near + some water.",
+      "pause": 5
+    },
+    {
+      "beat": "b023",
+      "target": "Do widzenia. Blisko. Woda",
+      "items": [
+        "i008",
+        "i067",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Build a phrase: how much is it? + to the left.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b024",
+      "target": "Ile to kosztuje? W lewo",
+      "items": [
+        "i010",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b025",
+      "say": "Listen, then repeat in Polish: \"far\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b025",
+      "target": "ko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "leko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Again, please.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b025",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "How do you say \"near\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What's the Polish word for \"far\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Let's look back at Polish. How do you say \"excuse me (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Do you remember how to say \"far\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "say": "Earlier you learned \"where is...\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b030",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Combine these ideas: one + far + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "target": "Jeden. Daleko. I",
+      "items": [
+        "i011",
+        "i068",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b032",
+      "say": "Say it in Polish: a tea + to the left.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Herbata. W lewo",
+      "items": [
+        "i013",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "This is how you say \"the metro\" in Polish.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b033",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "say": "One more time, aloud.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b033",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Say \"far\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "Tell me \"the metro\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Refresh your memory: \"the hotel\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "say": "In Polish, how do you say \"the metro\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b037",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Make a new sentence with: for you (polite) + the metro + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b038",
+      "target": "Dla pana. Metro. Trochę",
+      "items": [
+        "i014",
+        "i069",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b039",
+      "say": "Now put these together: one more + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b039",
+      "target": "Jeszcze jeden. W lewo",
+      "items": [
+        "i016",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "Can you say \"to the left\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "To express \"the street\" in Polish, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b041",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b041",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What is \"the metro\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Give me the Polish phrase for \"the street\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "From the previous lessons: \"the bus stop\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "How would you express \"the street\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "From earlier lessons in Polish: how do you say \"I'm well\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "target": "Mam się dobrze",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b047",
+      "say": "Try this combination: what is your name? (polite) + the street + my name is....",
+      "pause": 6.5
+    },
+    {
+      "beat": "b047",
+      "target": "Jak się pan nazywa? Ulica. Nazywam się...",
+      "items": [
+        "i017",
+        "i070",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b048",
+      "say": "Now build a new sentence: nice to meet you + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b048",
+      "target": "Miło mi. W lewo",
+      "items": [
+        "i019",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b049",
+      "say": "How do you say \"to the right\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "The Polish phrase for \"at the corner\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b050",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b050",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "What's the Polish word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Do you remember how to say \"at the corner\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "say": "Do you still remember how to say \"so-so\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Tak sobie",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say \"at the corner\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Try to say: I / me + at the corner + you (polite).",
+      "pause": 5
+    },
+    {
+      "beat": "b055",
+      "target": "Ja. Na rogu. Pan",
+      "items": [
+        "i020",
+        "i071",
+        "i021"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b056",
+      "say": "A quick Polish review. Say \"and you? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Tell me \"near\" in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "You say \"turn right (polite command)\" in Polish like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b058",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b058",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b058",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b059",
+      "say": "In Polish, how do you say \"at the corner\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Can you say \"turn right (polite command)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b060",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "What was \"thank you very much\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Dziękuję bardzo",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b062",
+      "say": "What is \"turn right (polite command)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Put it together: a friend (male) + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b063",
+      "target": "Przyjaciel. Na rogu",
+      "items": [
+        "i022",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "Now a new sentence: here is + turn right (polite command) + madam / Mrs.",
+      "pause": 6
+    },
+    {
+      "beat": "b064",
+      "target": "Oto. Proszę skręcić w prawo. Pani",
+      "items": [
+        "i023",
+        "i072",
+        "i024"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b065",
+      "say": "Give me the Polish phrase for \"far\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Build a phrase: where are you from? (informal) + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b066",
+      "target": "Skąd jesteś? W lewo",
+      "items": [
+        "i025",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b067",
+      "say": "Let's look back at Polish. How do you say \"see you soon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Do zobaczenia wkrótce",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b068",
+      "say": "How would you express \"turn right (polite command)\" in Polish?",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Combine these ideas: I am from... + to the right + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b069",
+      "target": "Jestem z... W prawo. Jestem...",
+      "items": [
+        "i026",
+        "i066",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Say it in Polish: Polish (male) + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b070",
+      "target": "Polak. Blisko",
+      "items": [
+        "i028",
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "say": "Make a new sentence with: English + far + I live in....",
+      "pause": 5
+    },
+    {
+      "beat": "b071",
+      "target": "Angielski. Daleko. Mieszkam w...",
+      "items": [
+        "i029",
+        "i068",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b072",
+      "say": "Earlier you learned \"Polish (male)\" in Polish. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "How do you say \"the metro\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "say": "Now put these together: Warsaw + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b074",
+      "target": "Warszawa. Metro",
+      "items": [
+        "i031",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "say": "Try this combination: London + the street + two.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b075",
+      "target": "Londyn. Ulica. Dwa",
+      "items": [
+        "i032",
+        "i070",
+        "i033"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Now build a new sentence: three + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b076",
+      "target": "Trzy. Na rogu",
+      "items": [
+        "i034",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "Refresh your memory: \"English\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Try to say: four + turn right (polite command) + five.",
+      "pause": 6
+    },
+    {
+      "beat": "b078",
+      "target": "Cztery. Proszę skręcić w prawo. Pięć",
+      "items": [
+        "i035",
+        "i072",
+        "i036"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: one euro + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b079",
+      "target": "Jedno euro. W lewo",
+      "items": [
+        "i037",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: a newspaper + to the right + a stamp.",
+      "pause": 5
+    },
+    {
+      "beat": "b080",
+      "target": "Gazeta. W prawo. Znaczek",
+      "items": [
+        "i038",
+        "i066",
+        "i039"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "What's the Polish word for \"the street\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "say": "From the previous lessons: \"I live in...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b082",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "say": "Build a phrase: that's all + near.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "To wszystko. Blisko",
+      "items": [
+        "i040",
+        "i067"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b084",
+      "say": "Combine these ideas: a pączek (Polish doughnut) + far + a croissant.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Pączek. Daleko. Rogalik",
+      "items": [
+        "i041",
+        "i068",
+        "i042"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b085",
+      "say": "Say it in Polish: bread + the metro.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Chleb. Metro",
+      "items": [
+        "i043",
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "From earlier lessons in Polish: how do you say \"Warsaw\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "say": "Make a new sentence with: I'll take... + the street + one / a (feminine).",
+      "pause": 4.8
+    },
+    {
+      "beat": "b087",
+      "target": "Biorę... Ulica. Jedna",
+      "items": [
+        "i044",
+        "i070",
+        "i045"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Now put these together: a pastry + at the corner.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b088",
+      "target": "Ciastko. Na rogu",
+      "items": [
+        "i046",
+        "i071"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Do you remember how to say \"at the corner\" in Polish?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b089",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b090",
+      "say": "Try this combination: it is very good + turn right (polite command) + very good.",
+      "pause": 8
+    },
+    {
+      "beat": "b090",
+      "target": "To jest bardzo dobre. Proszę skręcić w prawo. Bardzo dobre",
+      "items": [
+        "i047",
+        "i072",
+        "i048"
+      ],
+      "pause": 6
+    },
+    {
+      "beat": "b091",
+      "say": "Now build a new sentence: good evening + to the left.",
+      "pause": 5
+    },
+    {
+      "beat": "b091",
+      "target": "Dobry wieczór. W lewo",
+      "items": [
+        "i049",
+        "i065"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Try to say: good night + to the right + how are you? (informal).",
+      "pause": 6
+    },
+    {
+      "beat": "b092",
+      "target": "Dobranoc. W prawo. Jak się masz?",
+      "items": [
+        "i050",
+        "i066",
+        "i051"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"to the left\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "w lewo",
+      "items": [
+        "i065"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"to the right\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "w prawo",
+      "items": [
+        "i066"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"near\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "blisko",
+      "items": [
+        "i067"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"far\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "daleko",
+      "items": [
+        "i068"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"the metro\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "metro",
+      "items": [
+        "i069"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"the street\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "ulica",
+      "items": [
+        "i070"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"at the corner\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "na rogu",
+      "items": [
+        "i071"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"turn right (polite command)\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Proszę skręcić w prawo",
+      "items": [
+        "i072"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"the square\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "plac",
+      "items": [
+        "i060"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"here\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "tutaj",
+      "items": [
+        "i061"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"there\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "tam",
+      "items": [
+        "i062"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"straight ahead\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "prosto",
+      "items": [
+        "i063"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"excuse me (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Przepraszam",
+      "items": [
+        "i064"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"where is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Gdzie jest...?",
+      "items": [
+        "i057"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"the hotel\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "hotel",
+      "items": [
+        "i058"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"the bus stop\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "przystanek autobusowy",
+      "items": [
+        "i059"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"I'm well\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Mam się dobrze",
+      "items": [
+        "i052"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Someone asks for this: \"so-so\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Tak sobie",
+      "items": [
+        "i053"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "You hear: \"and you? (informal)\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "A ty?",
+      "items": [
+        "i054"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person wants this: \"thank you very much\". Say it in Polish.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Dziękuję bardzo",
+      "items": [
+        "i055"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They say: \"see you soon\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Do zobaczenia wkrótce",
+      "items": [
+        "i056"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b093",
+      "say": "Listen to the cue: \"Polish (male)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Polak",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Your partner says: \"English\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "angielski",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "They ask for \"I live in...\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Mieszkam w...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "The other person says: \"Warsaw\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "target": "Warszawa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b094",
+      "say": "That is the end of lesson 9. Good work today.",
+      "pause": 1.6
+    }
+  ]
+}

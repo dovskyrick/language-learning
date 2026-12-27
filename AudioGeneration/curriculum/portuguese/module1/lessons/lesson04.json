@@ -1,0 +1,1697 @@
+{
+  "lesson": 4,
+  "title": "Where are you from? Cities and countries, I live in…",
+  "status": "checked",
+  "generatedBy": {
+    "writer": "deepseek-v4.1-flash",
+    "promptVersion": "method-v1",
+    "creativity": 0.5,
+    "date": "2026-12-27"
+  },
+  "lines": [
+    {
+      "beat": "b001",
+      "say": "Let's begin. Today: Where are you from? Cities and countries, I live in…. Listen, repeat, and answer aloud in the pauses.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b002",
+      "say": "Listen to this short conversation.",
+      "pause": 1.2
+    },
+    {
+      "beat": "b002",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Sou de... Lisboa",
+      "items": [
+        "i026",
+        "i031"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Sou... Português",
+      "items": [
+        "i027",
+        "i028"
+      ],
+      "pause": 0.41000000000000003
+    },
+    {
+      "beat": "b002",
+      "target": "Inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b002",
+      "target": "Moro em... Lisboa",
+      "items": [
+        "i030",
+        "i031"
+      ],
+      "pause": 0.49
+    },
+    {
+      "beat": "b002",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 0.33
+    },
+    {
+      "beat": "b003",
+      "say": "Listen in Portuguese: \"where are you from? (informal)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b003",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b003",
+      "say": "Copy the voice and repeat.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b003",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b004",
+      "say": "Say it in Portuguese: hello / good morning + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b004",
+      "target": "Bom dia. De onde és?",
+      "items": [
+        "i001",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b005",
+      "say": "Tell me \"where are you from? (informal)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b005",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b006",
+      "say": "In Portuguese, how do you say \"where are you from? (informal)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b006",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b007",
+      "say": "From earlier lessons in Portuguese: how do you say \"you (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b007",
+      "target": "o senhor",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b008",
+      "say": "Make a new sentence with: a coffee, please + where are you from? (informal) + thank you.",
+      "pause": 7.5
+    },
+    {
+      "beat": "b008",
+      "target": "Um café, por favor. De onde és? Obrigado",
+      "items": [
+        "i002",
+        "i025",
+        "i003"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b009",
+      "say": "Now put these together: I would like... + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b009",
+      "target": "Gostaria... De onde és?",
+      "items": [
+        "i004",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b010",
+      "say": "In Portuguese, to say \"I am from...\", you use:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b010",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b010",
+      "say": "Repeat after the voice.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b010",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "say": "Can you say \"where are you from? (informal)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b011",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b012",
+      "say": "What is \"I am from...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b012",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "say": "Do you still remember how to say \"a friend (male)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b013",
+      "target": "um amigo",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "say": "Give me the Portuguese phrase for \"I am from...\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b014",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b015",
+      "say": "Try this combination: you're welcome / here you are + I am from... + yes.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b015",
+      "target": "De nada. Sou de... Sim",
+      "items": [
+        "i005",
+        "i026",
+        "i006"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b016",
+      "say": "Now build a new sentence: no + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b016",
+      "target": "Não. De onde és?",
+      "items": [
+        "i007",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b017",
+      "say": "Here is how to say \"I am...\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b017",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b017",
+      "say": "Say it again.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b017",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "say": "A quick Portuguese review. Say \"here is\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b018",
+      "target": "aqui está",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "say": "How would you express \"I am from...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b019",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "say": "How do you say \"I am...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b020",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "say": "What's the Portuguese word for \"I am...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b021",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "say": "Try to say: goodbye + I am... + some water.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b022",
+      "target": "Adeus. Sou... Água",
+      "items": [
+        "i008",
+        "i027",
+        "i009"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b023",
+      "say": "Put it together: how much is it? + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b023",
+      "target": "Quanto custa? De onde és?",
+      "items": [
+        "i010",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b024",
+      "say": "Listen, then repeat in Portuguese: \"Portuguese (male)\".",
+      "pause": 1.6
+    },
+    {
+      "beat": "b024",
+      "target": "ês",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "guês",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "tuguês",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b024",
+      "say": "Once more, copying the rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b024",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "say": "Do you remember how to say \"I am...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b025",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "say": "Say \"Portuguese (male)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b026",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "say": "What was \"madam / Mrs\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b027",
+      "target": "senhora",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "say": "Tell me \"Portuguese (male)\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b028",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "say": "Now a new sentence: one + Portuguese (male) + and.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b029",
+      "target": "Um. Português. E",
+      "items": [
+        "i011",
+        "i028",
+        "i012"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b030",
+      "say": "Build a phrase: a tea + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b030",
+      "target": "Um chá. De onde és?",
+      "items": [
+        "i013",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b031",
+      "say": "This is how you say \"English\" in Portuguese.",
+      "pause": 1.6
+    },
+    {
+      "beat": "b031",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b031",
+      "say": "Repeat after the speaker.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b031",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "say": "Let's look back at Portuguese. How do you say \"what is your name? (polite)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b032",
+      "target": "Como se chama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b033",
+      "say": "In Portuguese, how do you say \"Portuguese (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b033",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "say": "Can you say \"English\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b034",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "say": "What is \"English\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b035",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b036",
+      "say": "Combine these ideas: for you (polite) + English + a little.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b036",
+      "target": "Para si. Inglês. Um pouco",
+      "items": [
+        "i014",
+        "i029",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b037",
+      "say": "Say it in Portuguese: one more + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b037",
+      "target": "Mais um. De onde és?",
+      "items": [
+        "i016",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b038",
+      "say": "To express \"I live in...\" in Portuguese, say:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b038",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b038",
+      "say": "Now say it again yourself.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b038",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "say": "Give me the Portuguese phrase for \"where are you from? (informal)\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b039",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b040",
+      "say": "How would you express \"English\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b040",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "say": "How do you say \"I live in...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b041",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "say": "What's the Portuguese word for \"I live in...\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b042",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "say": "Earlier you learned \"my name is...\" in Portuguese. Say it again.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b043",
+      "target": "Chamo-me...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "say": "Refresh your memory: \"nice to meet you\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b044",
+      "target": "Muito prazer",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b045",
+      "say": "Make a new sentence with: I / me + I live in... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b045",
+      "target": "Eu. Moro em... Bom dia",
+      "items": [
+        "i020",
+        "i030",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b046",
+      "say": "The Portuguese phrase for \"Lisbon\" is:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b046",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b046",
+      "say": "Try it once more.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b046",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "say": "Do you remember how to say \"I am from...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b047",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "say": "Say \"I live in...\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b048",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "say": "Tell me \"Lisbon\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b049",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "say": "In Portuguese, how do you say \"Lisbon\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b050",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "say": "From the previous lessons: \"I / me\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b051",
+      "target": "eu",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b052",
+      "say": "Now put these together: a coffee, please + I live in....",
+      "pause": 6
+    },
+    {
+      "beat": "b052",
+      "target": "Um café, por favor. Moro em...",
+      "items": [
+        "i002",
+        "i030"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b053",
+      "say": "Try this combination: thank you + Lisbon + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b053",
+      "target": "Obrigado. Lisboa. Gostaria...",
+      "items": [
+        "i003",
+        "i031",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b054",
+      "say": "You say \"London\" in Portuguese like this:",
+      "pause": 1.6
+    },
+    {
+      "beat": "b054",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b054",
+      "say": "Say it with the same rhythm.",
+      "pause": 0.8
+    },
+    {
+      "beat": "b054",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "say": "Can you say \"I am...\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b055",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "say": "What is \"Lisbon\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b056",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "say": "Give me the Portuguese phrase for \"London\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b057",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "say": "How would you express \"London\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b058",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "say": "From earlier lessons in Portuguese: how do you say \"a tea\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b059",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "say": "Now build a new sentence: you're welcome / here you are + Lisbon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b060",
+      "target": "De nada. Lisboa",
+      "items": [
+        "i005",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b061",
+      "say": "Try to say: yes + London + no.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b061",
+      "target": "Sim. Londres. Não",
+      "items": [
+        "i006",
+        "i032",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b062",
+      "say": "Put it together: goodbye + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b062",
+      "target": "Adeus. De onde és?",
+      "items": [
+        "i008",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b063",
+      "say": "Now a new sentence: some water + I am from... + how much is it?.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b063",
+      "target": "Água. Sou de... Quanto custa?",
+      "items": [
+        "i009",
+        "i026",
+        "i010"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b064",
+      "say": "How do you say \"London\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b064",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "say": "What's the Portuguese word for \"Portuguese (male)\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b065",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "say": "Do you still remember how to say \"for you (polite)\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b066",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "say": "Build a phrase: one + I am....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b067",
+      "target": "Um. Sou...",
+      "items": [
+        "i011",
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b068",
+      "say": "Combine these ideas: and + Portuguese (male) + a little.",
+      "pause": 5
+    },
+    {
+      "beat": "b068",
+      "target": "E. Português. Um pouco",
+      "items": [
+        "i012",
+        "i028",
+        "i015"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b069",
+      "say": "Say it in Portuguese: one more + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b069",
+      "target": "Mais um. Inglês",
+      "items": [
+        "i016",
+        "i029"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b070",
+      "say": "Make a new sentence with: what is your name? (polite) + I live in... + my name is....",
+      "pause": 6
+    },
+    {
+      "beat": "b070",
+      "target": "Como se chama? Moro em... Chamo-me...",
+      "items": [
+        "i017",
+        "i030",
+        "i018"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b071",
+      "say": "Do you remember how to say \"English\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b071",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "say": "A quick Portuguese review. Say \"a little\".",
+      "pause": 4.8
+    },
+    {
+      "beat": "b072",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "say": "Now put these together: nice to meet you + Lisbon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b073",
+      "target": "Muito prazer. Lisboa",
+      "items": [
+        "i019",
+        "i031"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b074",
+      "say": "Try this combination: you (polite) + London + a friend (male).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b074",
+      "target": "O senhor. Londres. Um amigo",
+      "items": [
+        "i021",
+        "i032",
+        "i022"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b075",
+      "say": "Now build a new sentence: here is + where are you from? (informal).",
+      "pause": 5.5
+    },
+    {
+      "beat": "b075",
+      "target": "Aqui está. De onde és?",
+      "items": [
+        "i023",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b076",
+      "say": "Try to say: madam / Mrs + I am from... + hello / good morning.",
+      "pause": 5.5
+    },
+    {
+      "beat": "b076",
+      "target": "Senhora. Sou de... Bom dia",
+      "items": [
+        "i024",
+        "i026",
+        "i001"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b077",
+      "say": "What was \"one more\" in Portuguese?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b077",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "say": "Say \"I live in...\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b078",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b079",
+      "say": "Put it together: a coffee, please + I am....",
+      "pause": 5.5
+    },
+    {
+      "beat": "b079",
+      "target": "Um café, por favor. Sou...",
+      "items": [
+        "i002",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b080",
+      "say": "Now a new sentence: thank you + Portuguese (male) + I would like....",
+      "pause": 4.8
+    },
+    {
+      "beat": "b080",
+      "target": "Obrigado. Português. Gostaria...",
+      "items": [
+        "i003",
+        "i028",
+        "i004"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b081",
+      "say": "Build a phrase: you're welcome / here you are + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b081",
+      "target": "De nada. Inglês",
+      "items": [
+        "i005",
+        "i029"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b082",
+      "say": "Combine these ideas: yes + I live in... + no.",
+      "pause": 5
+    },
+    {
+      "beat": "b082",
+      "target": "Sim. Moro em... Não",
+      "items": [
+        "i006",
+        "i030",
+        "i007"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b083",
+      "say": "Let's look back at Portuguese. How do you say \"some water\"?",
+      "pause": 4.8
+    },
+    {
+      "beat": "b083",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "say": "Say it in Portuguese: goodbye + Lisbon.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b084",
+      "target": "Adeus. Lisboa",
+      "items": [
+        "i008",
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "say": "Tell me \"Lisbon\" in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b085",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b086",
+      "say": "Make a new sentence with: how much is it? + London + one.",
+      "pause": 5
+    },
+    {
+      "beat": "b086",
+      "target": "Quanto custa? Londres. Um",
+      "items": [
+        "i010",
+        "i032",
+        "i011"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b087",
+      "say": "Now put these together: and + where are you from? (informal).",
+      "pause": 5
+    },
+    {
+      "beat": "b087",
+      "target": "E. De onde és?",
+      "items": [
+        "i012",
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b088",
+      "say": "Try this combination: a tea + I am from... + for you (polite).",
+      "pause": 6
+    },
+    {
+      "beat": "b088",
+      "target": "Um chá. Sou de... Para si",
+      "items": [
+        "i013",
+        "i026",
+        "i014"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b089",
+      "say": "Now build a new sentence: what is your name? (polite) + I am....",
+      "pause": 5
+    },
+    {
+      "beat": "b089",
+      "target": "Como se chama? Sou...",
+      "items": [
+        "i017",
+        "i027"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b090",
+      "say": "Try to say: my name is... + Portuguese (male) + nice to meet you.",
+      "pause": 5
+    },
+    {
+      "beat": "b090",
+      "target": "Chamo-me... Português. Muito prazer",
+      "items": [
+        "i018",
+        "i028",
+        "i019"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b091",
+      "say": "Put it together: I / me + English.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b091",
+      "target": "Eu. Inglês",
+      "items": [
+        "i020",
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Now a short scene. Answer the voice in the pause, then repeat the model answer.",
+      "pause": 1.4
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"where are you from? (informal)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "De onde és?",
+      "items": [
+        "i025"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"I am from...\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sou de...",
+      "items": [
+        "i026"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"I am...\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Sou...",
+      "items": [
+        "i027"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"Portuguese (male)\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "português",
+      "items": [
+        "i028"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"English\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "inglês",
+      "items": [
+        "i029"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"I live in...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Moro em...",
+      "items": [
+        "i030"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"Lisbon\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Lisboa",
+      "items": [
+        "i031"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"London\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Londres",
+      "items": [
+        "i032"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"you (polite)\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "o senhor",
+      "items": [
+        "i021"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"a friend (male)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "um amigo",
+      "items": [
+        "i022"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"here is\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "aqui está",
+      "items": [
+        "i023"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"madam / Mrs\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "senhora",
+      "items": [
+        "i024"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"what is your name? (polite)\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Como se chama?",
+      "items": [
+        "i017"
+      ],
+      "pause": 5.6
+    },
+    {
+      "beat": "b092",
+      "say": "Listen to the cue: \"my name is...\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Chamo-me...",
+      "items": [
+        "i018"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Your partner says: \"nice to meet you\". Repeat the answer.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Muito prazer",
+      "items": [
+        "i019"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They ask for \"I / me\". Say it now.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "eu",
+      "items": [
+        "i020"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person says: \"a tea\". Say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "Um chá",
+      "items": [
+        "i013"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "Someone asks for this: \"for you (polite)\". Answer aloud.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "para si",
+      "items": [
+        "i014"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "You hear: \"a little\". Now say it back.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "um pouco",
+      "items": [
+        "i015"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "The other person wants this: \"one more\". Say it in Portuguese.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "mais um",
+      "items": [
+        "i016"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "say": "They say: \"some water\". Give the reply.",
+      "pause": 4.8
+    },
+    {
+      "beat": "b092",
+      "target": "água",
+      "items": [
+        "i009"
+      ],
+      "pause": 4.8
+    },
+    {
+      "beat": "b093",
+      "say": "Well done. You have finished lesson 4. See you in the next lesson.",
+      "pause": 1.6
+    }
+  ]
+}
