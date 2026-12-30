@@ -16,6 +16,7 @@ How the project is planned and decided over time, kept separate from the code.
 | `roadmap-back-office.md` | Phases for humans supervising, editing and approving lessons. |
 | `../BackOffice/README.md` | Admin app to rate the syllable library; setup steps. |
 | `product/` | **Next:** user courses from RemNote decks: brainstorm, architecture, roadmap. Start with `product/brainstorm-user-courses.md`. |
+| `../docs/top-50-languages-jobs.md` | The 50 main languages in job-demand order, mirrored in the Language Quest Library. |
 | `music/` | Hook Songs: vocab-as-hook electronic tracks. Start with `music/brainstorm-HIL-50W.md`. |
 | `legal-checklist.md` | Legal points to keep checking as we build. |
 

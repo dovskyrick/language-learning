@@ -8,6 +8,12 @@ Storage manifest/audio access, audio engine seam and warm-paper theme.
 
 - **Two tabs**: **Library** (the existing language → module → lesson drill-down,
   now with completed ticks and done counts) and **Progress**.
+- **Language search + waiting list**: the Library root lists available languages
+  from the manifest first, then the other entries from the top-50 job-demand
+  list (`src/data/languages.ts`, documented in
+  `../docs/top-50-languages-jobs.md`) labelled **In the waiting list**. The
+  search bar filters both groups by name/alias; a search that matches neither
+  shows a **Donate to request** card (UI placeholder, no payment yet).
 - **Progress ladder**: a minimalist zigzag ladder with one rung per lesson and a
   chess knight that climbs it. Completed rungs are filled, the next rung is
   outlined, and a slim progress bar plus an "Up next" card sit above it.
@@ -33,7 +39,8 @@ src/state/ProgressContext.tsx AsyncStorage progress cache + complete/reset
 src/screens/HomeScreen.tsx    brand bar + Library/Progress tabs
 src/screens/PlayerScreen.tsx  existing player; finishes → Celebration
 src/screens/CelebrationScreen.tsx  climb animation → Well done panel
-src/views/LibraryView.tsx     drill-down library
+src/data/languages.ts         top-50 languages in job-demand order + search helpers
+src/views/LibraryView.tsx     drill-down library + language search / waiting list
 src/views/ProgressView.tsx    progress bar, module chips, ladder, reset
 src/components/Ladder.tsx     zigzag ladder + animated knight
 src/components/BottomTabs.tsx Library / Progress tab bar
